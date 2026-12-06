@@ -1,0 +1,82 @@
+name: Release APK
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  NDK_VERSION: 27.3.13750724
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Versão
+        id: ver
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF_NAME#v}"; else V="1.1.0"; fi
+          echo "name=$V" >> "$GITHUB_OUTPUT"
+
+      - name: Chave de assinatura
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ] || [ -z "$KEYSTORE_PASSWORD" ]; then
+            echo "::error::Cadastre os secrets KEYSTORE_BASE64 e KEYSTORE_PASSWORD (ver README)."
+            exit 1
+          fi
+          echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/jochess.keystore"
+          printf 'storeFile=%s\nstorePassword=%s\nkeyAlias=jochess\nkeyPassword=%s\n' \
+            "$RUNNER_TEMP/jochess.keystore" "$KEYSTORE_PASSWORD" "$KEYSTORE_PASSWORD" > keystore.properties
+
+      - name: Cache do Stockfish
+        id: stockfish
+        uses: actions/cache@v4
+        with:
+          path: chess-engine/src/main/jniLibs
+          key: stockfish-${{ env.NDK_VERSION }}-${{ hashFiles('tools/build-stockfish.sh') }}
+
+      - name: Compilar o Stockfish
+        if: steps.stockfish.outputs.cache-hit != 'true'
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;$NDK_VERSION" > /dev/null
+          ANDROID_NDK_HOME="$ANDROID_HOME/ndk/$NDK_VERSION" tools/build-stockfish.sh
+
+      - name: Compilar o APK
+        run: ./gradlew :app:assembleRelease -PversionName=${{ steps.ver.outputs.name }}
+
+      - name: Preparar arquivos
+        env:
+          V: ${{ steps.ver.outputs.name }}
+        run: |
+          mkdir -p dist
+          for abi in arm64-v8a x86_64; do
+            cp "app/build/outputs/apk/release/app-$abi-release.apk" "dist/jochess-$V-$abi.apk"
+          done
+          (cd dist && sha256sum *.apk > SHA256SUMS)
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jochess-${{ steps.ver.outputs.name }}
+          path: dist/*
+
+      - name: Publicar na Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
+          generate_release_notes: true

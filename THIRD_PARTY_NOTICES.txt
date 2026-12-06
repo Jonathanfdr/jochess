@@ -1,0 +1,28 @@
+Jochess — software livre distribuído sob a GNU General Public License v3.0.
+
+MOTOR
+Stockfish 19 — (c) os desenvolvedores do Stockfish. GPL-3.0.
+Código-fonte: https://github.com/official-stockfish/Stockfish (tag sf_19).
+A rede neural NNUE incorporada é distribuída pelo projeto Stockfish.
+
+CONTEÚDO
+Puzzles táticos: base aberta do Lichess (https://database.lichess.org), CC0 1.0.
+Nomes de aberturas: https://github.com/lichess-org/chess-openings, CC0 1.0.
+J. R. Capablanca, "Chess Fundamentals" (1921): domínio público nos EUA; texto e diagramas
+obtidos do Project Gutenberg (eBook 33870), sem a marca do projeto.
+Edward Lasker, "Chess Strategy" (1915), trad. J. Du Mont: domínio público nos EUA; texto e
+diagramas obtidos do Project Gutenberg (eBook 5614), sem a marca do projeto.
+Partidas de Paul Morphy: registros históricos de lances (coleção PGN de pgnmentor.com).
+Explicações das partidas, curso de finais, conceitos e exercícios de avaliação: criados para
+este aplicativo, com posições verificadas pelo Stockfish. Não são textos de Silman,
+Smith, Tikkanen, Morphy ou de qualquer comentarista histórico.
+"Silman's Complete Endgame Course" e "The Woodpecker Method" são obras de seus autores e
+editoras. Este aplicativo não contém o texto nem os exercícios desses livros; os módulos
+apenas seguem, respectivamente, a progressão por faixas de rating e a repetição em ciclos.
+
+BIBLIOTECAS
+Kotlin, kotlinx.coroutines, kotlinx.serialization — Apache 2.0.
+AndroidX (Compose, Material 3, Room, WorkManager, Navigation, Lifecycle) — Apache 2.0.
+PdfBox-Android (Tom Roush) e Apache PDFBox — Apache 2.0.
+Google ML Kit Text Recognition — termos do ML Kit (reconhecimento no próprio aparelho).
+Anthropic Java SDK — MIT. Jackson — Apache 2.0. OkHttp — Apache 2.0.

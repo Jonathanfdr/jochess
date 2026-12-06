@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+*.keystore
+*.jks
+keystore.properties
+chess-engine/src/main/jniLibs/
+third_party/
+.kotlin/
+*.apk
+dist/
+.claude/

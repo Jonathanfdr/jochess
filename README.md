@@ -1,0 +1,181 @@
+# Jochess — treinador pessoal de xadrez (Android)
+
+Aplicativo offline para estudo ativo: biblioteca, táticas, finais, partidas clássicas, repetição
+espaçada, análise das suas partidas com Stockfish e recomendações explicadas. Sem conta, metas,
+sequências ou cobranças.
+
+## Instalar
+
+Baixe o APK na aba **Releases** do repositório no GitHub:
+
+| Arquivo | Para |
+|---|---|
+| `jochess-X.Y.Z-arm64-v8a.apk` | celulares e tablets Android atuais (é este, na dúvida) |
+| `jochess-X.Y.Z-x86_64.apk` | emuladores e computadores x86 |
+
+Requer Android 8.0 (API 26) ou superior.
+
+- **Pelo celular:** copie o APK, toque nele no gerenciador de arquivos e permita a instalação por essa
+  origem quando o Android pedir.
+- **Por cabo (depuração USB):** `adb install -r jochess-X.Y.Z-arm64-v8a.apk`
+
+Na primeira abertura a biblioteca é gravada no banco local (aguarde a tela de carregamento).
+
+Todo o conteúdo de estudo já vem no app. Importar material é opcional.
+
+## Publicar uma versão nova
+
+```bash
+git add -A
+git commit -m "descrição da mudança"
+git push
+git tag v1.1.1
+git push origin v1.1.1
+```
+
+Pronto. O GitHub Actions ([release.yml](.github/workflows/release.yml)) compila, assina e anexa os APKs
+em **Releases**. A primeira execução demora mais porque compila o Stockfish; depois ele fica em cache.
+
+- Use sempre `vX.Y.Z` com número maior que o anterior (Y e Z de 0 a 99). O `versionCode` do Android é
+  calculado da tag.
+- Acompanhe pela aba **Actions**. Se falhar, corrija e publique a próxima tag.
+- Rodar o workflow manualmente (**Actions → Release APK → Run workflow**) gera o APK só como artefato
+  da execução, sem criar Release.
+
+### Configuração única: secrets
+
+Em **Settings → Secrets and variables → Actions → New repository secret**:
+
+| Secret | Formato | Como obter |
+|---|---|---|
+| `KEYSTORE_BASE64` | texto base64 em **uma única linha** (o arquivo `jochess-release.keystore` codificado) | `base64 -w0 jochess-release.keystore` |
+| `KEYSTORE_PASSWORD` | texto simples: a senha do keystore (32 caracteres hexadecimais), sem aspas | valor de `storePassword` em `keystore.properties` |
+
+O alias da chave é `jochess` e a senha da chave é a mesma do keystore; não precisam de secret.
+
+Com a CLI do GitHub, a partir da pasta do projeto (não mostra os valores na tela):
+
+```bash
+base64 -w0 jochess-release.keystore | gh secret set KEYSTORE_BASE64
+```
+
+```bash
+sed -n 's/^storePassword=//p' keystore.properties | tr -d '\n' | gh secret set KEYSTORE_PASSWORD
+```
+
+## Usar
+
+- **Início:** escolha o tempo (sugestão) e toque em **Estudar agora**. A sessão pode ser interrompida e
+  retomada. Nada é cobrado após ausências.
+- **Biblioteca:** livros, capítulos, conceitos, ciclos Woodpecker. O botão no topo importa arquivos
+  seus (PGN, PDF, EPUB, texto) e abre a leitura de diagramas.
+- **Partidas:** importe PGN (arquivo ou colado) ou baixe do Chess.com/Lichess. O Stockfish analisa, e os
+  erros viram diagnósticos e exercícios.
+- **Progresso:** habilidades separadas, com a evidência de cada estimativa.
+- **Treinador:** diagnósticos e recomendações (o quê, por quê, material, deficiência, evidência de
+  melhora) e perguntas respondidas com trechos da biblioteca.
+- **Ajustes:** rating inicial, tabuleiro, cronômetro, força do motor, chave de IA opcional, backup,
+  restauração e sincronização por pasta.
+
+### Importação de material próprio
+
+- PGN: partidas viram estudo ativo; posições com `[FEN]` viram exercícios.
+- Texto/EPUB/PDF: o texto vira leitura; uma FEN seguida da solução vira exercício.
+- PDF digitalizado: OCR no aparelho (confira o resultado).
+- Diagramas impressos: recorte o tabuleiro; o primeiro de cada tipo de fonte é montado à mão e ensina o
+  reconhecedor. Sempre confira a posição antes de salvar. Reconhecimento automático de livros inteiros
+  não é feito.
+
+### Backup
+
+O histórico fica no aparelho, com cópia local diária (7 mais recentes). Para trocar de aparelho, use
+**Ajustes → Exportar backup**. Restaurar mescla; não apaga. Cópias locais somem se o app for
+desinstalado. A chave de IA nunca entra no backup.
+
+### IA (opcional)
+
+Com uma chave de API da Anthropic (cobrada na sua conta), o Treinador envia a pergunta, trechos da
+biblioteca e um resumo do desempenho para a API. Sem chave, tudo funciona localmente.
+
+## Conteúdo incluído e procedência
+
+| Material | Conteúdo | Origem / licença |
+|---|---|---|
+| Partidas de Paul Morphy | 210 partidas, 1.039 posições críticas | lances: pgnmentor.com; explicações **geradas pelo app** (regras + Stockfish) |
+| Táticas e ciclos Woodpecker | 2.888 exercícios | base aberta de puzzles do Lichess (CC0) |
+| Finais na progressão de Silman | 19 textos, 27 exercícios | **material original do app**, verificado com Stockfish (posições teóricas marcadas) |
+| Avaliação de posições | 250 exercícios | posições de Morphy julgadas pelo Stockfish |
+| Aberturas | 22 treinos e 3.865 nomes | lichess-org/chess-openings (CC0) |
+| Capablanca, *Chess Fundamentals* | 33 seções com diagramas e 14 partidas comentadas (planejamento) | domínio público (Project Gutenberg 33870), em inglês |
+| Edward Lasker, *Chess Strategy* | estratégia, meio-jogo, estrutura de peões, aberturas e finais: 90 seções (incluindo o texto das partidas) e 43 partidas comentadas | domínio público (Project Gutenberg 5614), em inglês |
+| Visualização e posições de partidas | gerados do conteúdo acima | — |
+
+**O que não está incluído:** o texto e os exercícios de *Silman's Complete Endgame Course* e de
+*The Woodpecker Method* (obras protegidas). O módulo de finais segue a progressão por faixas de rating
+(o mapeamento de temas é aproximado) e o módulo Woodpecker aplica o método de ciclos sobre exercícios
+abertos. Se você possuir os livros em formato utilizável, pode importá-los; marque "conjunto Woodpecker"
+para usar os ciclos.
+
+Os dois livros antigos usam notação descritiva (`P-K4`), convertida automaticamente. Das 48 partidas
+numeradas encontradas no livro de Lasker, 5 não puderam ser convertidas (não entraram no app) e 5 vão só
+até o ponto em que a conversão funcionou.
+
+## Compilar
+
+Requisitos: JDK 17, Android SDK 36, NDK 27.3.13750724 e `local.properties` com `sdk.dir`.
+
+```bash
+tools/build-stockfish.sh      # baixa o Stockfish 19 e compila os binários
+./gradlew assembleRelease     # APKs em app/build/outputs/apk/release/
+```
+
+A versão local padrão é a de `app/build.gradle.kts`; para outra, use `-PversionName=X.Y.Z`.
+
+Assinatura: `keystore.properties` na raiz (`storeFile`, `storePassword`, `keyAlias`, `keyPassword`).
+**Guarde `jochess-release.keystore` e `keystore.properties` em local seguro.** Sem eles não é possível
+instalar atualizações por cima do app; seria preciso desinstalar (exporte o backup antes). Ambos estão
+fora do Git.
+
+O conteúdo em `app/src/main/assets/content/` já vem gerado. O gerador está em `tools/content-pipeline`.
+
+## Testes
+
+```bash
+./gradlew :core:test :library:test :spaced-repetition:test :exercises:test :analytics:test \
+  :game-analysis:test :training:test :personal-coach:test :content-importer:test :backup-sync:test
+./gradlew :persistence:connectedDebugAndroidTest :app:connectedDebugAndroidTest   # aparelho ou emulador
+```
+
+Os testes de análise usam um Stockfish compilado para o computador em `third_party/host/stockfish`;
+sem ele são pulados.
+
+## Arquitetura
+
+| Módulo | Responsabilidade |
+|---|---|
+| `core` | regras, FEN, SAN, PGN, protocolo UCI |
+| `chess-engine`, `chessboard` | Stockfish no aparelho; tabuleiro Compose |
+| `library`, `exercises` | modelo de conteúdo, solução, Woodpecker, finais práticos |
+| `spaced-repetition` | agendamento no modelo FSRS-5 |
+| `training`, `analytics`, `personal-coach` | composição de sessões, habilidades, diagnósticos, tutor |
+| `game-analysis`, `content-importer` | análise de partidas; PGN/EPUB/texto/diagramas |
+| `persistence`, `backup-sync` | Room (esquema v1, sem migração destrutiva); backup e mesclagem |
+| `app` | interface Compose, ViewModels, WorkManager |
+
+O conteúdo usa identificadores estáveis e fica em tabelas separadas do histórico: atualizar a
+biblioteca não apaga progresso.
+
+## Limitações conhecidas
+
+- Interface em pt-BR. Só parte dos textos está em `strings.xml`; traduzir exige extrair os demais.
+- Testado em emulador Android 15 x86_64. O APK arm64 foi compilado, mas não executado em aparelho físico.
+- Os livros incluídos são do início do século XX e estão em inglês; a teoria de aberturas é datada.
+- Download do Chess.com/Lichess e IA não foram testados contra os serviços reais.
+- Sincronização por pasta não foi testada em aparelho.
+- "Copiar PGN" na análise copia a linha atual, sem as variantes.
+- As estimativas de habilidade precisam de volume de exercícios; no começo aparecem como sem evidência.
+
+## Licença
+
+GPL-3.0 (ver `LICENSE` e `THIRD_PARTY_NOTICES.txt`). Stockfish 19 é GPL-3.0; código-fonte em
+<https://github.com/official-stockfish/Stockfish/tree/sf_19>.
