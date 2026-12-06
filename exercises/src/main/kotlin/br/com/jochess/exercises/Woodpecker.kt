@@ -14,7 +14,13 @@ data class CycleSummary(
     val complete: Boolean get() = total > 0 && done >= total
     val accuracy: Double get() = if (done == 0) 0.0 else solvedClean.toDouble() / done
     val averageTimeMs: Long get() = if (done == 0) 0 else timeMs / done
+    /** Calendar span of the cycle, counting the first day. */
+    val days: Int get() = ((finishedAt - startedAt) / DAY_MS).toInt() + 1
 }
+
+private const val DAY_MS = 86_400_000L
+private const val FIRST_CYCLE_DAYS = 28
+private const val LAST_CYCLE = 7
 
 data class WoodpeckerStatus(
     val setId: String,
@@ -32,6 +38,16 @@ data class WoodpeckerStatus(
 
     /** Reference pace of the method: each cycle aims at half the time of the previous one. Informative only. */
     val referenceTimeMs: Long? get() = previous?.takeIf { it.complete }?.let { it.timeMs / 2 }
+
+    /** Four weeks for the first cycle, then half the days of the previous one, rounded up. Informative only. */
+    val referenceDays: Int get() = previous?.takeIf { it.complete }?.let { (it.days + 1) / 2 } ?: FIRST_CYCLE_DAYS
+
+    /** The set was solved within one day, or seven cycles were completed. */
+    val methodComplete: Boolean get() = cycles.any { it.complete && (it.cycle >= LAST_CYCLE || (it.cycle > 1 && it.days <= 1)) }
+
+    /** The method asks for at least a day away from chess between cycles. */
+    fun restSuggested(now: Long): Boolean =
+        current == null && previous?.let { it.complete && now - it.finishedAt < DAY_MS } == true
 }
 
 /**

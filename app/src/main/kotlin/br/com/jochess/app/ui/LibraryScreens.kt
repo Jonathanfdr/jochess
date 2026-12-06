@@ -213,6 +213,9 @@ private fun WoodpeckerPanel(setId: String, status: WoodpeckerStatus) {
             )
         }
         status.referenceTimeMs?.let { Muted("Referência do método para este ciclo: cerca de ${formatDuration(it)} no total. Sem prazo.") }
+        Muted("Referência em dias: ${status.referenceDays}" + (current?.let { " · este ciclo começou há ${((System.currentTimeMillis() - it.startedAt) / 86_400_000L) + 1}" } ?: ""))
+        if (status.restSuggested(System.currentTimeMillis())) Muted("Ciclo concluído. O método recomenda ao menos um dia de descanso antes do próximo.")
+        if (status.methodComplete) Muted("Método concluído neste conjunto. Descanse ou passe a um conjunto mais difícil.")
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Button({ start { container.woodpecker(setId, false) } }) { Text("Continuar ciclo") }
             if (status.difficult.isNotEmpty()) {

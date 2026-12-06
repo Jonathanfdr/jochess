@@ -28,13 +28,13 @@ suspend fun endgamePack(engine: Engine): ContentPack {
         sections.add(
             Section(
                 sectionId, chapter, topic.title, t, topic.text, topic.concepts,
-                "Leitura de referência: J. Silman, Silman's Complete Endgame Course (Siles Press, 2007), parte correspondente à faixa de rating. Texto desta seção é original do aplicativo.",
-                topic.drills.first().fen,
+                "Tema situado na faixa de rating proposta por J. Silman em Silman's Complete Endgame Course (Siles Press, 2007). Texto e posições são do aplicativo.",
+                topic.drills.firstOrNull()?.fen.orEmpty(),
             ),
         )
         for ((i, d) in topic.drills.withIndex()) {
             val pos = requireNotNull(Position.parseFen(d.fen)) { "FEN inválida ${d.key}" }
-            val analysis = engine.analyse(pos, SearchLimit(moveTimeMs = 2500), multiPv = if (d.type == ExerciseType.KEY_MOVE) 6 else 1)
+            val analysis = engine.analyse(pos, SearchLimit(moveTimeMs = 6000), multiPv = if (d.type == ExerciseType.KEY_MOVE) 6 else 1)
             val score = analysis.score
             var solution = emptyList<String>()
             var alternatives = emptyMap<Int, List<String>>()
@@ -48,7 +48,7 @@ suspend fun endgamePack(engine: Engine): ContentPack {
                 fen = "4k3/8/8/4K3/4P3/8/8/8 w - - 0 1"
                 prompt = "Rei uma fileira à frente do peão, mas com um lance de rei disponível. Vença."
                 explanation = "Conquiste a sexta fileira com o rei ou retome a oposição antes de avançar o peão."
-                val s = engine.analyse(Position.fromFen(fen), SearchLimit(moveTimeMs = 2500)).score
+                val s = engine.analyse(Position.fromFen(fen), SearchLimit(moveTimeMs = 6000)).score
                 if (!achieves(goal, s)) problems.add("${d.key}: $s")
             } else if (d.theoretical) {
                 // Drawn fortresses keep a nominal edge and long mates stay unproven; check the sign only.
@@ -87,7 +87,7 @@ suspend fun endgamePack(engine: Engine): ContentPack {
         books = listOf(
             Book(
                 BOOK, "Finais — percurso na progressão de Silman", listOf("jochess"), Category.ENDGAMES, Provenance.APP_ORIGINAL,
-                "Finais teóricos organizados pelas faixas de rating usadas em Silman's Complete Endgame Course. Explicações e exercícios são originais do aplicativo; o texto do livro não está incluído. Importe sua cópia para tê-la junto a este módulo.",
+                "Finais teóricos organizados pelas faixas de rating usadas em Silman's Complete Endgame Course. Estude a sua faixa e as anteriores até dominá-las antes de subir. Explicações e exercícios são originais do aplicativo; o texto do livro não está incluído.",
                 "Referência de leitura: Jeremy Silman, Silman's Complete Endgame Course: From Beginner to Master, Siles Press, 2007.",
                 "Texto original (GPL-3.0 junto ao aplicativo). Posições teóricas de domínio comum.", order = 2,
             ),

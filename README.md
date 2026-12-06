@@ -29,8 +29,8 @@ Todo o conteúdo de estudo já vem no app. Importar material é opcional.
 git add -A
 git commit -m "descrição da mudança"
 git push
-git tag v1.1.1
-git push origin v1.1.1
+git tag v1.2.0
+git push origin v1.2.0
 ```
 
 Pronto. O GitHub Actions ([release.yml](.github/workflows/release.yml)) compila, assina e anexa os APKs
@@ -103,18 +103,41 @@ biblioteca e um resumo do desempenho para a API. Sem chave, tudo funciona localm
 |---|---|---|
 | Partidas de Paul Morphy | 210 partidas, 1.039 posições críticas | lances: pgnmentor.com; explicações **geradas pelo app** (regras + Stockfish) |
 | Táticas e ciclos Woodpecker | 2.888 exercícios | base aberta de puzzles do Lichess (CC0) |
-| Finais na progressão de Silman | 19 textos, 27 exercícios | **material original do app**, verificado com Stockfish (posições teóricas marcadas) |
+| Finais na progressão de Silman | 37 textos, 35 exercícios | **material original do app**, verificado com Stockfish (posições teóricas marcadas) |
 | Avaliação de posições | 250 exercícios | posições de Morphy julgadas pelo Stockfish |
 | Aberturas | 22 treinos e 3.865 nomes | lichess-org/chess-openings (CC0) |
+| Guia do método Woodpecker | 5 textos curtos | resumo do método com palavras do app |
 | Capablanca, *Chess Fundamentals* | 33 seções com diagramas e 14 partidas comentadas (planejamento) | domínio público (Project Gutenberg 33870), em inglês |
 | Edward Lasker, *Chess Strategy* | estratégia, meio-jogo, estrutura de peões, aberturas e finais: 90 seções (incluindo o texto das partidas) e 43 partidas comentadas | domínio público (Project Gutenberg 5614), em inglês |
 | Visualização e posições de partidas | gerados do conteúdo acima | — |
 
-**O que não está incluído:** o texto e os exercícios de *Silman's Complete Endgame Course* e de
-*The Woodpecker Method* (obras protegidas). O módulo de finais segue a progressão por faixas de rating
-(o mapeamento de temas é aproximado) e o módulo Woodpecker aplica o método de ciclos sobre exercícios
-abertos. Se você possuir os livros em formato utilizável, pode importá-los; marque "conjunto Woodpecker"
-para usar os ciclos.
+### As ideias de Silman e Woodpecker no app
+
+**Finais (Silman):** o estudo é organizado por faixa de rating; domine a sua e as anteriores antes de
+subir.
+
+| Parte | Rating | Temas |
+|---|---|---|
+| 1 | até 999 | mates com material pesado, afogamento |
+| 2 | 1000–1199 | o que dá mate, uso do rei, peão de torre |
+| 3 | 1200–1399 | rei à frente do peão, oposição, peça menor e torre contra peão |
+| 4 | 1400–1599 | quadrado, peões dobrados e distantes, bispos, Lucena, Philidor, dama contra peão |
+| 5 | 1600–1799 | peões ligados, ruptura, triangulação, sétima fileira, dois bispos |
+| 6 | 1800–1999 | manobra de Réti, torre e peão, Vančura, fortalezas |
+| 7 | 2000–2199 | Saavedra, torres com peões numa só ala, bloqueios |
+| 8 | 2200+ | duas fraquezas, paciência, cavalo e rei, finais de dama |
+| Complementos | — | mate com bispo e cavalo |
+
+Parte dos temas tem só texto, sem exercício.
+
+**Táticas (Woodpecker):** em **Biblioteca → Ciclos Woodpecker** há o guia do método e três conjuntos.
+O mesmo conjunto é resolvido em ordem, em ciclos: cerca de quatro semanas no primeiro, descanso, e
+metade dos dias em cada ciclo seguinte, até caber em um dia ou chegar ao sétimo. O app mostra essas
+referências (dias, tempo, descanso, difíceis) sem cobrar nada.
+
+O texto, os diagramas e os exercícios de *Silman's Complete Endgame Course* e de *The Woodpecker Method*
+**não estão no app nem no repositório**: são obras protegidas. As explicações e posições dos finais são
+próprias e os exercícios táticos vêm da base aberta do Lichess.
 
 Os dois livros antigos usam notação descritiva (`P-K4`), convertida automaticamente. Das 48 partidas
 numeradas encontradas no livro de Lasker, 5 não puderam ser convertidas (não entraram no app) e 5 vão só
