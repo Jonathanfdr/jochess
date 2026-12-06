@@ -88,7 +88,7 @@ class AppContainer(val context: Context) {
             ContentJson.decodeFromString(ListSerializer(OpeningName.serializer()), it.readText())
         }.also { openingCache = it }
         all.filter { it.moves.size <= moves.size && moves.subList(0, it.moves.size) == it.moves }
-            .maxByOrNull { it.moves.size }?.let { "${it.eco} ${it.name}" }
+            .maxByOrNull { it.moves.size }?.let { "${it.eco} ${br.com.jochess.library.OpeningNames.pt(it.name)}" }
     }
 
     /** Adds imported material to the student's library, merging with an earlier import of the same book. */
@@ -183,6 +183,7 @@ class AppContainer(val context: Context) {
         const val BOARD_THEME = "board.theme"
         const val BOARD_COORDINATES = "board.coordinates"
         const val TIMER = "timer.visible"
+        const val AUTO_TRANSLATE = "translate.auto"
         const val SYNC_FOLDER = "sync.folder"
         const val LICHESS_USER = "username.lichess"
         const val CHESSCOM_USER = "username.chesscom"

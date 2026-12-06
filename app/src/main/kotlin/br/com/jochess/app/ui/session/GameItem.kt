@@ -233,6 +233,14 @@ fun GameItem(context: ItemContext, game: ClassicGame) {
                     val side = if (position.sideToMove == Color.WHITE) "brancas" else "pretas"
                     Text(moment.question.ifBlank { "Que lance você jogaria com as $side?" })
                 }
+                HowToThink(
+                    listOf(
+                        "Que ameaças o adversário tem agora? (xeques, capturas, peças sem defesa)",
+                        "Qual é a sua peça mais mal colocada, e para onde ela poderia ir?",
+                        "Qual fraqueza do adversário (peão, casa, rei) você pode atacar?",
+                        "Escolha o lance que serve ao plano e confira a resposta mais forte dele.",
+                    ),
+                )
                 OutlinedTextField(ui.plan, model::plan, Modifier.fillMaxWidth(), label = { Text("Seu plano (opcional)") })
                 Muted("Depois jogue o lance no tabuleiro.")
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -243,7 +251,7 @@ fun GameItem(context: ItemContext, game: ClassicGame) {
             if (ui.message.isNotBlank()) Text(ui.message, color = when (ui.good) { true -> Good; false -> Bad; null -> MaterialTheme.colorScheme.onSurface }, fontWeight = FontWeight.SemiBold)
             if (ui.answered) {
                 if (ui.plan.isNotBlank()) Panel { Labeled("Seu plano", ui.plan) }
-                Text(moment.explanation)
+                Translatable(moment.explanation) { Text(it) }
                 if (moment.alternatives.isNotBlank()) Labeled("Alternativas (Stockfish)", moment.alternatives)
                 ConceptChips(moment.concepts, library)
                 Button(model::continueGame, Modifier.fillMaxWidth().testTag("continue-game")) { Text("Continuar a partida") }

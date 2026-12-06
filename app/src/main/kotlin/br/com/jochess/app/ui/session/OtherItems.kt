@@ -40,6 +40,7 @@ fun EvaluationItem(context: ItemContext, exercise: Exercise) {
     ScrollingColumn {
         Text(stringResource(if (position.sideToMove == Color.WHITE) R.string.white_to_move else R.string.black_to_move), style = MaterialTheme.typography.titleMedium)
         Text(exercise.prompt)
+        if (choice < 0) HowToThink(thinkingSteps(exercise))
         BoardBox { ChessBoard(position, it, interactive = false, style = style) }
         VERDICTS.forEachIndexed { i, label ->
             val color = when {
@@ -93,7 +94,7 @@ fun ReadingItem(context: ItemContext, section: Section) {
             val position = remember(section) { Position.fromFen(section.fen) }
             BoardBox { ChessBoard(position, it, interactive = false, style = style) }
         }
-        RichText(section.text)
+        Translatable(section.text) { RichText(it) }
         if (section.reference.isNotBlank()) Muted("${stringResource(R.string.reference)}: ${section.reference}")
         ConceptChips(section.concepts, context.services.library)
         Button(

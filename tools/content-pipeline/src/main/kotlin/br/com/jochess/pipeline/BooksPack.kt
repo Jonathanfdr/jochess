@@ -164,7 +164,8 @@ fun openings(dir: File, base: Library) {
             println("sem linha para $wanted"); continue
         }
         var pos = Position.start()
-        val explanation = StringBuilder("${line.eco} ${line.name}\n")
+        val ptName = OpeningNames.pt(line.name)
+        val explanation = StringBuilder("${line.eco} $ptName\n")
         for (u in line.moves) {
             val m = br.com.jochess.core.Move.fromUci(u)!!
             explanation.append('\n').append(pos.fullmoveNumber).append(if (pos.sideToMove == br.com.jochess.core.Color.WHITE) ". " else "... ").append(MoveInsight.summary(pos, m))
@@ -174,7 +175,7 @@ fun openings(dir: File, base: Library) {
             Exercise(
                 id = "$book/${line.eco}-${wanted.lowercase().replace(Regex("[^a-z]+"), "-")}", bookId = book, chapterId = "$book/core",
                 type = ExerciseType.OPENING, fen = Position.START_FEN, solution = line.moves,
-                prompt = "Jogue a linha: ${line.name} (os dois lados).", explanation = explanation.toString(),
+                prompt = "Jogue a linha: $ptName (os dois lados).", explanation = explanation.toString(),
                 difficulty = 1000 + line.moves.size * 40, concepts = listOf("opening-principles"), order = i,
                 source = "lichess-org/chess-openings, ${line.eco} (CC0)",
             ),

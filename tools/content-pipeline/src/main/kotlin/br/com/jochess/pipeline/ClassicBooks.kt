@@ -123,6 +123,37 @@ private fun scoreLines(lines: List<String>): List<ScoreLine> {
     return out
 }
 
+/**
+ * The commented game as the student reads it: the moves in algebraic notation, a board after every
+ * stretch of play and the author's comments. The printed descriptive notation never reaches the screen.
+ */
+private fun annotatedText(moves: List<Move>, segments: List<Pair<Int, List<String>>>, opening: String, event: String, complete: Boolean): String {
+    val out = ArrayList<String>()
+    out.add("Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor estão no idioma original.")
+    if (opening.isNotBlank() || event.isNotBlank()) out.add(listOf(opening, event).filter { it.isNotBlank() }.joinToString(" · "))
+    var position = Position.start()
+    var from = 0
+    for ((index, segment) in segments.withIndex()) {
+        val (plies, blocks) = segment
+        val last = index == segments.lastIndex
+        if (plies <= from && blocks.isEmpty()) continue
+        // Quiet stretches are merged so that a board does not follow every pair of moves.
+        if (blocks.isEmpty() && plies - from < 8 && !last) continue
+        val chunk = moves.subList(from, minOf(plies, moves.size))
+        if (chunk.isNotEmpty()) {
+            val start = position
+            val ucis = chunk.map { it.uci }
+            out.add("▶ " + San.toPortuguese(San.numberedLine(start, ucis)))
+            for (m in chunk) position = position.play(m)
+            if (blocks.none { it.startsWith("[[fen:") }) out.add("[[fen:${position.toFen().substringBefore(' ')}@${chunk.last().uci}]]")
+        }
+        out.addAll(blocks)
+        from = minOf(plies, moves.size)
+    }
+    if (!complete) out.add("O restante da partida não pôde ser transcrito do livro com segurança e foi omitido.")
+    return out.joinToString("\n\n")
+}
+
 private fun bookGame(id: String, number: String, lines: List<String>): BookGame? {
     val players = lines.firstNotNullOfOrNull { Regex("White:\\s*(.+?)\\.?\\s{1,}Black:\\s*(.+?)\\.?\\s*$").find(it) }
     if (players == null) {
@@ -164,7 +195,11 @@ private fun bookGame(id: String, number: String, lines: List<String>): BookGame?
         else -> "*"
     }
     val year = Regex("1[89]\\d\\d").find("$event $opening ${header.joinToString(" ")}")?.value?.toInt() ?: 0
-    val text = prose(lines.subList(playersAt + 1, lines.size)).joinToString("\n\n")
+    val segments = marks.mapIndexed { k, (at, plies) ->
+        val end = if (k + 1 < marks.size) marks[k + 1].first else body.size
+        plies to prose(body.subList(at + 1, end).filter { !(it.startsWith("     ") && !isDiagramLine(it)) })
+    }
+    val text = annotatedText(read.moves, segments, opening, event, read.complete)
     return BookGame(id, "$white × $black", white, black, event, year, opening, read.moves, notes, text, result)
 }
 
@@ -314,7 +349,7 @@ suspend fun capablancaGamesPack(file: File, stockfish: String): ContentPack {
     val games = raw.mapNotNull { (head, lines) ->
         val n = head.substringBefore('.')
         val name = head.substringAfter('.').trim().lowercase().split(' ').joinToString(" ") { it.replaceFirstChar(Char::uppercase) }
-        bookGame("capablanca-games/g$n", n, lines)?.let { it.withOpening(name) }
+        bookGame("capablanca-games/g$n", n, lines)?.let { it.withOpening(OpeningNames.pt(name)) }
     }
     println("partidas transcritas: ${games.size}")
     val book = "capablanca-games"

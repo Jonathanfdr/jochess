@@ -189,10 +189,12 @@ fun BoardBox(modifier: Modifier = Modifier, content: @Composable (Modifier) -> U
 }
 
 @Composable
-private fun BookDiagram(placement: String) {
+private fun BookDiagram(spec: String) {
+    val placement = spec.substringBefore('@')
     val position = remember(placement) { br.com.jochess.core.Position.parseFen("$placement w - - 0 1") } ?: return
+    val last = remember(spec) { spec.substringAfter('@', "").takeIf { it.isNotEmpty() }?.let { br.com.jochess.core.Move.fromUci(it) } }
     val style = boardStyle()
-    BoardBox { br.com.jochess.board.ChessBoard(position, it.fillMaxWidth(0.9f), interactive = false, style = style) }
+    BoardBox { br.com.jochess.board.ChessBoard(position, it.fillMaxWidth(0.9f), interactive = false, lastMove = last, style = style) }
 }
 
 /** Book text with inline diagrams marked as [[img:file]] or [[fen:placement]]. */
@@ -217,7 +219,15 @@ fun RichText(text: String, imageDir: String = "content/img/capablanca") {
                 }
             } else if (part.isNotBlank()) {
                 androidx.compose.foundation.text.selection.SelectionContainer {
-                    Text(part.trim(), style = MaterialTheme.typography.bodyLarge)
+                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        for (paragraph in part.trim().split("\n\n")) {
+                            if (paragraph.startsWith("▶ ")) {
+                                Text(paragraph.removePrefix("▶ "), style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+                            } else {
+                                Text(paragraph, style = MaterialTheme.typography.bodyLarge)
+                            }
+                        }
+                    }
                 }
             }
         }
@@ -231,3 +241,47 @@ fun formatDuration(ms: Long): String {
 
 fun formatDate(ms: Long): String =
     java.text.SimpleDateFormat("dd/MM/yyyy", java.util.Locale.getDefault()).format(java.util.Date(ms))
+
+/** A short checklist the student can open before answering; closed by default so it never gets in the way. */
+@Composable
+fun HowToThink(steps: List<String>) {
+    var open by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
+    TextButton({ open = !open }) { Text(if (open) "Esconder o roteiro" else "Como pensar neste exercício") }
+    if (open) {
+        Panel {
+            steps.forEachIndexed { i, s -> Text("${i + 1}. $s") }
+        }
+    }
+}
+
+fun thinkingSteps(e: br.com.jochess.library.Exercise): List<String> = when (e.type) {
+    br.com.jochess.library.ExerciseType.TACTIC -> listOf(
+        "Veja quem está em perigo: peças suas sem defesa e peças do adversário sem defesa.",
+        "Liste os lances forçados: xeques, depois capturas, depois ameaças.",
+        "Para cada candidato, procure a melhor resposta do adversário antes de decidir.",
+        "Só jogue quando a sequência inteira fizer sentido; se não achar, procure um motivo (garfo, cravada, desvio…).",
+    )
+    br.com.jochess.library.ExerciseType.EVALUATION -> listOf(
+        "Material: conte o que cada lado tem. Uma peça a mais costuma decidir.",
+        "Segurança do rei: algum rei está exposto, sem peões à frente ou sem roque?",
+        "Atividade: de que lado as peças estão mais bem colocadas e quais ainda estão paradas?",
+        "Estrutura de peões: procure peões passados, isolados ou dobrados.",
+        "Com tudo isso, escolha uma das cinco faixas. Equilíbrio exige fatores que se compensam.",
+    )
+    br.com.jochess.library.ExerciseType.OPENING -> listOf(
+        "A cada lance, pergunte: ele ocupa o centro, desenvolve uma peça ou prepara o roque?",
+        "Entenda a resposta do adversário em vez de decorar: o que ele quer com ela?",
+        "Se errar, olhe a explicação do lance e repita a linha em voz alta.",
+    )
+    br.com.jochess.library.ExerciseType.PLAYOUT, br.com.jochess.library.ExerciseType.KEY_MOVE -> listOf(
+        "Leia o objetivo: dar mate, ganhar o peão, empatar ou promover.",
+        "Localize os reis e os peões. No final, o rei é uma peça ativa.",
+        "Antes de mover, imagine a resposta do adversário e se existe afogamento ou perpétuo.",
+        "Se travar, use Dica ou volte à lição com o botão “Rever a lição”.",
+    )
+    br.com.jochess.library.ExerciseType.GAME_MOVE -> listOf(
+        "Que ameaças o adversário tem?",
+        "Qual é o seu plano e qual peça ainda não participa dele?",
+        "Que lance serve ao plano sem criar fraquezas?",
+    )
+}

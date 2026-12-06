@@ -246,6 +246,13 @@ fun LineItem(context: ItemContext, exercise: Exercise) {
             }
             if (ui.timerVisible && !s.finished) Text(formatDuration(elapsedSeconds(model.timer) * 1000), style = MaterialTheme.typography.titleMedium)
         }
+        if (!s.finished) {
+            val lesson = context.services.library.sections[exercise.sectionId]
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.weight(1f)) { HowToThink(thinkingSteps(exercise)) }
+                if (lesson != null) TextButton({ nav.navigate(Routes.section(lesson.id)) }) { Text("Rever a lição") }
+            }
+        }
         if (exercise.blind > 0 && !s.finished) {
             Panel {
                 Text("Imagine, sem mover: " + San.toPortuguese(San.numberedLine(start, exercise.solution.take(exercise.blind))), fontWeight = FontWeight.SemiBold)
@@ -287,7 +294,7 @@ fun LineItem(context: ItemContext, exercise: Exercise) {
                 if (text.isEmpty()) null else "no ${ply / 2 + 1}º lance: ${text.joinToString(", ")}"
             }
             if (alternatives.isNotEmpty()) Muted("Também aceitos ${alternatives.joinToString("; ")}")
-            if (exercise.explanation.isNotBlank()) Text(exercise.explanation)
+            if (exercise.explanation.isNotBlank()) Translatable(exercise.explanation) { Text(it) }
             val library = context.services.library
             ConceptChips(exercise.concepts, library)
             Muted("Origem: " + exercise.source.ifBlank { library.books[exercise.bookId]?.title.orEmpty() })

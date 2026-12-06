@@ -37,6 +37,7 @@ fun main(args: Array<String>) = runBlocking {
                 "evaluation" -> writePack("evaluation", evaluationPack(File(data, "morphy/Morphy.pgn"), args[1]), base)
                 "lasker" -> writePack("lasker", laskerPack(File(data, "pg/5614/book.txt"), args[1]), base)
                 "capablanca-games" -> writePack("capablanca-games", capablancaGamesPack(File(data, "gutenberg/capablanca.txt"), args[1]), Library(listOf(basePack())))
+                "evaluation-text" -> writePack("evaluation", retextEvaluation(File(OUT, "evaluation.json")), base)
                 "woodpecker-guide" -> writePack("woodpecker-guide", woodpeckerGuide(), base)
                 else -> error("etapa desconhecida $step")
             }

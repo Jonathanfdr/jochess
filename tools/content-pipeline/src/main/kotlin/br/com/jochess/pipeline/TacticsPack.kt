@@ -31,7 +31,7 @@ private fun exercise(p: Puzzle, bookId: String, chapterId: String, order: Int, c
     return Exercise(
         // The id is derived from the puzzle only, so a puzzle keeps its history even if sets are reorganised.
         id = "lichess/${p.id}", bookId = bookId, chapterId = chapterId, type = ExerciseType.TACTIC, fen = p.fen,
-        setupMove = p.moves.first(), solution = solution, prompt = "", difficulty = p.rating, concepts = concepts,
+        setupMove = p.moves.first(), solution = solution, prompt = "", explanation = tacticExplanation(p.fen, p.moves, p.themes, concepts), difficulty = p.rating, concepts = concepts,
         order = order, source = "Lichess puzzle #${p.id} (CC0)",
     )
 }

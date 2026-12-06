@@ -223,13 +223,11 @@ suspend fun evaluationPack(file: File, stockfish: String): ContentPack {
     var n = 0
     val exercises = perBand.values.flatten().sortedBy { it.first.toFen().hashCode() }.map { (pos, index, info) ->
         val (source, cp, pv) = info
-        val features = PositionFeatures.describe(pos).joinToString(" ")
-        val score = String.format(java.util.Locale.US, "%+.1f", cp / 100.0)
         Exercise(
             id = "$book/" + java.security.MessageDigest.getInstance("SHA-1").digest(pos.key().toByteArray()).take(6).joinToString("") { "%02x".format(it) },
             bookId = book, chapterId = "$book/judge", type = ExerciseType.EVALUATION, fen = pos.toFen(), answerIndex = index,
             prompt = "Avalie a posição: quem está melhor?",
-            explanation = "Stockfish 19: $score (positivo favorece as brancas). $features Continuação principal: ${San.toPortuguese(San.numberedLine(pos, pv))}.",
+            explanation = evaluationExplanation(pos, index, cp / 100.0, San.toPortuguese(San.numberedLine(pos, pv))),
             difficulty = if (index == 0 || index == 4) 1100 else 1350, concepts = listOf("evaluation"), order = n++,
             source = "Posição de $source",
         )

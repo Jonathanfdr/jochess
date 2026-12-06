@@ -29,12 +29,12 @@ Todo o conteúdo de estudo já vem no app. Importar material é opcional.
 git add -A
 git commit -m "descrição da mudança"
 git push
-git tag v1.2.0
-git push origin v1.2.0
+git tag v1.3.0
+git push origin v1.3.0
 ```
 
 Pronto. O GitHub Actions ([release.yml](.github/workflows/release.yml)) compila, assina e anexa os APKs
-em **Releases**. A primeira execução demora mais porque compila o Stockfish; depois ele fica em cache.
+em **Releases**. O Stockfish é compilado no próprio build e guardado em cache quando possível; se o cache não valer para a nova tag, o build apenas demora mais (cerca de 15 min).
 
 - Use sempre `vX.Y.Z` com número maior que o anterior (Y e Z de 0 a 99). O `versionCode` do Android é
   calculado da tag.
@@ -107,8 +107,8 @@ biblioteca e um resumo do desempenho para a API. Sem chave, tudo funciona localm
 | Avaliação de posições | 250 exercícios | posições de Morphy julgadas pelo Stockfish |
 | Aberturas | 22 treinos e 3.865 nomes | lichess-org/chess-openings (CC0) |
 | Guia do método Woodpecker | 5 textos curtos | resumo do método com palavras do app |
-| Capablanca, *Chess Fundamentals* | 33 seções com diagramas e 14 partidas comentadas (planejamento) | domínio público (Project Gutenberg 33870), em inglês |
-| Edward Lasker, *Chess Strategy* | estratégia, meio-jogo, estrutura de peões, aberturas e finais: 90 seções (incluindo o texto das partidas) e 43 partidas comentadas | domínio público (Project Gutenberg 5614), em inglês |
+| Capablanca, *Chess Fundamentals* | 33 seções com diagramas e 14 partidas comentadas (planejamento) | domínio público (Project Gutenberg 33870); lances em notação algébrica com tabuleiro; comentários em inglês, com tradução no aparelho |
+| Edward Lasker, *Chess Strategy* | estratégia, meio-jogo, estrutura de peões, aberturas e finais: 90 seções (incluindo o texto das partidas) e 43 partidas comentadas | domínio público (Project Gutenberg 5614); idem |
 | Visualização e posições de partidas | gerados do conteúdo acima | — |
 
 ### As ideias de Silman e Woodpecker no app
@@ -142,6 +142,20 @@ próprias e os exercícios táticos vêm da base aberta do Lichess.
 Os dois livros antigos usam notação descritiva (`P-K4`), convertida automaticamente. Das 48 partidas
 numeradas encontradas no livro de Lasker, 5 não puderam ser convertidas (não entraram no app) e 5 vão só
 até o ponto em que a conversão funcionou.
+
+
+### Estudo com tabuleiro e tradução (1.3.0)
+
+- Os textos comentados das partidas de Capablanca e de Lasker mostram os lances em notação algébrica, com um
+  tabuleiro após cada trecho (último lance destacado) e o botão **Rever a partida no tabuleiro, lance a lance**.
+- Textos em inglês têm o botão **Traduzir para o português**. A tradução usa o ML Kit do Google, roda no aparelho
+  e baixa o modelo (~30 MB) na primeira vez, precisando de internet só então. Depois de aceitar, os próximos
+  textos em inglês são traduzidos sozinhos; “Ver o original” desfaz. É tradução automática: pode ter imprecisões.
+- Exercícios: roteiro “Como pensar neste exercício” antes de responder, botão **Rever a lição** nos finais,
+  explicação depois (tema, por que cada lance funciona, o que olhar na próxima vez) nos puzzles, e as avaliações
+  seguem a ordem material → rei → atividade → estrutura.
+- Nomes de aberturas aparecem em português.
+
 
 ## Compilar
 
@@ -192,7 +206,7 @@ biblioteca não apaga progresso.
 
 - Interface em pt-BR. Só parte dos textos está em `strings.xml`; traduzir exige extrair os demais.
 - Testado em emulador Android 15 x86_64. O APK arm64 foi compilado, mas não executado em aparelho físico.
-- Os livros incluídos são do início do século XX e estão em inglês; a teoria de aberturas é datada.
+- Os livros incluídos são do início do século XX e estão em inglês; a teoria de aberturas é datada. Variantes citadas dentro dos comentários mantêm a notação descritiva original (P-R4 = peão para a casa 4 da torre); os lances principais sempre aparecem em notação algébrica com o tabuleiro.
 - Download do Chess.com/Lichess e IA não foram testados contra os serviços reais.
 - Sincronização por pasta não foi testada em aparelho.
 - "Copiar PGN" na análise copia a linha atual, sem as variantes.

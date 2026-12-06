@@ -43,6 +43,7 @@ work-runtime = { module = "androidx.work:work-runtime-ktx", version.ref = "work"
 core-ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
 documentfile = { module = "androidx.documentfile:documentfile", version.ref = "documentfile" }
 pdfbox = { module = "com.tom-roush:pdfbox-android", version.ref = "pdfbox" }
+mlkit-translate = { module = "com.google.mlkit:translate", version = "17.0.3" }
 mlkit-text = { module = "com.google.mlkit:text-recognition", version.ref = "mlkit" }
 junit = { module = "junit:junit", version.ref = "junit" }
 androidx-test-ext = { module = "androidx.test.ext:junit", version.ref = "androidxTestExt" }
