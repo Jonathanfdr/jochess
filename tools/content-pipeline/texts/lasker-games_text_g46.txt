@@ -1,0 +1,83 @@
+# G. A. Thomas × Ed. Lasker
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Abertura irregular (compare com a partida 45).
+
+▶ 1. d4 c5 2. d5 d6 3. c4 g6 4. Cc3 Bg7
+
+[[fen:rnbqk1nr/pp2ppbp/3p2p1/2pP4/2P5/2N5/PP2PPPP/R1BQKBNR@f8g7]]
+
+▶ 5. Bd2
+
+[[fen:rnbqk1nr/pp2ppbp/3p2p1/2pP4/2P5/2N5/PP1BPPPP/R2QKBNR@c1d2]]
+
+5. Bd2 não é necessário. As pretas dificilmente trocariam o bispo pelo cavalo: as fraquezas em f6 e h6 seriam uma desvantagem séria demais.
+
+▶ 5... e6 6. e4 exd5 7. Cxd5
+
+[[fen:rnbqk1nr/pp3pbp/3p2p1/2pN4/2P1P3/8/PP1B1PPP/R2QKBNR@c3d5]]
+
+7. Cxd5! Como a posição preta depois de cxd5 ou exd5 seria muito promissora, já que todas as peças pretas entrariam facilmente em jogo, as brancas decidem sacrificar um peão para favorecer o próprio desenvolvimento.
+
+▶ 7... Bxb2 8. Tb1 Bg7 9. Da4+ Cc6 10. Cf3
+
+[[fen:r1bqk1nr/pp3pbp/2np2p1/2pN4/Q1P1P3/5N2/P2B1PPP/1R2KB1R@g1f3]]
+
+10. Cb6 Tb8 11. Ba5 não leva a nada, pois as pretas jogam ...De7.
+
+▶ 10... h6
+
+[[fen:r1bqk1nr/pp3pb1/2np2pp/2pN4/Q1P1P3/5N2/P2B1PPP/1R2KB1R@h7h6]]
+
+Se as pretas jogam logo ...Cge7, sua posição fica um tanto apertada depois de 10... Ce7 11. Bg5 O-O 12. Cf6+ Rh8 13. Dd1.
+
+▶ 11. Bd3 Ce7 12. O-O O-O 13. Dc2 b6
+
+[[fen:r1bq1rk1/p3npb1/1pnp2pp/2pN4/2P1P3/3B1N2/P1QB1PPP/1R3RK1@b7b6]]
+
+Isto permite o desenvolvimento do bispo da dama.
+
+▶ 14. Bc3 Cxd5 15. exd5 Ce5
+
+[[fen:r1bq1rk1/p4pb1/1p1p2pp/2pPn3/2P5/2BB1N2/P1Q2PPP/1R3RK1]]
+
+Aqui devia-se jogar 15... Ce7, para responder a 16. Db2 com ...Bxc3 17. Dxc3 Bg4, seguido de ...Cf5. As pretas ainda ficariam sujeitas a ataque por causa da ala do rei avariada, mas não haveria vantagem demonstrável para as brancas. O lance do texto é um erro e dá às brancas chances de um ataque decisivo.
+
+▶ 16. Cxe5 Bxe5 17. Bxe5 dxe5 18. Bxg6 Dg5
+
+[[fen:r1b2rk1/p4p2/1p4Bp/2pPp1q1/2P5/8/P1Q2PPP/1R3RK1@d8g5]]
+
+18. Bxg6! Naturalmente não ...fxg6, por causa de 18... fxg6 19. Dxg6+ Rh8 20. Dxh6+ Rg8 21. Tb3, etc. 18... f5 falha por causa de 19. Tb3.
+
+▶ 19. Be4 f5 20. f4
+
+[[fen:r1b2rk1/p7/1p5p/2pPppq1/2P1BP2/8/P1Q3PP/1R3RK1@f2f4]]
+
+20. f4!! Esta continuação elegante decide a partida. Se ...exf4, as brancas simplesmente jogam 21. Bd3, e as pretas dificilmente salvarão o final, com os peões desfeitos. Se a dama recua, porém, segue 21. fxe5, e as brancas obtêm dois peões passados pelo bispo, com posição superior.
+
+▶ 20... Dg7 21. fxe5 fxe4 22. Txf8+ Dxf8 23. Tf1 Dg7 24. Dxe4 Dg4
+
+[[fen:r1b3k1/p7/1p5p/2pPP3/2P1Q1q1/8/P5PP/5RK1@g7g4]]
+
+▶ 25. Tf4 Dd1+ 26. Rf2 Dd4+ 27. Dxd4 cxd4 28. e6 Ba6
+
+[[fen:r5k1/p7/bp2P2p/3P4/2Pp1R2/8/P4KPP/8@c8a6]]
+
+▶ 29. Txd4 Tf8+
+
+[[fen:5rk1/p7/bp2P2p/3P4/2PR4/8/P4KPP/8@a8f8]]
+
+Se 29... Rf8, 30. d6.
+
+▶ 30. Re3 Tf6 31. Re4 Tf2 32. d6 Te2+
+
+[[fen:6k1/p7/bp1PP2p/8/2PRK3/8/P3r1PP/8@f2e2]]
+
+As brancas poderiam jogar 33. Rd5, depois do qual ...Bb7+ tem seus pontos.
+
+▶ 33. Rd3
+
+[[fen:6k1/p7/bp1PP2p/8/2PR4/3K4/P3r1PP/8@e4d3]]
+
+As pretas abandonam.

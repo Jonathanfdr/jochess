@@ -1,0 +1,69 @@
+# 4. Algumas posições vencedoras no meio-jogo
+
+Depois de assimilar o que foi explicado, o estudante certamente quer jogar com todas as peças. Antes das aberturas, porém, vejamos algumas combinações frequentes, que dão uma ideia da beleza do jogo.
+
+Exemplo 11.
+
+[[fen:5rk1/1b3p1p/ppq3p1/2p5/8/1P1P1R1Q/PBP3PP/7K]]
+
+É a vez das pretas. Achando que as brancas só ameaçam Dh6 e mate em g7, elas jogam 1... Te8, ameaçando mate com Te1+. As brancas revelam então sua ameaça real:
+
+1... Te8 2. Dxh7+ Rxh7 3. Th3+ Rg8 4. Th8#.
+
+O mesmo tipo de combinação pode surgir de uma posição mais complicada.
+
+Exemplo 12.
+
+[[fen:5rk1/1bq1bp1p/p1n3p1/1p6/3N4/1P1PR2Q/PBP3PP/7K]]
+
+As brancas estão com uma peça a menos e, se não a recuperarem logo, perdem. Elas jogam:
+
+1. Cxc6 Bg5
+
+As pretas não podem tomar o cavalo (1... Bxc6) porque viria 2. Dxh7+ Rxh7 3. Th3+ Rg8 4. Th8#. O bispo ataca a torre de e3.
+
+2. Ce7+ Dxe7
+
+Se 2... Bxe7, o bispo deixa de atacar a torre e a mesma combinação decide: 3. Dxh7+ Rxh7 4. Th3+ Rg8 5. Th8#.
+
+3. Txe7 Bxe7 4. Dd7
+
+A dama ataca os dois bispos e ganha um deles. As brancas ficam com dama e bispo contra torre e bispo e devem ganhar com facilidade. Esses dois exemplos mostram o perigo de avançar uma casa o peão "g" depois de rocar daquele lado.
+
+Exemplo 13.
+
+[[fen:2q2rk1/1b3ppp/pp6/2p5/2P1N3/PP1Q4/1B3PPP/6K1]]
+
+Outro tipo muito interessante de combinação. As pretas têm torre contra cavalo e deveriam ganhar, a menos que as brancas obtenham compensação imediata. E obtêm: dão mate em poucos lances.
+
+1. Cf6+ gxf6
+
+Forçado; senão 2. Dxh7#.
+
+2. Dg3+ Rh8 3. Bxf6#.
+
+Exemplo 14 — A mesma ideia, numa forma mais complicada.
+
+[[fen:2q1rrk1/1bpn1ppp/pp1p4/1B6/4N3/1P1QR3/PBP2PPP/6K1]]
+
+1. Bxd7 Dxd7.
+
+Se 1... Bxe4, 2. Dc3 ameaça mate em g7 e ganha a dama, que já está atacada pelo bispo de d7.
+
+2. Cf6+ gxf6 3. Tg3+ Rh8 4. Bxf6#.
+
+Exemplo 15 — Um tipo de combinação muito frequente.
+
+[[fen:r3qrk1/1pp2ppp/p1np4/3Q4/8/P2B1N2/1PP2PPP/3R2K1]]
+
+As brancas estão com a qualidade e um peão a menos, mas ganham rápido: 1. Bxh7+ Rxh7. (Se 1... Rh8 2. Dh5 g6 3. Dh6, e ganham.)
+
+2. Dh5+ Rg8 3. Cg5, e as pretas só evitam o mate em h7 entregando a dama com 3... De4, o que deixa as brancas com dama contra torre.
+
+Exemplo 16 — A mesma combinação em forma mais complexa.
+
+[[fen:2nb1rk1/1pqrnppp/p2p4/2pQ1N2/6P1/1P1B1N1P/P3RP2/3R2K1]]
+
+As brancas jogam 1. Cxe7+ (abre a linha para o bispo) Bxe7 (para impedir que o cavalo vá a g5 depois do sacrifício do bispo) 2. Txe7 Cxe7 (o melhor) 3. Bxh7+ Rxh7. (Se 3... Rh8 4. Dh5 g6 5. Bxg6+ Rg7 6. Dh7+ Rf6 7. g5+ Re6 8. Bxf7+ Txf7 9. De4#.) 4. Dh5+ Rg8 5. Cg5 Tc8 6. Dh7+ Rf8 7. Dh8+ Cg8 8. Ch7+ Re7 9. Te1+ Rd8 10. Dxg8#.
+
+A combinação é longa e tem muitas variantes; um iniciante dificilmente a calcularia toda. Mas, conhecendo o tipo de combinação, ele pode, numa situação parecida, empreender um ataque brilhante que de outro modo nem imaginaria. Repare que todas essas combinações se apoiam na boa coordenação das peças, todas apontadas contra um ponto fraco.

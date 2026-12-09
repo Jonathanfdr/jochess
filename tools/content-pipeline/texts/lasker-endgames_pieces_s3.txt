@@ -1,0 +1,15 @@
+# Finais com peças (3/3)
+
+Assim que o cavalo consegue o apoio do rei, a partida é empate, mesmo com o rei já empurrado para a borda do tabuleiro.
+
+Posição — Brancas: Re6, Te5. Pretas: Re8, Ca7.
+
+[[fen:4k3/n7/4K3/4R3/8/8/8/8]]
+
+1. Tc5 Rd8 2. Rd6 Cc8+ 3. Rc6 Ce7+, empate. Neste caso o rei deve evitar os cantos, onde o cavalo perderia sua eficiência.
+
+Posição — Brancas: Rh6, Th4. Pretas: Rh8, Ce7.
+
+[[fen:7k/4n3/7K/8/7R/8/8/8]]
+
+1. Te4 Cg8+ 2. Rg6, e vencem (o cavalo cravado ao canto não escapa).

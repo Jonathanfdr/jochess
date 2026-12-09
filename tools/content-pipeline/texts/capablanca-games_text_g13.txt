@@ -1,0 +1,151 @@
+# J. S. Morrison × J. R. Capablanca
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Nova York, 1918
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Bb5 d6 4. Cc3 Bd7
+
+[[fen:r2qkbnr/pppb1ppp/2np4/1B2p3/4P3/2N2N2/PPPP1PPP/R1BQK2R@c8d7]]
+
+▶ 5. d4 exd4 6. Cxd4 g6
+
+[[fen:r2qkbnr/pppb1p1p/2np2p1/1B6/3NP3/2N5/PPP2PPP/R1BQK2R@g7g6]]
+
+Nesta forma de defesa da Ruy Lopez, desenvolver o bispo do rei por g7 é, creio, muito importante. Em g7 o bispo exerce grande pressão na grande diagonal e, ao mesmo tempo, bispo e peões à frente do rei rocado formam uma defesa muito sólida. Nesta forma de desenvolvimento, pode-se dizer, o bispo atinge sua força máxima. (Compare com a nota da partida Capablanca–Burn, San Sebastián.)
+
+▶ 7. Cf3 Bg7 8. Bg5 Cf6
+
+[[fen:r2qk2r/pppb1pbp/2np1np1/1B4B1/4P3/2N2N2/PPP2PPP/R2QK2R@g8f6]]
+
+Claro que não 8... Cge7, por causa de Cd5. A alternativa seria 8... f6, seguido de ...Cge7, mas nesta posição é preferível ter o cavalo em f6.
+
+▶ 9. Dd2 h6 10. Bh4
+
+[[fen:r2qk2r/pppb1pb1/2np1npp/1B6/4P2B/2N2N2/PPPQ1PPP/R3K2R@g5h4]]
+
+Um erro de julgamento. As brancas querem manter o cavalo cravado, mas era mais importante impedir o roque imediato das pretas, e 10. Bf4 faria isso.
+
+▶ 10... O-O 11. O-O-O
+
+[[fen:r2q1rk1/pppb1pb1/2np1npp/1B6/4P2B/2N2N2/PPPQ1PPP/2KR3R@e1c1]]
+
+Jogo ousado, mas de novo um julgamento falho — a menos que as brancas quisessem ganhar ou perder, deixando a segurança de lado. O bispo preto de g7 vira uma peça de ataque muito poderosa. A disposição estratégica das peças pretas agora é muito superior, e serão as pretas que tomarão a ofensiva.
+
+▶ 11... Te8 12. The1
+
+[[fen:r2qr1k1/pppb1pb1/2np1npp/1B6/4P2B/2N2N2/PPPQ1PPP/2KRR3@h1e1]]
+
+As brancas queriam manter a torre da dama na coluna aberta e por isso trazem a outra torre ao centro para defender o peão de e4, que as pretas ameaçavam ganhar com ...g5, afastando o bispo e depois tomando em e4.
+
+▶ 12... g5
+
+[[fen:r2qr1k1/pppb1pb1/2np1n1p/1B4p1/4P2B/2N2N2/PPPQ1PPP/2KRR3@g6g5]]
+
+Agora que a torre do rei branco está no centro, as pretas podem avançar com segurança: para atacar no lado do rei, as brancas teriam de transferir as torres, o que não podem fazer enquanto as pretas mantiverem a pressão no centro.
+
+▶ 13. Bg3 Ch5
+
+[[fen:r2qr1k1/pppb1pb1/2np3p/1B4pn/4P3/2N2NB1/PPPQ1PPP/2KRR3@f6h5]]
+
+Descobre o bispo, que agora atua na grande diagonal, e ao mesmo tempo impede e5, que seria respondido com ...Cxg3, fxg3 Cxe5, ganhando um peão.
+
+▶ 14. Cd5 a6
+
+[[fen:r2qr1k1/1ppb1pb1/p1np3p/1B1N2pn/4P3/5NB1/PPPQ1PPP/2KRR3@a7a6]]
+
+As pretas expulsam o bispo para descravar as peças e poder manobrar livremente.
+
+▶ 15. Bd3 Be6
+
+[[fen:r2qr1k1/1pp2pb1/p1npb2p/3N2pn/4P3/3B1NB1/PPPQ1PPP/2KRR3@d7e6]]
+
+Preparando o assalto: as peças pretas começam a apontar contra o rei branco.
+
+▶ 16. c3
+
+[[fen:r2qr1k1/1pp2pb1/p1npb2p/3N2pn/4P3/2PB1NB1/PP1Q1PPP/2KRR3@c2c3]]
+
+Com este lance as brancas não só bloqueiam o bispo de g7 como pretendem colocar o bispo em b1 e a dama em c2 e depois avançar o peão "e" para dar xeque em h7.
+
+▶ 16... f5
+
+[[fen:r2qr1k1/1pp3b1/p1npb2p/3N1ppn/4P3/2PB1NB1/PP1Q1PPP/2KRR3@f7f5]]
+
+Inicia um ataque sem resposta, cujo objetivo final é ganhar o bispo da dama branco ou deixá-lo fora de jogo. (Compare com a partida Winter–Capablanca, Hastings.)
+
+▶ 17. h4 f4
+
+[[fen:r2qr1k1/1pp3b1/p1npb2p/3N2pn/4Pp1P/2PB1NB1/PP1Q1PP1/2KRR3@f5f4]]
+
+O bispo agora está fora de ação. As brancas, naturalmente, contra-atacam com violência a posição aparentemente exposta do rei preto e, com muito bom julgamento, chegam a oferecer o bispo.
+
+▶ 18. hxg5 hxg5
+
+[[fen:r2qr1k1/1pp3b1/p1npb3/3N2pn/4Pp2/2PB1NB1/PP1Q1PP1/2KRR3@h6g5]]
+
+Tomar o bispo seria perigoso, se não ruim, enquanto o lance do texto cumpre o objetivo preto: deixar o bispo fora de ação.
+
+▶ 19. Th1 Bf7 20. Rb1
+
+[[fen:r2qr1k1/1pp2bb1/p1np4/3N2pn/4Pp2/2PB1NB1/PP1Q1PP1/1K1R3R@c1b1]]
+
+Este lance sem dúvida perde tempo. Como as brancas teriam de recuar o bispo para h2 cedo ou tarde, poderiam tê-lo feito já. Mas é duvidoso que, a esta altura, ainda fosse possível salvar a partida.
+
+▶ 20... Ce5 21. Cxe5 Txe5
+
+[[fen:r2q2k1/1pp2bb1/p2p4/3Nr1pn/4Pp2/2PB2B1/PP1Q1PP1/1K1R3R@e8e5]]
+
+Foi difícil decidir como retomar. Tomei com a torre para tê-la pronta para um possível ataque contra o rei.
+
+▶ 22. Bh2 Cf6
+
+[[fen:r2q2k1/1pp2bb1/p2p1n2/3Nr1p1/4Pp2/2PB4/PP1Q1PPB/1K1R3R@h5f6]]
+
+Com o bispo branco recuado, as pretas querem eliminar o cavalo branco bem instalado em d5, que bloqueia o bispo de f7. Pode-se dizer que o cavalo de d5 é a chave da defesa branca.
+
+▶ 23. g3
+
+[[fen:r2q2k1/1pp2bb1/p2p1n2/3Nr1p1/4Pp2/2PB2P1/PP1Q1P1B/1K1R3R@g2g3]]
+
+As brancas tentam não só dar jogo ao bispo, mas também desmontar os peões pretos para contra-atacar. A alternativa seria 23. Cxf6+ Dxf6, e as pretas ameaçariam ...Th5 e também ...De6. Repare que o problema das pretas em tudo isso é jogar sem a torre da dama; é isso que permite às brancas resistir mais tempo.
+
+▶ 23... Cxe4 24. Bxe4 Txe4 25. gxf4 c6 26. Ce3
+
+[[fen:r2q2k1/1p3bb1/p1pp4/6p1/4rP2/2P1N3/PP1Q1P1B/1K1R3R@d5e3]]
+
+26. Cg4 era a alternativa, mas de qualquer forma as brancas não resistiriam ao ataque. Deixo ao leitor a tarefa de verificar: as variantes são tantas que ocupariam espaço demais.
+
+▶ 26... Da5 27. c4 Dxd2 28. Txd2 gxf4 29. Cg4 Bg6
+
+[[fen:r5k1/1p4b1/p1pp2b1/8/2P1rpN1/8/PP1R1P1B/1K5R@f7g6]]
+
+Isto força o rei ao canto, onde ele cairá numa rede de mate.
+
+▶ 30. Ra1 Tae8
+
+[[fen:4r1k1/1p4b1/p1pp2b1/8/2P1rpN1/8/PP1R1P1B/K6R@a8e8]]
+
+Finalmente a torre da dama entra no jogo, e a batalha logo termina.
+
+▶ 31. a3
+
+[[fen:4r1k1/1p4b1/p1pp2b1/8/2P1rpN1/P7/1P1R1P1B/K6R@a2a3]]
+
+Se 31. Txd6, 31... Te1+ 32. Td1 T8e2.
+
+▶ 31... Te1+ 32. Txe1 Txe1+ 33. Ra2 Bf7 34. Rb3 d5
+
+[[fen:6k1/1p3bb1/p1p5/3p4/2P2pN1/PK6/1P1R1P1B/4r3@d6d5]]
+
+o caminho mais rápido para acabar a partida.
+
+▶ 35. Bxf4 dxc4+ 36. Rb4 c3 37. bxc3 Te4+ 38. c4 Txc4+
+
+[[fen:6k1/1p3bb1/p1p5/8/1Kr2BN1/P7/3R1P2/8@e4c4]]
+
+▶ 39. Ra5 Txf4 40. Td8+ Rh7 41. Td7 Be6
+
+[[fen:8/1p1R2bk/p1p1b3/K7/5rN1/P7/5P2/8@f7e6]]
+
+Uma partida muito animada.

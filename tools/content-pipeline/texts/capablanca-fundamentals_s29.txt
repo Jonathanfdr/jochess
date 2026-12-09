@@ -1,0 +1,145 @@
+# 29. Um final difícil: duas torres e peões
+
+Seguindo a ideia de que a melhor forma de aprender finais, assim como aberturas, é estudar as partidas dos mestres, damos mais dois finais de duas torres e peões. Como já dito, eles não são muito comuns, e o autor teve a sorte de jogar mais finais assim do que o habitual. Comparando com cuidado os finais já vistos (Exemplos 56 e 57) com os seguintes, o estudante terá uma ideia do método correto nesses casos; o procedimento é parecido em todos.
+
+Exemplo 60 — Da partida Capablanca–Kreymborg, campeonato do Estado de Nova York, 1910.
+
+[[fen:r4rk1/p5pp/2p5/3p1p2/2p5/2P1PP2/PPK2P1P/3R1R2]]
+
+É a vez das pretas. Pensando, sem dúvida, que seria fácil empatar (era só o que buscavam), contentaram-se com uma política de espera. Essa conduta sempre merece crítica e muitas vezes leva ao desastre. A melhor forma de defender posições assim é tomar a iniciativa e manter o adversário na defensiva.
+
+1... Tae8
+
+O primeiro lance já é errado: não há nada a ganhar com ele. As pretas deviam jogar ...a5, seguido de ...a4, a menos que as brancas jogassem b3. Isso fixaria a ala da dama. Depois poderiam decidir que demonstração fazer com as torres para manter as torres adversárias à distância.
+
+2. Td4
+
+Este lance não só impede ...c5, que as pretas pretendiam, como ameaça b3, seguido, depois de ...cxb3+, do ataque com uma ou duas torres contra o peão de a7.
+
+2... Tf6
+
+provavelmente com a ideia de uma demonstração no lado do rei com ...Tg6 e ...Tg2.
+
+3. b3 cxb3+ 4. axb3 Rf7 5. Rd3
+
+5. Ta1 deveria ser jogado agora, obrigando as pretas a defender com ...Te7. Mas as brancas não querem revelar o plano de imediato e despertar as pretas para o perigo; daí este lance, que parece visar a desmontagem dos peões pretos da ala da dama.
+
+5... Te7 6. Ta1 Re6
+
+Um erro: as pretas não percebem o perigo. Deviam jogar ...g5, ameaçando ...Th6 e, com essa demonstração contra o peão de h2, deter o ataque contra os peões da ala da dama, que agora vai se desenvolver.
+
+7. Ta6 Tc7
+
+Não podia jogar ...Rd6 por causa de c4, que ganharia pelo menos um peão. Isso por si só condena o lance anterior, ...Re6, que só tornou a situação praticamente sem esperança.
+
+8. Tda4 g5
+
+Agora forçado, mas um pouco tarde. Não podia jogar 8... Tff7, porque f4 deixaria o jogo preto completamente paralisado. As pretas finalmente acordam para o perigo e tentam se salvar com uma contra-demonstração no lado do rei, que deveriam ter iniciado antes. Claro que as brancas não podem jogar Txa7, por causa de ...Txa7 seguido de ...Ta6, recuperando o peão com vantagem.
+
+9. h4! g4
+
+As pretas estão numa posição muito desagradável. Se 9... gxh4 10. Txh4, ficariam muito mal: não podem recuar o rei nem fazer muita coisa com as torres. Teriam de jogar 10... h6, e as brancas responderiam 11. b4, ameaçando ganhar um peão com b5; ou, se não bastasse, Rd4, seguido da entrada do rei em c5 ou e5.
+
+10. Re2
+
+[[fen:8/p1r4p/R1p1kr2/3p1p2/R5pP/1PP1PP2/4KP2/8]]
+
+10... gxf3+
+
+De novo as pretas não podem jogar ...h5, porque f4 as deixaria paralisadas. O avanço do peão "h" deixaria seguro o peão branco de h4, e a torre do rei teria de recuar a f7 para defender a7. Então o rei preto não poderia ir a d7 (por causa do peão de a7), nem as pretas poderiam avançar um único peão. Já as brancas jogariam b4, ameaçando ganhar um peão com b5, ou primeiro Rd4 e depois, no momento certo, b5. Enquanto isso as pretas só poderiam marcar passo com uma das torres. Compare esse sistema de "engarrafamento" com o final do Exemplo 57: é muito parecido.
+
+11. Rxf3 Tff7 12. Re2
+
+Provavelmente errado. 12. b4 imediatamente era o lance certo. O lance do texto dá às pretas boas chances de empate.
+
+12... Rd6 13. b4 Tb7
+
+Isso nunca teria acontecido se as brancas tivessem jogado 12. b4, pois poderiam continuar com b5 depois de ...Rd6.
+
+14. h5
+
+[[fen:8/pr3r1p/R1pk4/3p1p1P/RP6/2P1P3/4KP2/8]]
+
+Não é bom. 14. f4 dava as melhores chances de ganhar à força. Se então 14... Tg7 15. h5 Tg2+ 16. Rd3 Th2 17. Txa7 Txa7 18. Txa7 Txh5 19. Ta6, com chances de vitória.
+
+14... h6
+
+As pretas perdem a última chance: 14... f4 empataria. Se então 15. exf4 Tbe7+! 16. Rf1 Txf4 17. Txa7 Te3!
+
+15. f4 Tg7 16. Rd3 Tge7 17. Ta1 Tg7 18. Rd4 Tg2 19. T6a2 Tbg7
+
+19... Tgb2 ofereceria mais resistência, mas a posição está perdida de qualquer jeito (fica para o estudante verificar).
+
+20. Rd3! Txa2 21. Txa2 Te7
+
+Nada adiantaria. Se 21... Tg1 22. Ta6! Td1+ 23. Rc2 Th1 24. b5 Txh5 25. Txc6+ Rd7 26. Ta6, e as brancas ganham facilmente.
+
+22. Tg2 Te6 23. Tg7 Te7 24. Tg8 c5
+
+As pretas estão desesperadas: veem que não conseguem mais defender os peões.
+
+25. Tg6+ Te6 26. bxc5+ Rd7 27. Tg7+ Rc6 28. Txa7 Rxc5 29. Tf7, e as pretas abandonam.
+
+Exemplo 61 — Da partida Capablanca–Janowski, Torneio Nacional de Nova York, 1913.
+
+[[fen:1k2r3/1ppr2pp/p1p2p2/5R2/4P3/1P1P3P/P1P3P1/5RK1]]
+
+O jogo preto tem a desvantagem do peão "c" dobrado, que, para piorar, não pode avançar: assim que as pretas jogam ...b6, as brancas respondem b4. É nisso que as brancas baseiam o plano. Vão impedir o avanço dos peões pretos da ala da dama e trazer o rei a e3. Depois, no momento certo, jogarão d4 e, por fim, e5 ou g5, forçando uma troca de peões e obtendo assim um peão passado na coluna "e". Veremos que esse plano foi executado durante a partida e deu às brancas a vantagem decisiva. Todo o jogo se baseou na chance de obter um peão passado na coluna "e", com o qual as brancas esperavam ganhar.
+
+1. g4
+
+já preparando g5 quando chegar a hora.
+
+1... b6
+
+As pretas querem jogar ...c5, mas as brancas, é claro, impedem.
+
+2. b4! Rb7
+
+Este rei deveria ir para o lado do rei, onde mora o perigo.
+
+3. Rf2 b5
+
+Com a ideia de jogar ...Rb6 e ...a5, seguido de ...axb4, para ter uma coluna aberta para a torre e uma contra-demonstração na ala da dama que freasse o avanço branco no outro lado. Mas as brancas também impedem isso.
+
+4. a4! Td4
+
+Claro que, se 4... bxa4, todos os peões pretos da ala da dama ficariam desmontados e isolados, e as brancas recuperariam facilmente o peão com qualquer torre na coluna "a".
+
+5. Tb1 Te5
+
+As pretas ainda querem jogar ...c5, mas, como é fácil prever que as brancas o impedirão de novo, o lance do texto é uma séria perda de tempo. As pretas deviam trazer o rei ao outro lado imediatamente.
+
+6. Re3 Td7 7. a5
+
+A primeira parte do plano estratégico branco está cumprida: os peões pretos da ala da dama estão, na prática, fixados.
+
+7... Te6
+
+Se 7... Txf5, 8. gxf5 daria às brancas um centro muito poderoso. Ainda assim, talvez fosse a melhor chance das pretas.
+
+8. Tbf1 Tde7 9. g5 fxg5 10. Txg5
+
+[[fen:8/1kp1r1pp/p1p1r3/Pp4R1/1P2P3/3PK2P/2P5/5R2]]
+
+A segunda parte do plano está cumprida. Resta saber se a vantagem basta para ganhar. As brancas não só têm um peão passado, como o rei está numa posição dominante no centro, pronto para apoiar o avanço dos peões, ir a c5 se necessário ou correr para a outra ala em caso de perigo. Além disso, uma torre branca domina a coluna aberta. A posição branca é superior e as chances de vitória, excelentes.
+
+10... Th6 11. Tg3 The6
+
+para impedir d4. Além disso, as pretas não querem deixar a torre na frente dos dois peões do lado do rei, que podem querer usar depois.
+
+12. h4 g6 13. Tg5 h6
+
+As brancas ameaçavam h5, que acabaria obrigando as pretas a capturar; então dobrariam as torres contra o peão isolado e o ganhariam, ou amarrariam totalmente as torres pretas. O lance do texto, porém, só ajuda as brancas; as pretas não tinham nada melhor que esperar. 13... Te5 não adiantaria muito: as brancas responderiam 14. Tf8 Te8 15. Txe5, e, qualquer que fosse a torre tomada, teriam jogo fácil. (O estudante deve estudar bem essas variantes.)
+
+14. Tg4 Tg7 15. d4 Rc8 16. Tf8+ Rb7
+
+16... Rd7 não ajudaria muito, mas, tendo feito o lance anterior, as pretas deveriam ser coerentes e jogá-lo.
+
+17. e5 g5 18. Re4 Tee7 19. hxg5 hxg5 20. Tf5 Rc8 21. Tgxg5 Th7 22. Th5 Rd7 23. Txh7 Txh7 24. Tf8 Th4+ 25. Rd3 Th3+ 26. Rd2 c5 27. bxc5 Ta3 28. d5, e as pretas abandonam.
+
+A tática vencedora em todos esses finais consistiu apenas em manter as torres adversárias presas à defesa de um ou mais peões, deixando as minhas livres para agir. É um princípio geral, que vale para qualquer fase da partida. Em termos gerais:
+
+Mantenha sua liberdade de manobra enquanto tolhe a do adversário.
+
+Há mais uma coisa de grande importância: o lado vencedor sempre teve um plano estratégico geral, executável com os meios disponíveis, enquanto o lado perdedor muitas vezes não tinha plano algum e apenas jogava conforme as necessidades do momento.

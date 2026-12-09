@@ -251,7 +251,7 @@ fun GameItem(context: ItemContext, game: ClassicGame) {
             if (ui.message.isNotBlank()) Text(ui.message, color = when (ui.good) { true -> Good; false -> Bad; null -> MaterialTheme.colorScheme.onSurface }, fontWeight = FontWeight.SemiBold)
             if (ui.answered) {
                 if (ui.plan.isNotBlank()) Panel { Labeled("Seu plano", ui.plan) }
-                Translatable(moment.explanation) { Text(it) }
+                Text(moment.explanation)
                 if (moment.alternatives.isNotBlank()) Labeled("Alternativas (Stockfish)", moment.alternatives)
                 ConceptChips(moment.concepts, library)
                 Button(model::continueGame, Modifier.fillMaxWidth().testTag("continue-game")) { Text("Continuar a partida") }

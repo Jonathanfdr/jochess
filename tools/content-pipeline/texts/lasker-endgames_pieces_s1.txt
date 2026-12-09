@@ -1,0 +1,39 @@
+# Finais com peças (1/3)
+
+O FINAL
+
+Assim como é difícil dizer exatamente onde termina a abertura, também é difícil dizer onde começa o final. Uma das principais características do final é a participação ativa do rei. É claro que o rei só pode se aventurar no campo de batalha depois da troca da maioria das peças, quando já não corre perigo de levar mate. Assim que um jogador obtém uma vantagem material que garante a vitória no final, procura chegar a ele trocando peças, pois ali o caminho para fazer valer a vantagem está claramente traçado.
+
+Primeiro é preciso saber qual é a vantagem mínima de forças necessária para forçar o mate. As posições em que o mate pode ser forçado podem ser mostradas com alguns exemplos típicos. Mas vou insistir sobretudo num ponto: a capacidade de julgar se um final a que se pode chegar por trocas está ganho ou não — em outras palavras, se pode ser reduzido a uma dessas posições típicas.
+
+O final é o domínio por excelência da estratégia de peões. Quase sempre um ou mais peões sobrevivem à troca das peças, e conhecer o final será valiosíssimo para avaliar as consequências dos lances de peão no meio-jogo — provavelmente o aspecto mais difícil da estratégia no xadrez.
+
+Para que os iniciantes acompanhem os capítulos seguintes, preciso lembrar algumas considerações elementares.
+
+Os finais simples, sem peões, são relativamente fáceis de entender. Consideremos primeiro um rei sem nenhuma tropa. Para forçar o mate é preciso dominar quatro casas: as quatro que ele controla depois de ser empurrado para um canto. Suponha que o rei preto foi levado para a8: o rei branco pode impedi-lo de ir a duas casas de cores diferentes, a7 e b7. Portanto as brancas precisam ainda de forças capazes de dominar outras duas casas de cores diferentes, a8 e b8. Como se vê, é necessário ter pelo menos a dama, ou uma torre, ou dois bispos, ou cavalo e bispo, ou dois cavalos. (Como empurrar o rei para o canto será mostrado a seguir.)
+
+Veremos que, no último caso (dois cavalos), é impossível empurrar o rei para o canto sem provocar o afogamento. Os mates de dama e de torre são tão simples que dou só um exemplo de cada, por completude.
+
+Posição 1 — Brancas: Ra1, Dh1. Pretas: Re5.
+
+[[fen:8/8/8/4k3/8/8/8/K6Q]]
+
+1. Rb2 Rd4 2. Rb3 Re5 3. Rc4 Rd6 4. De4 Rd7 5. Rc5 Rc8 6. Rc6 Rb8 7. Da4 (ou De7, ou Db4+...), e mate no lance seguinte (por exemplo 7... Rc8 8. Da8#).
+
+Posição 2 — Brancas: Rb3, Th2. Pretas: Re5.
+
+[[fen:8/8/8/4k3/8/1K6/7R/8]]
+
+1. Rc4 Rd6 2. Te2 Rc6 3. Te6+ Rd7 4. Rd5 Rc7 5. Rc5 Rd7 6. Te1 Rc7 7. Te7+ Rd8 8. Rd6 Rc8 9. Rc6 Rb8 10. Te1 Ra7 11. Te8 Ra6 12. Ta8#.
+
+Posição 3 — Brancas: Ra1, Bg1, Bg2. Pretas: Rh8.
+
+[[fen:7k/8/8/8/8/8/6B1/K5B1]]
+
+1. Rb2 Rg7 2. Rc3 Rf6 3. Rd4 Re6 4. Bh2 Rf6 5. Rd5 Rf5 6. Be5 Rg5 7. Re6 Rg4 8. Ba8 Rg5 9. Bf3 Rg6 10. Bf6 Rh6 11. Rf7 Rh7 12. Bg5 Rh8 13. Bd1 Rh7 14. Bc2+ Rh8 15. Bf6#.
+
+Dar mate com CAVALO E BISPO é mais difícil. Só é possível dar mate no canto da cor do bispo, como mostra o raciocínio seguinte. Uma posição de mate no canto que o bispo não domina teria de ser como a do Diagrama 42. Aqui o bispo anda em casas claras, e o cavalo, para dar o mate, precisa ir para uma casa clara — ou seja, vir de uma escura. Portanto, quando o bispo deu xeque no lance anterior e expulsou o rei, este tinha à disposição duas casas escuras e não precisava ir para o canto. Só leva mate por ter feito um lance errado.
+
+[[fen:5K1k/5N2/8/8/8/8/2B5/8]]
+
+Diagrama 42.

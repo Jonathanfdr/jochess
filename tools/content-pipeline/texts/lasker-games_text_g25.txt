@@ -1,0 +1,69 @@
+# Emanuel Lasker × Tarrasch
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa Francesa.
+
+▶ 1. e4 e6 2. d4 d5 3. Cc3 Cf6 4. Bg5 Bb4
+
+[[fen:rnbqk2r/ppp2ppp/4pn2/3p2B1/1b1PP3/2N5/PPP2PPP/R2QKBNR]]
+
+Esta linha de defesa, chamada variante McCutcheon, foi recomendada por Tarrasch durante muitos anos como a mais forte. A continuação mais óbvia, 5. e5, leva a complicações, e o veredito final ainda não foi dado. Depois de 5... h6, a melhor continuação é considerada 5. e5 h6 6. exf6 hxg5 7. fxg7 Tg8 8. h4 gxh4 9. Dh5 Df6 10. Dxh4 Dxg7.
+
+As brancas têm desenvolvimento fácil, enquanto as pretas, como na maioria das variantes da Francesa, têm dificuldade para pôr em jogo o bispo da dama. Depois de ...h6, não é aconselhável recuar o bispo (5. e5 h6 6. Bh4 g5 7. Bg3), pois ali o bispo fica fora de jogo, e o cavalo do rei preto, livre, pode ir a e4 para agir junto com o bispo de b4. A continuação de Lasker nesta partida é ao mesmo tempo simples e eficaz, e leva a um sistema de desenvolvimento inteiramente diferente.
+
+▶ 5. exd5 Dxd5
+
+[[fen:rnb1k2r/ppp2ppp/4pn2/3q2B1/1b1P4/2N5/PPP2PPP/R2QKBNR@d8d5]]
+
+Se as pretas retomam com o peão, precisam perder um tempo com o bispo para não ficar com um peão dobrado isolado depois de 6. Df3. O peão dobrado que as pretas podem ficar depois do lance do texto não seria isolado e, portanto, não necessariamente fraco. Poderia ser uma fraqueza se as pretas rocassem na ala do rei; do contrário, poderia até ser uma força, apoiando o avanço do peão "e" preto contra o centro branco.
+
+▶ 6. Cf3 c5
+
+[[fen:rnb1k2r/pp3ppp/4pn2/2pq2B1/1b1P4/2N2N2/PPP2PPP/R2QKB1R@c7c5]]
+
+6... c5? As pretas deviam manter a opção de rocar grande, para o caso de as brancas trocarem em f6; ...b6 e ...Bb7 seria melhor.
+
+▶ 7. Bxf6 gxf6 8. Dd2 Bxc3 9. Dxc3 Cd7 10. Td1 Tg8
+
+[[fen:r1b1k1r1/pp1n1p1p/4pp2/2pq4/3P4/2Q2N2/PPP2PPP/3RKB1R@h8g8]]
+
+▶ 11. dxc5 Dxc5 12. Dd2 Db6
+
+[[fen:r1b1k1r1/pp1n1p1p/1q2pp2/8/8/5N2/PPPQ1PPP/3RKB1R]]
+
+12... Db6 protege contra o mate em d8 antes de mover o cavalo. Mas isso seria mais bem feito com ...De7. Depois de ...Db6, o cavalo ainda não pode se mover, por causa de Bb5+.
+
+▶ 13. c3 a6 14. Dc2 f5 15. g3 Cc5 16. Bg2 Dc7
+
+[[fen:r1b1k1r1/1pq2p1p/p3p3/2n2p2/8/2P2NP1/PPQ2PBP/3RK2R@b6c7]]
+
+As pretas querem avançar o peão "e". As brancas, porém, impedem isso de imediato.
+
+▶ 17. De2 b5 18. O-O Bb7
+
+[[fen:r3k1r1/1bq2p1p/p3p3/1pn2p2/8/2P2NP1/PP2QPBP/3R1RK1@c8b7]]
+
+A posição preta tem fraquezas de sobra. O rei não pode rocar para um lugar seguro; a estrutura de peões é cheia de buracos e exposta a ataques. As brancas aproveitam isso plenamente e vencem de forma magistral, com poucos golpes.
+
+▶ 19. c4 b4 20. Dd2 Tb8
+
+[[fen:1r2k1r1/1bq2p1p/p3p3/2n2p2/1pP5/5NP1/PP1Q1PBP/3R1RK1@a8b8]]
+
+Agora as brancas não podem tomar o peão de b4, por causa de ...Bxf3. Mas elas não querem o peão: querem o rei.
+
+▶ 21. Dh6 Bxf3 22. Bxf3 De5 23. Tfe1 Dxb2 24. Df4 Tc8
+
+[[fen:2r1k1r1/5p1p/p3p3/2n2p2/1pP2Q2/5BP1/Pq3P1P/3RR1K1@b8c8]]
+
+▶ 25. Dd6 f6
+
+[[fen:2r1k1r1/7p/p2Qpp2/2n2p2/1pP5/5BP1/Pq3P1P/3RR1K1@f7f6]]
+
+Ameaçava-se mate em dois lances.
+
+▶ 26. Bh5+ Tg6 27. Bxg6+ hxg6 28. Txe6+
+
+[[fen:2r1k3/8/p2QRpp1/2n2p2/1pP5/6P1/Pq3P1P/3R2K1@e1e6]]
+
+As pretas abandonam.

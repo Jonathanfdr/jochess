@@ -1,0 +1,27 @@
+# Combinações elementares e cálculo (2/4)
+
+Antes de desenvolver o tema, vou estabelecer algumas regras elementares que facilitam o entendimento das combinações simples que surgem a cada passo no xadrez.
+
+Deixando de lado a pequena parcela de partidas em que o mate acontece com o tabuleiro cheio, uma partida normal pode ser descrita assim: os dois lados usam suas forças, com mais ou menos proveito, em manobras de ataque e defesa que levam aos poucos a trocas. Se um dos lados sai da luta com algum ganho material, em geral conseguirá forçar o mate no final; se ambos mantiverem a igualdade material com jogo cuidadoso, normalmente o resultado é empate.
+
+Veremos mais adiante que um único peão pode bastar para vencer, salvo raras exceções. Por isso adotamos este princípio para todas as combinações: evite perder material, mesmo que seja só um peão. É um bom hábito ver em cada peão uma futura dama; isso modera planos de ataque prematuros e impetuosos.
+
+Por outro lado, muitas vezes a vitória vem de um sacrifício de material no momento certo.
+
+Nesses casos, porém, o material sacrificado é compensado por alguma vantagem posicional. Como os princípios posicionais são difíceis para iniciantes, vou deixá-los para depois e tratar primeiro das combinações que envolvem material. Aprendamos um recurso simples, que facilita a maioria das combinações, no ataque e na defesa. É pura aritmética elementar, e o iniciante que a desprezar logo ficará em desvantagem material.
+
+O Diagrama 4 serve de exemplo:
+
+[[fen:4r2k/ppqnr1p1/2nbp2p/8/5P2/1P1N1N2/PB1QR1PP/4R1K1]]
+
+Diagrama 4.
+
+É a vez das pretas, e suponha que elas queiram jogar ...e5. Um iniciante provavelmente calcularia assim: avanço o peão, ele toma com o peão, meu cavalo toma, o dele também, depois meu bispo toma, e assim por diante. Isso é totalmente errado e só desperdiça tempo e energia.
+
+Quando chega ao terceiro ou quarto lance dessa sequência, o iniciante já esqueceu quais peças pretendia usar nos primeiros. O cálculo é bem simples feito assim: jogo ...e5; o peão é atacado por um peão, dois cavalos, um bispo e duas torres — seis vezes ao todo. É defendido por um bispo, dois cavalos, duas torres e a dama — também seis vezes. Portanto posso jogar ...e5, desde que as seis unidades pretas capturadas em e5 não valham mais que as seis brancas recapturadas. Aqui os dois lados perdem um peão, dois cavalos, duas torres e um bispo, sem perda material. Estabelecido isso, o avanço do peão pode ser feito sem medo.
+
+Portanto: numa combinação com várias trocas na mesma casa, basta contar as unidades que atacam e as que defendem e comparar seus valores — este último ponto nunca deve ser esquecido. Na posição seguinte, se as pretas jogassem ...Cdxe4 porque o peão de e4 é atacado três vezes e defendido só duas, seria um erro evidente de cálculo: as peças que defendem valem menos que as que atacam.
+
+(Comparar o valor das peças é difícil, pois depende muito das particularidades de cada posição; mas, em geral, as peças menores — bispo e cavalo — valem o mesmo; a torre vale uma peça menor mais um ou dois peões — ter torre contra peça menor é estar "com a qualidade a mais"; a dama vale duas torres ou três peças menores.)
+
+[[fen:4r1k1/2p1r1pp/1p1n1p2/8/4P3/2P3N1/PPB3PP/3R1K2]]

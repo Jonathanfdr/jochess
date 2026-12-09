@@ -1,0 +1,119 @@
+# Niemzowitsch × Tarrasch.  French Defence
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa Francesa (por transposição).
+
+▶ 1. e4 c5
+
+[[fen:rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR@c7c5]]
+
+Esta abertura se chama Defesa Siciliana. As brancas, porém, adotam uma continuação que leva a uma variante da Defesa Francesa.
+
+▶ 2. c3 e6 3. d4 d5 4. e5 Cc6 5. Cf3 Db6
+
+[[fen:r1b1kbnr/pp3ppp/1qn1p3/2ppP3/3P4/2P2N2/PP3PPP/RNBQKB1R@d8b6]]
+
+▶ 6. Bd3 cxd4
+
+[[fen:r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQK2R@c5d4]]
+
+As pretas buscam demonstrar que o peão de d4 é fraco. Mas esta partida parece provar que as brancas conseguem protegê-lo adequadamente, sustentando com isso também o peão de e5 de forma permanente. Por isso parece melhor atacar o próprio peão "e" e jogar ...f6 no quinto lance. Agora 6... Bd7 seria melhor que o lance do texto: as brancas, sem poder reforçar mais d4, teriam de jogar dxc5, e a proteção de e5 ficaria a cargo das peças, o que não é desejável.
+
+▶ 7. cxd4 Bd7
+
+[[fen:r3kbnr/pp1b1ppp/1qn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQK2R@c8d7]]
+
+Não 7... Cxd4 8. Cxd4 Dxd4 9. Bb5+, ganhando a dama.
+
+▶ 8. Be2
+
+[[fen:r3kbnr/pp1b1ppp/1qn1p3/3pP3/3P4/5N2/PP2BPPP/RNBQK2R@d3e2]]
+
+O bispo não pode ir a c2 por causa de ...Cb4 e ...Bb5.
+
+▶ 8... Cge7 9. b3 Cf5 10. Bb2
+
+[[fen:r3kb1r/pp1b1ppp/1qn1p3/3pPn2/3P4/1P3N2/PB2BPPP/RN1QK2R@c1b2]]
+
+Agora o centro branco está a salvo de novos ataques. É verdade que as brancas perderam o direito de rocar, mas, como dominam a ala do rei, onde as pretas nada podem empreender, não há mal em b3, como preparação para um "roque artificial".
+
+▶ 10... Bb4+ 11. Rf1 Be7
+
+[[fen:r3k2r/pp1bbppp/1qn1p3/3pPn2/3P4/1P3N2/PB2BPPP/RN1Q1K1R@b4e7]]
+
+Contra 12. g4, que expulsaria o cavalo; agora viria ...Ch4.
+
+▶ 12. g3 a5
+
+[[fen:r3k2r/1p1bbppp/1qn1p3/p2pPn2/3P4/1P3NP1/PB2BP1P/RN1Q1K1R]]
+
+12... a5. Esta manobra é imprudente; as brancas respondem com 13. a4, lance necessário de qualquer modo para desenvolver o cavalo da dama por a3 — sua única chance de entrar em jogo, pois, enquanto o peão de d4 estiver atacado três vezes, as linhas do bispo e da dama não podem ser interrompidas. Essa é uma fraqueza do jogo branco, e as pretas precisavam impedir que o cavalo fosse expulso por g4. O lance correto era ...h5. Então as brancas também teriam de jogar h4 para impedir ...g5–g4, e as pretas poderiam jogar ...g6 e coordenar as torres. ...g6 seria necessário antes do roque, pois Bd3 atacaria o cavalo de f5, que então não poderia tomar o peão de d4 por causa de um xeque descoberto, por exemplo 12... O-O 13. Bd3 Cfxd4 14. Cxd4 Cxd4 15. Bxd4 Dxd4 16. Bxh7+, e Dxd4.
+
+No Diagrama 139, ...a5 não só é um lance perdido, como ainda permite a uma peça branca instalar-se de vez em b5. Também impede o cavalo de ir a a5, de onde a4 poderia ser respondido com ...Cb3.
+
+▶ 13. a4 Tc8 14. Bb5 Cb4
+
+[[fen:2r1k2r/1p1bbppp/1q2p3/pB1pPn2/Pn1P4/1P3NP1/1B3P1P/RN1Q1K1R@c6b4]]
+
+Todas essas escaramuças só resultam em troca de peças, e enquanto a torre do rei preta estiver fora de jogo, isso só pode favorecer as brancas.
+
+▶ 15. Cc3 Ca6
+
+[[fen:2r1k2r/1p1bbppp/nq2p3/pB1pPn2/P2P4/1PN2NP1/1B3P1P/R2Q1K1R@b4a6]]
+
+Para expulsar o bispo. As pretas deviam trocar o próprio bispo da dama, inativo, pois o bispo branco pode ficar eficaz na diagonal b1–h7, enquanto o bispo da dama preto não tem futuro.
+
+▶ 16. Rg2 Cc7 17. Be2 Bb4
+
+[[fen:2r1k2r/1pnb1ppp/1q2p3/p2pPn2/Pb1P4/1PN2NP1/1B2BPKP/R2Q3R@e7b4]]
+
+As pretas ainda não podem rocar, por causa de Bd3, que expulsaria o cavalo de f5.
+
+▶ 18. Ca2 Ca6 19. Bd3 Ce7 20. Tc1 Cc6 21. Cxb4 Caxb4
+
+[[fen:2r1k2r/1p1b1ppp/1qn1p3/p2pP3/Pn1P4/1P1B1NP1/1B3PKP/2RQ3R@a6b4]]
+
+▶ 22. Bb1
+
+[[fen:2r1k2r/1p1b1ppp/1qn1p3/p2pP3/Pn1P4/1P3NP1/1B3PKP/1BRQ3R]]
+
+Os últimos oito lances brancos completaram o desenvolvimento, e os bispos estão à espreita para atacar o rei preto. Enquanto isso, as pretas nada conseguiram. Ao contrário: trocaram o valioso bispo do rei e deixaram expulsar o cavalo do rei. A ala do rei preta está nua, e rocar seria perigoso. Se as pretas rocam agora, as brancas jogam Cg5, e as pretas precisam enfraquecer a posição com ...h6 ou ...g6; as brancas então avançam o peão "g" ou "h" e forçam uma troca, abrindo uma coluna para a torre. Por isso as pretas decidem abrir mão do roque e levar a torre do rei à coluna "f". Também para isso precisam antes jogar ...h6, e as brancas obtêm uma coluna aberta com g4–g5. A continuação está a seguir.
+
+▶ 22... h6 23. g4 Ce7 24. Txc8+ Bxc8 25. Ce1
+
+[[fen:2b1k2r/1p2npp1/1q2p2p/p2pP3/Pn1P2P1/1P6/1B3PKP/1B1QN2R@f3e1]]
+
+As brancas primeiro esperam para ver se as pretas vão rocar e, enquanto isso, tentam trocar o cavalo de b4, que controla c2 e d3.
+
+▶ 25... Tf8 26. Cd3 f6 27. Cxb4 Dxb4 28. exf6 Txf6 29. Bc1 Cc6
+
+[[fen:2b1k3/1p4p1/2n1pr1p/p2p4/Pq1P2P1/1P6/5PKP/1BBQ3R@e7c6]]
+
+▶ 30. g5 hxg5 31. Bxg5 Tf8 32. Be3 De7 33. Dg4
+
+[[fen:2b1kr2/1p2q1p1/2n1p3/p2p4/P2P2Q1/1P2B3/5PKP/1B5R@d1g4]]
+
+33. Dg4 impede as pretas de tentar libertar o bispo com ...e5. ...Bd7 é respondido com Bg6+. As brancas agora vencem com surpreendente rapidez, graças à maior mobilidade de suas peças.
+
+▶ 33... Df6 34. Tg1 Th8 35. Rh1 Th4
+
+[[fen:2b1k3/1p4p1/2n1pq2/p2p4/P2P2Qr/1P2B3/5P1P/1B4RK@h8h4]]
+
+Aqui as pretas poderiam resistir um pouco mais defendendo o peão de g7: 35... Rf8 36. Tg3 Th4 37. Dd1 Rg8 38. Bg5 Dxf2 39. Td3 Dxd4 40. Bxh4 Dxh4.
+
+▶ 36. Dg3 Txd4
+
+[[fen:2b1k3/1p4p1/2n1pq2/p2p4/P2r4/1P2B1Q1/5P1P/1B4RK@h4d4]]
+
+Obrigatório. Ameaçava-se Bg5, e depois de ...Th8, Dxg7 e a troca de damas, o peão "h" vence facilmente.
+
+▶ 37. Bxd4 Cxd4 38. Dxg7 Df3+ 39. Dg2 Dxg2+ 40. Txg2 Cxb3
+
+[[fen:2b1k3/1p6/4p3/p2p4/P7/1n6/5PRP/1B5K@d4b3]]
+
+▶ 41. h4
+
+[[fen:2b1k3/1p6/4p3/p2p4/P6P/1n6/5PR1/1B5K@h2h4]]
+
+As pretas abandonam.

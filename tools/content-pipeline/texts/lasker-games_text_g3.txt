@@ -1,0 +1,73 @@
+# Spielmann × Prokes
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Partida Vienense (compare com o capítulo de aberturas).
+
+▶ 1. e4 e5 2. Cc3 Cf6 3. f4 d5 4. fxe5 Cxe4
+
+[[fen:rnbqkb1r/ppp2ppp/8/3pP3/4n3/2N5/PPPP2PP/R1BQKBNR@f6e4]]
+
+▶ 5. Df3
+
+[[fen:rnbqkb1r/ppp2ppp/8/3pP3/4n3/2N2Q2/PPPP2PP/R1B1KBNR@d1f3]]
+
+Tirar a dama cedo contraria os princípios do jogo correto: o adversário muitas vezes ganha um tempo expulsando-a enquanto desenvolve uma peça menor. Aqui as pretas poderiam ter obtido vantagem desenvolvendo o cavalo da dama. Por exemplo: 5... Cc6 6. Cxe4 Cd4 7. Dd3 dxe4 8. Dxe4 Bf5, e as pretas ganham. Se, em vez disso, 6. Bb5, as pretas ficam melhor com 5... Cc6 6. Bb5 Cxc3 7. bxc3 Dh4+ 8. g3 De4+ 9. Dxe4 dxe4 10. Bxc6+ bxc6, com dois bispos em diagonais abertas. O peão dobrado não faz mal, pois as brancas não podem atacá-lo. A ameaça imediata preta é ...Ba6 ou ...Bf5, pressionando d3, e as brancas terão dificuldade para avançar o peão "d".
+
+▶ 5... f5
+
+[[fen:rnbqkb1r/ppp3pp/8/3pPp2/4n3/2N2Q2/PPPP2PP/R1B1KBNR@f7f5]]
+
+Este lance é discutível, pois o cavalo que ele quer apoiar pode ser expulso por d3. Por outro lado, se as brancas jogarem d3, as pretas impedem o avanço seguinte com ...d4, e então o peão de e5 fica inseguro e o bispo de f1 um tanto fechado.
+
+▶ 6. d3 Cxc3 7. bxc3 d4 8. Df2
+
+[[fen:rnbqkb1r/ppp3pp/8/4Pp2/3p4/2PP4/P1P2QPP/R1B1KBNR@f3f2]]
+
+8. Df2! As brancas oferecem o peão de c3 para poder reforçar o centro com d4 e liberar as peças. Proteger o peão seria inferior, por exemplo 8. Ce2 Cc6, ou 8. Bb2 dxc3 9. Bxc3 Bb4 10. Bxb4 Dh4+ 11. Df2 Dxb4+ 12. Dd2 Dd4.
+
+▶ 8... dxc3
+
+[[fen:rnbqkb1r/ppp3pp/8/4Pp2/8/2pP4/P1P2QPP/R1B1KBNR@d4c3]]
+
+8... dxc3? Seria melhor, claro, continuar o desenvolvimento com ...Cc6, que ao mesmo tempo mantém a pressão sobre d4.
+
+▶ 9. d4 Be6 10. Ch3
+
+[[fen:rn1qkb1r/ppp3pp/4b3/4Pp2/3P4/2p4N/P1P2QPP/R1B1KB1R@g1h3]]
+
+As brancas pretendem Cf4 para trocar o bispo. Depois disso, a posição preta nas casas brancas fica fraca, sobretudo na diagonal a2–g8, aberta pelo 5º lance preto, onde o bispo branco logo poderá atuar. A partida é instrutiva por mostrar o desenvolvimento dessa ideia.
+
+▶ 10... Be7 11. Cf4 Dd7 12. Cxe6 Dxe6 13. Bd3 g6
+
+[[fen:rn2k2r/ppp1b2p/4q1p1/4Pp2/3P4/2pB4/P1P2QPP/R1B1K2R@g7g6]]
+
+As pretas não conseguem impedir a ameaça branca De2 seguida de Bc4.
+
+▶ 14. De2 Dd5
+
+[[fen:rn2k2r/ppp1b2p/6p1/3qPp2/3P4/2pB4/P1P1Q1PP/R1B1K2R]]
+
+▶ 15. O-O Dxd4+
+
+[[fen:rn2k2r/ppp1b2p/6p1/4Pp2/3q4/2pB4/P1P1Q1PP/R1B2RK1@d5d4]]
+
+As pretas são gentis demais. A abertura de colunas no centro favorece as brancas, que podem usar as torres no ataque combinado. Em vez do lance do texto, desenvolver com ...Cc6 e ...O-O-O era a última chance, embora pequena, de salvar a partida.
+
+▶ 16. Be3 Dd5
+
+[[fen:rn2k2r/ppp1b2p/6p1/3qPp2/8/2pBB3/P1P1Q1PP/R4RK1@d4d5]]
+
+Se 16... Dxe5 17. Df2, seguido de Bd4, Be4, Tfe1 e Tad1: as pretas não têm defesa suficiente contra esse acúmulo de forças.
+
+▶ 17. Tad1 Da5 18. Bxf5
+
+[[fen:rn2k2r/ppp1b2p/6p1/q3PB2/8/2p1B3/P1P1Q1PP/3R1RK1@d3f5]]
+
+O final é rápido e fácil de entender.
+
+▶ 18... Tf8 19. Dg4 gxf5 20. Dh5+ Tf7 21. e6
+
+[[fen:rn2k3/ppp1br1p/4P3/q4p1Q/8/2p1B3/P1P3PP/3R1RK1@e5e6]]
+
+As pretas abandonam.

@@ -1,0 +1,81 @@
+# D. Janowski × J. R. Capablanca
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Havana, 1913
+
+▶ 1. d4 Cf6 2. Cf3 d6 3. Bg5 Cbd7 4. e3 e5
+
+[[fen:r1bqkb1r/pppn1ppp/3p1n2/4p1B1/3P4/4PN2/PPP2PPP/RN1QKB1R@e7e5]]
+
+▶ 5. Cc3 c6 6. Bd3 Be7 7. De2 Da5 8. O-O Cf8
+
+[[fen:r1b1kn1r/pp2bppp/2pp1n2/q3p1B1/3P4/2NBPN2/PPP1QPPP/R4RK1@d7f8]]
+
+▶ 9. Tfd1 Bg4
+
+[[fen:r3kn1r/pp2bppp/2pp1n2/q3p1B1/3P2b1/2NBPN2/PPP1QPPP/R2R2K1@c8g4]]
+
+Finalmente as pretas caminham para o desenvolvimento completo. A ideia desta abertura irregular é, sobretudo, deixar as brancas por conta própria. Na época, esse sistema de defesa não era tão conhecido quanto as formas regulares das aberturas de peão da dama. Se é correto ou não, ainda está por provar. Suas qualidades: mantém o centro intacto sem criar fraquezas e dá muita margem a manobras profundas e escondidas. O defeito é o tempo que as pretas levam para se desenvolver. É natural supor que as brancas usarão esse tempo para preparar um ataque bem concebido, ou para impedir o desenvolvimento completo das pretas, ou, não conseguindo, para obter alguma vantagem material concreta.
+
+▶ 10. h3 Bh5 11. dxe5 dxe5 12. Ce4 Cxe4
+
+[[fen:r3kn1r/pp2bppp/2p5/q3p1Bb/4n3/3BPN1P/PPP1QPP1/R2R2K1@f6e4]]
+
+Um erro muito sério. Considerei rocar, que era o lance certo, mas desisti por medo de que 13. Bxf6 gxf6 14. Cg3 Bg6 15. Cf5 desse às brancas uma posição ganha para o final. Certo ou errado, isso mostra como todas as fases da partida estão ligadas e como uma influi na outra.
+
+▶ 13. Bxe7 Rxe7 14. Bxe4 Bg6
+
+[[fen:r4n1r/pp2kppp/2p3b1/q3p3/4B3/4PN1P/PPP1QPP1/R2R2K1@h5g6]]
+
+Não é bom. O lance natural e correto seria ...Ce6, para pôr em jogo todas as peças pretas. ...Bxf3 de imediato também era bom: aliviaria a pressão sobre o peão de e5 e simplificaria o jogo.
+
+Aqui se vê como desrespeitar as razões lógicas elementares que regem uma posição muitas vezes põe o jogador em apuros. Sem dúvida fui influenciado pelo medo de Bf5, um lance muito ameaçador.
+
+▶ 15. Dc4 Ce6 16. b4 Dc7 17. Bxg6 hxg6 18. De4 Rf6
+
+[[fen:r6r/ppq2pp1/2p1nkp1/4p3/1P2Q3/4PN1P/P1P2PP1/R2R2K1@e7f6]]
+
+▶ 19. Td3
+
+[[fen:r6r/ppq2pp1/2p1nkp1/4p3/1P2Q3/3RPN1P/P1P2PP1/R5K1@d1d3]]
+
+19. h4, seguido de g4, talvez fosse uma forma mais vigorosa de conduzir o ataque. O ponto fraco preto é sem dúvida o peão de e5, que as pretas são obrigadas a defender com o rei. O lance do texto visa dobrar as torres, com o objetivo final de instalar uma delas em d6, apoiada por um peão em c5. As pretas só poderiam impedir isso jogando ...c5, o que criaria um "buraco" em d5, ou ...b6, que amarraria a dama preta à defesa do peão de c6 além do de e5, que ela já defende. Mas as pretas podem responder a tudo isso oferecendo a troca de torres, o que destrói os planos brancos. Por isso h4 parece o caminho certo para o ataque.
+
+▶ 19... Tad8 20. Tad1 g5
+
+[[fen:3r3r/ppq2pp1/2p1nk2/4p1p1/1P2Q3/3RPN1P/P1P2PP1/3R2K1@g6g5]]
+
+Este lance prepara ...g6, que deixaria a posição preta segura. Infelizmente as pretas não levaram adiante o plano original.
+
+▶ 21. c4 Txd3
+
+[[fen:7r/ppq2pp1/2p1nk2/4p1p1/1PP1Q3/3rPN1P/P4PP1/3R2K1@d8d3]]
+
+21... g6 deixaria as pretas com um jogo perfeitamente seguro.
+
+▶ 22. Txd3 Td8
+
+[[fen:3r4/ppq2pp1/2p1nk2/4p1p1/1PP1Q3/3RPN1P/P4PP1/6K1@h8d8]]
+
+Um erro muito sério, que perde um peão. 22... g6 era o lance certo e deixaria as pretas com um jogo muito bom. Na verdade, chegando-se a um final simples, a posição do rei preto seria até uma vantagem.
+
+▶ 23. Txd8 Cxd8 24. h4
+
+[[fen:3n4/ppq2pp1/2p2k2/4p1p1/1PP1Q2P/4PN2/P4PP1/6K1@h3h4]]
+
+Isto ganha um peão, como logo se verá. As pretas não podem responder 24... Ce6, por causa de 25. hxg5+ Cxg5 26. Dh4, que ganha o cavalo cravado.
+
+▶ 24... gxh4 25. Dxh4+ Re6 26. Dg4+ Rf6 27. Dg5+ Re6 28. Dxg7 Dd6
+
+[[fen:3n4/pp3pQ1/2pqk3/4p3/1PP5/4PN2/P4PP1/6K1@c7d6]]
+
+▶ 29. c5 Dd5 30. e4 Dd1+ 31. Rh2 f6 32. Dg4+ Re7
+
+[[fen:3n4/pp2k3/2p2p2/2P1p3/1P2P1Q1/5N2/P4PPK/3q4@e6e7]]
+
+▶ 33. Cxe5 Dxg4 34. Cxg4 Ce6 35. e5 fxe5 36. Cxe5 Cd4
+
+[[fen:8/pp2k3/2p5/2P1N3/1P1n4/8/P4PPK/8@e6d4]]
+
+A partida seguiu mais alguns lances e, sem como deter o avanço dos dois peões passados brancos, as pretas abandonaram.

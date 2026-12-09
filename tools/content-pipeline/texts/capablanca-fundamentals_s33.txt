@@ -1,0 +1,83 @@
+# 33. A influência de um "buraco"
+
+A influência de um "buraco" já foi ilustrada na minha partida contra Blanco (seção 22), em que se viu o efeito das peças instaladas no buraco criado na casa e5.
+
+Exemplo 67 — Para ilustrar melhor o ponto, eis uma partida do Torneio Internacional de Havana, 1913. Gambito da Dama Recusado. Brancas: D. Janowski. Pretas: A. Kupchik.
+
+1. d4 d5 2. c4 e6 3. Cc3 Cf6 4. Bg5 Be7 5. e3 Cbd7 6. Bd3 dxc4 7. Bxc4 Cb6
+
+A ideia, claro, é instalar um cavalo em d5; mas, como será o outro cavalo que irá para lá, a manobra não parece lógica. O cavalo de b6 não faz nada além de impedir o desenvolvimento do próprio bispo da dama. O caminho normal, ...O-O seguido de ...c5, é mais razoável. Para uma bela ilustração de como jogar com as brancas nessa variante, veja a partida Janowski–Rubinstein, São Petersburgo, 1914.
+
+8. Bd3
+
+8. Bb3 tem seus méritos nesta posição, sobretudo a possibilidade de avançar logo o peão "e" depois de 8... Cfd5 9. Bxe7 Dxe7.
+
+8... Cfd5 9. Bxe7 Dxe7 10. Cf3
+
+Se o bispo branco estivesse em b3, as brancas poderiam jogar agora e4, como indicado na nota anterior; aqui não podem, por causa de ...Cf4, que ameaça não só o peão de g2 como também ...Cxd3+. Como o bispo do rei branco nunca deve ser trocado nesta abertura sem um bom motivo, as brancas não podem jogar e4.
+
+10... O-O 11. O-O Bd7 12. Tc1
+
+[[fen:r4rk1/pppbqppp/1n2p3/3n4/3P4/2NBPN2/PP3PPP/2RQ1RK1]]
+
+As brancas estão perfeitamente desenvolvidas e ameaçam ganhar um peão assim: Cxd5, Cxd5, e4, seguido de Txc7.
+
+12... c6
+
+O fato de as pretas serem praticamente forçadas a este lance para não perder um peão já basta para condenar todo o seu sistema de desenvolvimento. Elas jogaram ...Bd7 e agora precisam fechar a diagonal do próprio bispo, que por um tempo vale pouco mais que um peão. Na verdade, é difícil ver como esse bispo atacará alguma coisa. Além disso, é fácil ver que as brancas logo instalarão os dois cavalos em e5 e c5, e que as pretas não conseguirão expulsá-los sem enfraquecer seriamente o jogo, se é que conseguirão. Por tudo isso, provavelmente teria sido melhor jogar ...Cxc3, livrando-se de um dos cavalos brancos antes de assumir essa posição defensiva. Nesses casos, quanto menos peças no tabuleiro, maiores as chances de escapar.
+
+13. Ce4 f5
+
+Isto é praticamente um suicídio: cria um buraco em e5 para o cavalo branco, de onde será quase impossível expulsá-lo. Se as pretas pretendiam fazer esse lance, deviam tê-lo feito antes, quando ao menos teria o objetivo de impedir o cavalo branco de chegar a c5.
+
+14. Cc5 Be8 15. Ce5
+
+A posição dos cavalos brancos, especialmente o de e5, pode ser considerada ideal; um olhar basta para ver como dominam a posição. A questão agora é como as brancas tirarão todo o proveito dessa situação tão vantajosa. Veremos logo.
+
+[[fen:r3brk1/pp2q1pp/1np1p3/2NnNp2/3P4/3BP3/PP3PPP/2RQ1RK1]]
+
+15... Tb8
+
+Este lance não tem objetivo, a menos que seja seguido de ...Cd7. Como não é o caso, a torre poderia ter ido logo para c8, como faz depois.
+
+16. Te1 Tf6 17. Df3 Th6 18. Dg3 Tc8
+
+As brancas ameaçavam ganhar a qualidade com Cf7 ou Cg4.
+
+19. f3 Tc7 20. a3 Rh8 21. h3
+
+Talvez todas essas precauções sejam desnecessárias, mas as brancas sentem que têm tempo de sobra para preparar o ataque e querem estar seguras em tudo antes de começar.
+
+21... g5 22. e4 f4 23. Df2 Ce3
+
+Era melhor jogar ...Cf6 e tentar depois se livrar dos cavalos brancos com ...Cbd7.
+
+[[fen:4b2k/ppr1q2p/1np1p2r/2N1N1p1/3PPp2/P2BnP1P/1P3QP1/2R1R1K1]]
+
+24. Txe3
+
+Com este sacrifício de torre por cavalo e peão, as brancas obtêm uma posição esmagadora.
+
+24... fxe3 25. Dxe3 Cc8
+
+25... Cd7 era melhor, para se livrar de um dos dois cavalos brancos. Mesmo assim, haveria várias boas respostas, entre elas: 26. Ccxd7 Bxd7 27. Dxg5 Dxg5 28. Cf7+ Rg7 29. Cxg5, e com dois peões pela qualidade e a posição tão favorável, as brancas não teriam dificuldade em ganhar.
+
+26. Cg4 Tg6 27. e5 Tg7 28. Bc4 Bf7
+
+Todos esses lances são praticamente forçados e, como se vê, amarram cada vez mais a posição preta. As manobras brancas a partir do lance 24 são muito instrutivas.
+
+29. Cf6 Cb6
+
+Este cavalo errante não fez nada durante toda a partida.
+
+30. Cce4 h6 31. h4 Cd5 32. Dd2 Tg6 33. hxg5 Df8
+
+Se 33... hxg5, 34. Rf2, e as pretas ficariam indefesas.
+
+34. f4 Ce7 35. g4 hxg5 36. fxg5, e as pretas abandonam.
+
+Não há nada a fazer. Se 36... Bg8, 37. Dh2+ Rg7 38. Bxe6.
+
+Repare que, entre outras coisas, as brancas tiveram durante toda a partida o controle das casas pretas, principalmente e5 e c5.
+
+Daqui até o fim do livro, apresento uma coleção de partidas minhas, perdidas e ganhas, escolhidas para ilustrar os princípios gerais expostos nas páginas anteriores.

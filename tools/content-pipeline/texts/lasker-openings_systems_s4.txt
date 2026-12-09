@@ -1,0 +1,31 @@
+# Sistemas de abertura (4/10)
+
+As aberturas vistas até aqui dão uma ideia suficientemente clara de como combinar um desenvolvimento sólido com a tentativa de conquistar o centro depois de 1. e4 e5. Na maioria dos casos, como o peão central preto pode ser atacado por d4, o centro se desfaz cedo e, junto com isso, abrem-se as colunas "e" ou "d" para as torres. Por isso as partidas iniciadas assim costumam ser chamadas de "abertas", e todas as outras de "fechadas". Ultimamente essa distinção foi abandonada, com toda a razão, pois nas outras aberturas o centro também pode ser aberto às vezes. Chegamos a posições tipicamente fechadas quando as pretas não respondem 1. e4 com 1... e5, mas renunciam à casa e5 e ocupam d5, deixando às brancas a opção de travar os peões no centro com e5.
+
+Por princípio, não parece aconselhável às pretas responder 1. e4 com 1... d5. Embora o peão central branco desapareça depois de 2. exd5 Dxd5, as pretas perdem um tempo com 3. Cc3, e a dama não tem casa de onde não possa ser expulsa logo, a não ser d8 — o que equivaleria a admitir a inferioridade de todo o plano preto.
+
+Há dois lances que merecem consideração como preparação de ...d5: 1... e6 (Defesa Francesa)
+
+[[fen:rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPP2PPP/RNBQKBNR]]
+
+e 1... c6 (Defesa Caro-Kann). Depois de 2. d4 d5 chegamos às posições dos Diagramas 27 e 28, às quais devemos dedicar bastante atenção.
+
+Essas aberturas merecem estudo por serem exemplos especialmente interessantes da luta pelo centro.
+
+Já no terceiro lance as brancas precisam tomar uma decisão importante. Devem jogar e5 e impedir por muito tempo a abertura
+
+[[fen:rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR]]
+
+das colunas "e" e "d", ou seguir desenvolvendo as peças e deixar às pretas a opção de se antecipar ao fechamento do centro com ...dxe4?
+
+Vou tratar primeiro das partidas em que as brancas jogam e5, começando pela Defesa Francesa; depois disso a Caro-Kann será fácil de entender.
+
+A posição central que surge depois de 1. e4 e6 2. d4 d5 3. e5 divide o tabuleiro na diagonal, e é fácil reconhecer as grandes linhas que vão reger a partida. As brancas têm mais espaço no lado do rei, onde suas peças terão mais mobilidade e perspectivas de ataque. As chances pretas estão na ala da dama. Os dois lados terão de avançar mais peões para abrir caminho às torres e usá-las no ataque, pois elas não têm futuro nas colunas "e" e "d", como nas aberturas vistas antes.
+
+Os lances óbvios para isso são: para as brancas, o avanço do peão "f"; para as pretas, o do peão "c" e às vezes até do peão "b", quando o peão "c" não foi trocado pelo peão "d" branco e avançou até c4.
+
+Formam-se assim correntes de peões: as brancas com a cadeia d4–e5 apoiada por f4–f5; as pretas com d5–e6 e o avanço ...c5–c4.
+
+O ataque de peões branco é mais perigoso que o preto, porque é um assalto direto ao rei. Veremos que as pretas geralmente terão de suspender por um tempo as operações na ala da dama para conter a tempestade dos peões brancos no lado do rei. Tentarão isso com ...f6, atacando o centro branco, ou com ...f5, impedindo f5. Neste último caso as brancas só conseguem abrir uma brecha na barreira preta jogando também g4.
+
+Vejamos agora o desenvolvimento das peças que corresponde a essas estruturas. Se as brancas jogam e5 no terceiro lance, impedem o cavalo do rei preto de chegar a f6, de onde poderia ir a d7 — boa posição para apoiar o avanço ...c5. Mas o cavalo tem outras possibilidades: ir a h6 e f5, de onde participa do ataque ao peão branco de d4. Por isso as brancas precisam adiar f4, para não cortar a ação do bispo da dama sobre h6. Nesse caso, porém, o peão de e5 não tem apoio suficiente contra o ataque ...f6, e esse lance dá vantagem às pretas. As duas variantes principais que ilustram essas considerações são:

@@ -1,0 +1,109 @@
+# Dr. E. Lasker × J. R. Capablanca
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+São Petersburgo, 1914
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Bb5 a6 4. Bxc6
+
+[[fen:r1bqkbnr/1ppp1ppp/p1B5/4p3/4P3/5N2/PPPP1PPP/RNBQK2R@b5c6]]
+
+O objetivo deste lance é chegar logo a um meio-jogo sem damas, em que as brancas têm quatro peões contra três no lado do rei, enquanto a maioria preta do outro lado é em parte compensada pelo peão dobrado. Em troca, as pretas ficam com o par de bispos contra um só bispo branco.
+
+▶ 4... dxc6 5. d4 exd4 6. Dxd4 Dxd4 7. Cxd4 Bd6
+
+[[fen:r1b1k1nr/1pp2ppp/p1pb4/8/3NP3/8/PPP2PPP/RNB1K2R@f8d6]]
+
+A ideia das pretas é rocar do lado do rei: o rei deve ficar no lado mais fraco, para enfrentar mais tarde o avanço dos peões brancos. Em teoria há muito a dizer a favor desse raciocínio, mas seria difícil provar que na prática é o melhor sistema. Repare que, se todas as peças fossem trocadas agora, as brancas teriam na prática um peão a mais e, portanto, um final ganho.
+
+▶ 8. Cc3 Ce7
+
+[[fen:r1b1k2r/1pp1nppp/p1pb4/8/3NP3/2N5/PPP2PPP/R1B1K2R@g8e7]]
+
+Uma forma de desenvolvimento perfeitamente correta; de nenhuma outra maneira o cavalo preto sairia tão rápido nem tão bem. Nesta variante, e7 é a casa natural do cavalo: não obstrui os peões pretos e, em alguns casos, pode ir a g6. Há também a possibilidade de ir a d4 via c6, depois de ...c5.
+
+▶ 9. O-O O-O 10. f4
+
+[[fen:r1b2rk1/1pp1nppp/p1pb4/8/3NPP2/2N5/PPP3PP/R1B2RK1@f2f4]]
+
+Considerei este lance fraco na época e ainda considero. Deixa fraco o peão de e4, a menos que ele avance para e5, e permite às pretas cravar o cavalo com ...Bc5.
+
+▶ 10... Te8
+
+[[fen:r1b1r1k1/1pp1nppp/p1pb4/8/3NPP2/2N5/PPP3PP/R1B2RK1@f8e8]]
+
+O melhor. Ameaça ...Bc5; se Be3, então ...Cd5. Também impede Be3, por causa de ...Cd5 ou ...Bc5.
+
+▶ 11. Cb3 f6
+
+[[fen:r1b1r1k1/1pp1n1pp/p1pb1p2/8/4PP2/1NN5/PPP3PP/R1B2RK1@f7f6]]
+
+Preparando ...b6, seguido de ...c5 e ...Bb7, junto com ...Cg6, o que deixaria as brancas em grande dificuldade para enfrentar o ataque combinado contra os dois peões centrais.
+
+▶ 12. f5
+
+[[fen:r1b1r1k1/1pp1n1pp/p1pb1p2/5P2/4P3/1NN5/PPP3PP/R1B2RK1@f4f5]]
+
+Já se disse, erradamente, que este lance ganha a partida; eu adoraria ter essa posição de novo. Foram precisos vários erros meus para chegar enfim a uma posição perdida.
+
+▶ 12... b6 13. Bf4 Bb7
+
+[[fen:r3r1k1/1bp1n1pp/pppb1p2/5P2/4PB2/1NN5/PPP3PP/R4RK1@c8b7]]
+
+Jogado contra o meu próprio julgamento. O lance certo, claro, era 13... Bxf4. O Dr. Lasker dá esta variante: 13... Bxf4 14. Txf4 c5 15. Td1 Bb7 16. Tf2 Tad8 17. Txd8 Txd8 18. Td2 Txd2 19. Cxd2, e afirma que as brancas estão melhor. Mas, como Nimzowitsch observou logo depois da partida, 16... Tad8 não é o melhor. Com 16... Tac8, as brancas teriam grande dificuldade para empatar, pois não há boa forma de impedir ...Cc6, seguido de ...Ce5, ameaçando ...Cc4; e, se as brancas recuarem o cavalo de b3 para enfrentar a manobra, o cavalo preto vai a d4 e o peão de e4 vira alvo. Mesmo na variante de Lasker, qualquer vantagem desaparece se as pretas jogarem 19... Cc6, ameaçando ...Cb4 e ...Cd4, que não podem ser impedidos. Se 20. Cd5, 20... Cd4 garante às pretas pelo menos o empate. Na verdade, depois de 19... Cc6 as pretas ameaçam tantas coisas que é difícil ver como as brancas evitariam perder um ou mais peões.
+
+▶ 14. Bxd6 cxd6 15. Cd4
+
+[[fen:r3r1k1/1b2n1pp/pppp1p2/5P2/3NP3/2N5/PPP3PP/R4RK1@b3d4]]
+
+É curioso, mas verdade: eu não tinha visto este lance quando joguei 13... Bb7; senão teria jogado o correto, 13... Bxf4.
+
+▶ 15... Tad8
+
+[[fen:3rr1k1/1b2n1pp/pppp1p2/5P2/3NP3/2N5/PPP3PP/R4RK1@a8d8]]
+
+A partida ainda está longe de perdida: contra a entrada do cavalo, as pretas podem jogar depois ...c5, seguido de ...d5.
+
+▶ 16. Ce6 Td7 17. Tad1
+
+[[fen:4r1k1/1b1rn1pp/ppppNp2/5P2/4P3/2N5/PPP3PP/3R1RK1@a1d1]]
+
+Eu estava a ponto de jogar ...c5, seguido de ...d5, que achava suficiente para empatar, mas de repente fiquei ambicioso: pensei em jogar o lance do texto, 17... Cc8, e depois sacrificar a qualidade pelo cavalo de e6, ganhando um peão e deixando ainda mais fraco o peão de e4. Pretendia executar o plano antes ou depois de ...g5, conforme as circunstâncias. Analisemos 17... c5: se 18. Cd5 Bxd5 19. exd5 b5, uma análise cuidadosa mostra que as pretas nada têm a temer; o plano seria levar o cavalo a e5 via c8, b6 e c4, ou via d7. E se 18. Tf2 d5 19. exd5 Bxd5 20. Cxd5 (o melhor, pois 20. Tfd2 Bxe6 daria vantagem às pretas) 20... Txd5 21. Txd5 Cxd5, não há motivo para as pretas perderem.
+
+▶ 17... Cc8 18. Tf2 b5 19. Tfd2 Tde7 20. b4 Rf7 21. a3 Ba8
+
+[[fen:b1n1r3/4rkpp/p1ppNp2/1p3P2/1P2P3/P1N5/2PR2PP/3R2K1@b7a8]]
+
+Mudo de plano mais uma vez, e desta vez sem nenhuma boa razão. Se eu jogasse agora ...Txe6, fxe6+ Txe6, como pretendia quando recuei o cavalo para c8, duvido muito que as brancas conseguissem ganhar; no mínimo, seria extremamente difícil.
+
+▶ 22. Rf2 Ta7 23. g4 h6 24. Td3 a5 25. h4 axb4
+
+[[fen:b1n1r3/r4kp1/2ppNp1p/1p3P2/1p2P1PP/P1NR4/2P2K2/3R4@a5b4]]
+
+▶ 26. axb4 Tae7
+
+[[fen:b1n1r3/4rkp1/2ppNp1p/1p3P2/1P2P1PP/2NR4/2P2K2/3R4@a7e7]]
+
+Isto, claro, já não tem objetivo. Com uma partida ruim, as pretas se debatem atrás de um lance. Seria melhor jogar ...Ta3 para manter a coluna aberta e, ao mesmo tempo, ameaçar trazer o cavalo para b6 e c4.
+
+▶ 27. Rf3 Tg8 28. Rf4 g6
+
+[[fen:b1n3r1/4rk2/2ppNppp/1p3P2/1P2PKPP/2NR4/2P5/3R4@g7g6]]
+
+Ruim de novo. Os dois últimos lances brancos foram fracos, pois o rei branco nada faz ali; no 27º lance as brancas deviam ter jogado a torre para g3. Agora as pretas deviam jogar ...g5+. Perdida essa chance, as brancas fazem o que querem e concluem com muita precisão, enquanto as pretas ficam mais indefesas a cada lance. A partida não precisa de mais comentários, a não ser que meu jogo foi irresoluto do começo ao fim. Quando se faz um plano, é preciso executá-lo, se for possível. Quanto às brancas, considero muito fracos o 10º e o 12º lances; depois jogaram bem até o 27º lance, que foi ruim, assim como o 28º. O resto do jogo branco foi bom, provavelmente perfeito.
+
+▶ 29. Tg3 g5+ 30. Rf3 Cb6 31. hxg5 hxg5 32. Th3 Td7
+
+[[fen:b5r1/3r1k2/1nppNp2/1p3Pp1/1P2P1P1/2N2K1R/2P5/3R4@e7d7]]
+
+▶ 33. Rg3 Re8 34. Tdh1 Bb7 35. e5 dxe5 36. Ce4 Cd5
+
+[[fen:4k1r1/1b1r4/2p1Np2/1p1npPp1/1P2N1P1/6KR/2P5/7R@b6d5]]
+
+▶ 37. C6c5 Bc8 38. Cxd7 Bxd7 39. Th7 Tf8 40. Ta1 Rd8
+
+[[fen:3k1r2/3b3R/2p2p2/1p1npPp1/1P2N1P1/6K1/2P5/R7@e8d8]]
+
+▶ 41. Ta8+ Bc8 42. Cc5
+
+[[fen:R1bk1r2/7R/2p2p2/1pNnpPp1/1P4P1/6K1/2P5/8@e4c5]]

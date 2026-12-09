@@ -1,0 +1,67 @@
+# Capablanca × Aljechin
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Gambito da Dama Recusado (compare com o capítulo de aberturas).
+
+▶ 1. d4 d5 2. c4 c6 3. e3 Cf6 4. Cf3 e6
+
+[[fen:rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/4PN2/PP3PPP/RNBQKB1R@e7e6]]
+
+▶ 5. Cbd2 Cbd7 6. Bd3 Be7 7. O-O O-O 8. Dc2
+
+[[fen:r1bq1rk1/pp1nbppp/2p1pn2/3p4/2PP4/3BPN2/PPQN1PPP/R1B2RK1]]
+
+A dificuldade das pretas é desenvolver o bispo da dama, sobretudo depois do último lance branco, que impede ...e5. Se agora ...Dc7, as brancas jogam 9. e4, e a dama ou o cavalo pesam sobre e5, por exemplo 8... Dc7 9. e4 dxe4 10. Cxe4 e5 11. Ceg5 Bd6 12. c5, etc. As pretas devem, portanto, desenvolver o bispo em b7 com ...b6, ...Bb7 e ...c5. Tendo movido o peão "c" duas vezes, ficariam um tempo atrás do desenvolvimento habitual nesta abertura; ainda assim seria o mal menor. Nesta partida, o bispo não entra em jogo a tempo.
+
+▶ 8... dxc4 9. Cxc4 c5 10. Cce5 cxd4 11. exd4 Cb6 12. Cg5
+
+[[fen:r1bq1rk1/pp2bppp/1n2pn2/4N1N1/3P4/3B4/PPQ2PPP/R1B2RK1@f3g5]]
+
+Se as pretas tomam o peão, as brancas ganham tempo ameaçando a dama e põem todas as forças em jogo, enquanto a ala da dama preta continua sem desenvolvimento, por exemplo 12... Dxd4 13. Td1 Dc5 14. Cg4 g6 15. Be3 Da5 16. Tac1, com ataque forte. As pretas não precisam, é claro, tomar o peão, mas o lance do texto é valioso mesmo assim, pois a ameaça Df3–h3 provoca um avanço enfraquecedor de peão.
+
+▶ 12... g6 13. Cgf3 Rg7
+
+[[fen:r1bq1r2/pp2bpkp/1n2pnp1/4N3/3P4/3B1N2/PPQ2PPP/R1B2RK1@g8g7]]
+
+13... Rg7, impedindo a entrada do bispo em h6.
+
+▶ 14. Bg5 Cbd5 15. Tac1 Bd7 16. Dd2 Cg8
+
+[[fen:r2q1rn1/pp1bbpkp/4p1p1/3nN1B1/3P4/3B1N2/PP1Q1PPP/2R2RK1@f6g8]]
+
+Note como a fraqueza de h6 prejudica o jogo preto. O lance do texto cobre a casa fraca, mas ao mesmo tempo tira o cavalo de jogo. Em consequência, as brancas ganham a supremacia na ala da dama, e o cavalo não consegue voltar a tempo.
+
+▶ 17. Bxe7 Dxe7
+
+[[fen:r4rn1/pp1bqpkp/4p1p1/3nN3/3P4/3B1N2/PP1Q1PPP/2R2RK1@d8e7]]
+
+Não adiantaria tomar com o cavalo de g8, pois é preciso se defender da ameaça Cg4 e Dh6. Se o outro cavalo toma, segue 17... Cdxe7 18. Be4 Tb8 19. Tc3 e Tfc1.
+
+▶ 18. Be4 Bb5
+
+[[fen:r4rn1/pp2qpkp/4p1p1/1b1nN3/3PB3/5N2/PP1Q1PPP/2R2RK1@d7b5]]
+
+Isto leva a torre a uma casa melhor, mas já agora não há lance satisfatório. Talvez fosse melhor aparar a ameaça Bxd5 e Tc7 jogando 18... Dd6, embora depois de 19. Bxd5 o peão tivesse de retomar, por causa de Tc5 e Tfc1. Perder-se-ia então a chance de pressionar o peão "d" pela coluna aberta, que provavelmente era a intenção preta desde o início. Depois do lance do texto, porém, as brancas tomam a sétima fileira, e o jogo preto desmorona rapidamente.
+
+▶ 19. Tfe1 Dd6 20. Bxd5 exd5 21. Da5 a6 22. Dc7 Dxc7
+
+[[fen:r4rn1/1pq2pkp/p5p1/1b1pN3/3P4/5N2/PP3PPP/2R1R1K1@d6c7]]
+
+▶ 23. Txc7 h6
+
+[[fen:r4rn1/1pR2pk1/p5pp/1b1pN3/3P4/5N2/PP3PPP/4R1K1@h7h6]]
+
+Ameaçava-se Cg5 e Ce6+.
+
+▶ 24. Txb7 Tac8 25. b3 Tc2 26. a4 Be2 27. Ch4 h5
+
+[[fen:5rn1/1R3pk1/p5p1/3pN2p/P2P3N/1P6/2r1bPPP/4R1K1@h6h5]]
+
+27. Ch4! O peão "g" não pode ser salvo.
+
+▶ 28. Chxg6 Te8 29. Txf7+
+
+[[fen:4r1n1/5Rk1/p5N1/3pN2p/P2P4/1P6/2r1bPPP/4R1K1@b7f7]]
+
+As pretas abandonam.

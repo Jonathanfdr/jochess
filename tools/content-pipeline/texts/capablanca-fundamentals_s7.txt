@@ -1,0 +1,53 @@
+# 7. O controle do centro
+
+As quatro casas e4, d4, e5 e d5 são as casas centrais, e dominá-las é o que se chama controle do centro. Ele é muito importante: nenhum ataque violento tem êxito sem o controle de pelo menos duas dessas casas, talvez três. Muitas manobras de abertura têm como único objetivo controlar o centro, o que invariavelmente garante a iniciativa. Convém lembrar sempre disso, porque muitas vezes é a razão de uma série de lances que de outra forma não seriam bem compreendidos. Por ora vou comentar algumas aberturas escolhidas ao acaso e explicar os lances pelos princípios gerais; assim o estudante treina a mente na direção certa e terá menos dificuldade diante de uma situação nova e difícil.
+
+Exemplo 18.
+
+1. e4 e5 2. Cf3 d6
+
+Lance tímido: as pretas assumem logo uma atitude defensiva. Em princípio é errado; na abertura, sempre que possível, mova peças em vez de peões.
+
+3. d4
+
+As brancas passam imediatamente à ofensiva e buscam controlar o centro, para ter espaço onde desdobrar suas forças.
+
+3... Cd7
+
+As pretas não querem ceder o centro e preferem este lance a 3... Cc6, que seria a casa natural do cavalo. Mas em princípio o lance é errado: bloqueia o bispo da dama e, em vez de facilitar o jogo das peças pretas, tende a apertá-las.
+
+4. Bc4 h6
+
+As pretas pagam pelo lance anterior. Uma abertura que obriga a um lance assim já está condenada. As brancas ameaçavam Cg5, e as pretas não podiam impedi-lo com 4... Be7, por causa de 5. dxe5 Cxe5 (se 5... dxe5 6. Dd5) 6. Cxe5 dxe5 7. Dh5: as brancas ganham um peão e ainda têm uma posição totalmente segura.
+
+5. Cc3 Cgf6 6. Be3 Be7 7. De2
+
+Repare que as brancas ainda não rocaram. Elas querem primeiro desdobrar suas forças e, com o último lance, obrigar as pretas a jogar c6 para dar espaço à dama, já que ameaçam Td1 seguido de dxe5. As alternativas das pretas acabariam obrigando-as a jogar exd4, abandonando o centro.
+
+7... c6 8. Td1 Dc7 9. O-O
+
+Com este lance as brancas completam o desenvolvimento, enquanto as pretas estão claramente apertadas. Um exame simples mostra que a posição branca é inatacável: não há pontos fracos, e as peças estão prontas para qualquer manobra que inicie o ataque. O estudante deve estudar este exemplo com cuidado: ele mostra que às vezes convém adiar o roque. Dei os lances como me vieram à cabeça, sem consultar livros de aberturas; nesta altura não interessa discutir detalhes técnicos que o estudante entenderá quando estiver mais avançado.
+
+Exemplo 19.
+
+1. e4 e5 2. Cf3 d6 3. d4 Bg4
+
+Lance ruim: viola o princípio de desenvolver pelo menos um cavalo antes dos bispos e, além disso, entrega um bispo por um cavalo, o que na abertura geralmente é ruim, a menos que haja compensação.
+
+4. dxe5 Bxf3
+
+4... dxe5 perde um peão (5. Dxd8+ Rxd8 6. Cxe5).
+
+5. Dxf3 dxe5 6. Bc4 Df6
+
+Se 6... Cf6, 7. Db3 ganha um peão.
+
+7. Db3 b6 8. Cc3 c6
+
+Para impedir Cd5.
+
+[[fen:rn2kbnr/p4ppp/1pp2q2/4p3/2B1P3/1QN5/PPP2PPP/R1B1K2R]]
+
+As pretas não têm nenhuma peça desenvolvida além da dama, enquanto as brancas já têm bispo e cavalo em jogo e podem obter vantagem rapidamente jogando Cd5 mesmo assim. Fica para o estudante analisar as muitas variantes dessa posição.
+
+Esses exemplos mostram a aplicação prática dos princípios. Fica o aviso: no início da partida, não jogue peões em vez de peças — especialmente h3 e a6, lances muito comuns entre iniciantes.

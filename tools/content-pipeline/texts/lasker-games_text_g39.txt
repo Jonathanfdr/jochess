@@ -1,0 +1,65 @@
+# Rotlewi × Rubinstein
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Gambito da Dama Recusado.
+
+▶ 1. d4 d5 2. Cf3 e6 3. e3 c5 4. c4 Cc6
+
+[[fen:r1bqkbnr/pp3ppp/2n1p3/2pp4/2PP4/4PN2/PP3PPP/RNBQKB1R@b8c6]]
+
+▶ 5. Cc3 Cf6 6. dxc5 Bxc5 7. a3 a6 8. b4 Bd6
+
+[[fen:r1bqk2r/1p3ppp/p1nbpn2/3p4/1PP5/P1N1PN2/5PPP/R1BQKB1R@c5d6]]
+
+▶ 9. Bb2 O-O
+
+[[fen:r1bq1rk1/1p3ppp/p1nbpn2/3p4/1PP5/P1N1PN2/1B3PPP/R2QKB1R]]
+
+▶ 10. Dd2
+
+[[fen:r1bq1rk1/1p3ppp/p1nbpn2/3p4/1PP5/P1N1PN2/1B1Q1PPP/R3KB1R@d1d2]]
+
+As brancas não podem ganhar o peão de d5 com 10. cxd5 exd5 11. Cxd5 Cxd5 12. Dxd5 Bxb4+, pois o xeque descoberto ganha a dama. O lance do texto pretende trazer a torre da dama para atacar o peão "d". Mas seria mais correto fixar antes o alvo com cxd5, pois agora as pretas podem frustrar as intenções brancas jogando ...dxc4; mais cedo ou mais tarde ganharão um tempo ocupando a coluna "d" com uma torre e forçando a dama branca a recuar.
+
+▶ 10... De7
+
+[[fen:r1b2rk1/1p2qppp/p1nbpn2/3p4/1PP5/P1N1PN2/1B1Q1PPP/R3KB1R@d8e7]]
+
+10... De7! As pretas se oferecem para entregar o peão "d". Se as brancas aceitam o sacrifício, o ataque preto na coluna "d" fica mortal, pois as brancas perdem um tempo tirando a dama da linha da torre adversária, e o rei branco não tem tempo de se pôr a salvo, por exemplo 11. cxd5 exd5 12. Cxd5 Cxd5 13. Dxd5 Td8 14. Db3 Be6, seguido de ...Bxb4+... ou de golpes semelhantes.
+
+▶ 11. Bd3
+
+[[fen:r1b2rk1/1p2qppp/p1nbpn2/3p4/1PP5/P1NBPN2/1B1Q1PPP/R3K2R@f1d3]]
+
+11. Bd3? Aqui também cxd5 (seguido de Be2, Td1 e O-O) evitaria a perda de tempo, como indiquei na nota ao 10º lance. Agora as brancas perdem mais um tempo, pois as pretas trocam os peões e o bispo leva dois lances para chegar a c4, contra apenas um do bispo do rei preto. A perda de dois tempos na abertura deve ser fatal, e Rubinstein dá um exemplo impressionante disso nesta partida.
+
+▶ 11... dxc4 12. Bxc4 b5 13. Bd3 Td8 14. De2 Bb7 15. O-O Ce5
+
+[[fen:r2r2k1/1b2qppp/p2bpn2/1p2n3/1P6/P1NBPN2/1B2QPPP/R4RK1@c6e5]]
+
+A vantagem que as pretas obtêm com o último lance costuma ser das brancas nesta abertura. Mas aqui as brancas perderam dois tempos e as pretas assumiram a ofensiva, tendo além disso uma torre atuando na coluna "d".
+
+▶ 16. Cxe5 Bxe5 17. f4
+
+[[fen:r2r2k1/1b2qppp/p3pn2/1p2b3/1P3P2/P1NBP3/1B2Q1PP/R4RK1@f2f4]]
+
+A ameaça preta era ...Bxh2+, seguido de ...Dd6+ e ...Dxd3. Se as brancas respondem 17. Tfd1 Dc7, a dama ataca o peão de h2 e o cavalo. O lance do texto é insatisfatório, pois será necessário avançar o peão "e" para e4 ou e5, onde bloqueará a diagonal de um dos bispos.
+
+▶ 17... Bc7 18. e4 Tac8 19. e5 Bb6+ 20. Rh1 Cg4
+
+[[fen:2rr2k1/1b2qppp/pb2p3/1p2P3/1P3Pn1/P1NB4/1B2Q1PP/R4R1K]]
+
+20... Cg4!! O início de sacrifícios magníficos. 21. Dxg4 não pode ser jogado, por causa de ...Txd3 e ...Td2, etc.
+
+▶ 21. Be4 Dh4 22. g3
+
+[[fen:2rr2k1/1b3ppp/pb2p3/1p2P3/1P2BPnq/P1N3P1/1B2Q2P/R4R1K@g2g3]]
+
+Depois de 22. h3, as pretas também vencem em grande estilo: 22. h3 Txc3 23. Dxg4 Dxg4 24. hxg4 Bxe4 25. Bxc3 Td3, ameaçando ...Th6#; ou 22. h3 Txc3 23. Bxc3 Bxe4 24. Dxe4 Dg3 25. hxg4 Dh4#.
+
+▶ 22... Txc3 23. gxh4 Td2 24. Dxd2 Bxe4+ 25. Dg2 Th3
+
+[[fen:6k1/5ppp/pb2p3/1p2P3/1P2bPnP/P6r/1B4QP/R4R1K@c3h3]]
+
+22... Txc3!! 23. gxh4 Td2!! — e mate em h2 em seguida.

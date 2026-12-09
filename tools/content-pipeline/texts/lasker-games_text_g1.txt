@@ -1,0 +1,97 @@
+# Tartakower × Burn
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Gambito do Rei recusado (compare com o capítulo de aberturas).
+
+▶ 1. e4 e5 2. f4 Bc5 3. Cf3 d6 4. fxe5
+
+[[fen:rnbqk1nr/ppp2ppp/3p4/2b1P3/4P3/5N2/PPPP2PP/RNBQKB1R@f4e5]]
+
+Por princípio, esta troca não é recomendável, pois a abertura da coluna "d" aumenta a mobilidade da dama preta. As brancas não tiram proveito da coluna "f" enquanto o bispo preto de c5 impedir o roque. As brancas pretendem jogar c3 e d4, mas a manobra é duvidosa, e a abertura toda tem lances de peão demais. Nesta partida as pretas expõem sem ambiguidade os defeitos desse sistema.
+
+▶ 4... dxe5 5. c3 Cc6
+
+[[fen:r1bqk1nr/ppp2ppp/2n5/2b1p3/4P3/2P2N2/PP1P2PP/RNBQKB1R@b8c6]]
+
+As pretas não podem impedir d4 com ...Bg4, porque as brancas dariam xeque com a dama (Da4+) e descravariam o cavalo.
+
+▶ 6. b4
+
+[[fen:r1bqk1nr/ppp2ppp/2n5/2b1p3/1P2P3/2P2N2/P2P2PP/RNBQKB1R@b2b4]]
+
+O objetivo deste lance não é claro, pois b5 não ganha peão (7. b5 Ca5 8. Cxe5 Dh4+). Também não ajuda o desenvolvimento e só compromete os peões de b4 e c3.
+
+▶ 6... Bb6 7. Bb5 Cf6
+
+[[fen:r1bqk2r/ppp2ppp/1bn2n2/1B2p3/1P2P3/2P2N2/P2P2PP/RNBQK2R@g8f6]]
+
+Ataca o peão "e" branco, que perdeu seu apoio natural, o cavalo da dama (ainda em b1, e sem a casa c3). Nesta posição as pretas fazem bem em atacar o peão branco em vez de defender o próprio, porque uma coluna "e" aberta só pode beneficiá-las: podendo rocar, ocupam a coluna com a torre antes que as brancas ponham o rei em segurança.
+
+▶ 8. Cxe5
+
+[[fen:r1bqk2r/ppp2ppp/1bn2n2/1B2N3/1P2P3/2P5/P2P2PP/RNBQK2R@f3e5]]
+
+Seria melhor proteger o peão com De2 ou d3.
+
+▶ 8... O-O
+
+[[fen:r1bq1rk1/ppp2ppp/1bn2n2/1B2N3/1P2P3/2P5/P2P2PP/RNBQK2R]]
+
+O início de um ataque brilhante. Troque as brancas o bispo ou o cavalo, serão esmagadas.
+
+▶ 9. Cxc6
+
+[[fen:r1bq1rk1/ppp2ppp/1bN2n2/1B6/1P2P3/2P5/P2P2PP/RNBQK2R@e5c6]]
+
+Depois de 9. Bxc6 bxc6 10. Cxc6 De8, as pretas ganham; e 10. d4 Cxe4 11. O-O Cxc3 também perderia, pois as pretas ganham dois peões. É interessante ver com que rapidez a fraqueza de c3 é castigada.
+
+▶ 9... bxc6 10. Bxc6 Cxe4
+
+[[fen:r1bq1rk1/p1p2ppp/1bB5/8/1P2n3/2P5/P2P2PP/RNBQK2R@f6e4]]
+
+Agora as brancas não podem tomar nem o cavalo nem a torre. No primeiro caso, ...Dh4+ força o mate rapidamente; no segundo, ...Bf2+ seguido de ...Bg4+ ou ...Ba6+ ganha a dama.
+
+▶ 11. d4 Df6 12. Bxe4 Dh4+ 13. Rd2 Dxe4 14. Df3 Dh4
+
+[[fen:r1b2rk1/p1p2ppp/1b6/8/1P1P3q/2P2Q2/P2K2PP/RNB4R@e4h4]]
+
+▶ 15. g3
+
+[[fen:r1b2rk1/p1p2ppp/1b6/8/1P1P3q/2P2QP1/P2K3P/RNB4R@g2g3]]
+
+Não 15. Dxa8, por causa de ...Df2+ e a perda da dama por xeque descoberto do bispo.
+
+▶ 15... Dg5+ 16. De3 Dd5 17. Te1 Bg4 18. Rc2 a5
+
+[[fen:r4rk1/2p2ppp/1b6/p2q4/1P1P2b1/2P1Q1P1/P1K4P/RNB1R3@a7a5]]
+
+É o preço dos avanços prematuros.
+
+▶ 19. bxa5 Txa5 20. Ba3 c5
+
+[[fen:5rk1/5ppp/1b6/r1pq4/3P2b1/B1P1Q1P1/P1K4P/RN2R3@c7c5]]
+
+As pretas despedaçam a estrutura de peões branca, e os bispos e torres pretos ganham plena ação nas colunas e diagonais abertas.
+
+▶ 21. dxc5 Txa3 22. Cxa3
+
+[[fen:5rk1/5ppp/1b6/2Pq4/6b1/N1P1Q1P1/P1K4P/R3R3@b1a3]]
+
+Ou 22. cxb6 Txa2+ 23. Txa2 Dxa2+ 24. Rc1 Bf5, e as pretas vencem.
+
+▶ 22... Bxc5
+
+[[fen:5rk1/5ppp/8/2bq4/6b1/N1P1Q1P1/P1K4P/R3R3@b6c5]]
+
+O resto fala por si.
+
+▶ 23. De5 Bf5+ 24. Rb2 Db7+ 25. Rc1 Bxa3+ 26. Rd2 Td8+
+
+[[fen:3r2k1/1q3ppp/8/4Qb2/8/b1P3P1/P2K3P/R3R3@f8d8]]
+
+▶ 27. Re3 Td3+ 28. Rf2 Df3+ 29. Rg1 Td2 30. Db8+ Bf8
+
+[[fen:1Q3bk1/5ppp/8/5b2/8/2P2qP1/P2r3P/R3R1K1@a3f8]]
+
+As brancas abandonam.

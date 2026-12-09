@@ -1,0 +1,79 @@
+# 22. A força da ameaça
+
+No segundo caso, sem oportunidade de ataque direto, deve-se tentar aumentar as fraquezas que houver na posição adversária ou, se não houver nenhuma, criar uma ou mais. Ameaçar algo é sempre vantajoso, mas a ameaça só deve ser executada se render algo imediato. Mantida no ar, ela obriga o adversário a se precaver e a deixar material pronto para enfrentá-la; assim, ele pode deixar de ver, ou não conseguir aparar, um golpe em outro ponto. Executada a ameaça, ela deixa de existir, e o adversário fica livre para cuidar dos próprios planos. Uma das melhores manobras nesse tipo de jogo é fazer uma demonstração num lado, atraindo as forças adversárias para lá, e então, graças à maior mobilidade das peças, transferir rapidamente as forças para o outro lado e romper, antes que o adversário tenha tempo de levar até lá a defesa necessária.
+
+Um bom exemplo de jogo posicional é a partida a seguir.
+
+Exemplo 52 — Torneio Internacional de Havana, 1913. Defesa Francesa. Brancas: J. R. Capablanca. Pretas: R. Blanco.
+
+1. e4 e6 2. d4 d5 3. Cc3 dxe4 4. Cxe4 Cd7 5. Cf3 Cgf6 6. Cxf6+ Cxf6 7. Ce5
+
+[[fen:r1bqkb1r/ppp2ppp/4pn2/4N3/3P4/8/PPP2PPP/R1BQKB1R]]
+
+Este lance me foi mostrado pelo talentoso amador venezuelano M. Ayala. O objetivo é impedir que o bispo da dama preto se desenvolva por b7 depois de ...b6, o desenvolvimento habitual das pretas nesta variante. Em geral é ruim mover a mesma peça duas vezes na abertura antes de tirar as outras, e essa é a única objeção ao lance, que em tudo o mais é recomendável.
+
+7... Bd6 8. Df3
+
+[[fen:r1bqk2r/ppp2ppp/3bpn2/4N3/3P4/5Q2/PPP2PPP/R1B1KB1R]]
+
+Talvez 8. Bg5 fosse melhor. O lance do texto dá às pretas uma oportunidade que elas não aproveitam.
+
+8... c6
+
+8... c5 era o lance correto. Levaria a complicações em que as pretas talvez se sustentassem; pelo menos, o jogo das brancas seria muito difícil. O lance do texto não faz nada e deixa as pretas totalmente na defensiva. A ameaça velada ...Bxe5 seguida de ...Da5+ é facilmente aparada.
+
+9. c3 O-O 10. Bg5 Be7
+
+Ter de recuar o bispo mostra claramente que o plano de desenvolvimento das pretas é falho. Elas perderam muito tempo, e as brancas levam suas peças às casas mais agressivas sem qualquer obstáculo.
+
+11. Bd3 Ce8
+
+A alternativa era 11... Cd5. Senão as brancas jogariam Dh3 e as pretas seriam obrigadas a jogar ...g6 (não ...h6, por causa do sacrifício Bxh6), enfraquecendo seriamente o lado do rei.
+
+12. Dh3 f5
+
+As brancas já não têm ataque, mas obrigaram as pretas a criar uma fraqueza visível. Agora todo o plano das brancas será explorar essa fraqueza — o peão de e6 —, e o estudante pode ver como os princípios expostos são aplicados. Cada lance visa tornar o peão de e6 insustentável ou aproveitar a inatividade das peças pretas que o defendem para melhorar a posição branca em outros pontos.
+
+13. Bxe7 Dxe7 14. O-O Tf6 15. Tfe1 Cd6 16. Te2 Bd7
+
+Finalmente o bispo sai, não como peça de ataque, mas só para dar lugar à torre.
+
+17. Tae1 Te8 18. c4 Cf7
+
+Lance muito hábil: procura impedir f4 e tenta as brancas a jogar 19. Cxd7, seguido de Bxf5, o que seria ruim, como mostra a variante 19. Cxd7 Dxd7 20. Bxf5 Cg5 21. Dg4 Txf5 22. h4 h5 23. Dxf5 exf5 24. Txe8+ Rh7 25. hxg5 Dxd4. Mas sempre acontece nesses casos: se uma linha de ataque é prevista, há outra — e esta não é exceção, como se verá.
+
+[[fen:4r1k1/pp1bqnpp/2p1pr2/4Np2/2PP4/3B3Q/PP2RPPP/4R1K1]]
+
+19. d5! Cxe5
+
+Aparentemente a melhor forma de enfrentar as múltiplas ameaças brancas. 19... exd5 pioraria as coisas, porque o bispo branco acabaria pressionando o fraco peão de "e" pela casa c4.
+
+20. Txe5 g6 21. Dh4 Rg7 22. Dd4 c5
+
+Forçado: as brancas ameaçavam dxe6 e também dxc6.
+
+23. Dc3 b6
+
+23... Dd6 era melhor. Mas as pretas querem tentar as brancas a jogar dxe6, achando que logo recuperariam o peão com posição segura. Não é o caso, como as brancas demonstram rapidamente. Acrescento que, na minha opinião, a posição preta é insustentável de qualquer forma: todas as suas peças estão presas à defesa de um peão, enquanto as brancas estão livres.
+
+24. dxe6 Bc8
+
+[[fen:2b1r3/p3q1kp/1p2Prp1/2p1Rp2/2P5/2QB4/PP3PPP/4R1K1]]
+
+25. Be2!
+
+A manobra decisiva, no momento certo. Quando este bispo chegar a d5, todas as peças pretas ficarão inúteis.
+
+25... Bxe6 26. Bf3 Rf7 27. Bd5 Dd6
+
+Agora está claro que todas as peças pretas estão amarradas; resta às brancas achar o caminho mais rápido para decidir. Elas vão tentar colocar a dama em h6 e avançar o peão "h" até h5 para desmontar os peões que defendem o rei preto.
+
+28. De3 Te7
+
+Se 28... f4 29. Dh3 h5 30. Dh4 Te7 31. Dg5 Rg7 32. h4 Dd7 33. g3 fxg3 34. f4, e as pretas logo ficarão indefesas, pois só podem ganhar tempo com as peças enquanto as brancas preparam h5 e, no momento certo, Txe6, ganhando.
+
+29. Dh6 Rg8 30. h4 a6 31. h5 f4 32. hxg6 hxg6 33. Txe6, e as pretas abandonam.
+
+Comentando o jogo das brancas nesta partida, o Dr. Lasker disse na época que, analisado com cuidado, talvez não houvesse como melhorá-lo.
+
+Essas partidas aparentemente simples costumam ser as mais difíceis. A perfeição nelas é muito mais difícil de alcançar do que nas posições que pedem um ataque direto brilhante contra o rei, com sacrifícios de peças.

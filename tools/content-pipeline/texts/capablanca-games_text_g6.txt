@@ -1,0 +1,143 @@
+# O. Chajes × J. R. Capablanca
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Torneio Memorial Rice, 1916
+
+▶ 1. e4 e6 2. d4 d5 3. Cc3 Cf6 4. Bg5 Bb4
+
+[[fen:rnbqk2r/ppp2ppp/4pn2/3p2B1/1b1PP3/2N5/PPP2PPP/R2QKBNR@f8b4]]
+
+De todas as variantes da Defesa Francesa, esta é a que mais gosto, porque dá às pretas mais chances de tomar a iniciativa.
+
+▶ 5. e5
+
+[[fen:rnbqk2r/ppp2ppp/4pn2/3pP1B1/1b1P4/2N5/PPP2PPP/R2QKBNR@e4e5]]
+
+Embora eu considere 5. exd5 o melhor lance, há muito a dizer a favor deste — mas não da variante como um todo, que as brancas adotaram nesta partida.
+
+▶ 5... h6 6. Bd2 Bxc3 7. bxc3 Ce4 8. Dg4 Rf8
+
+[[fen:rnbq1k1r/ppp2pp1/4p2p/3pP3/3Pn1Q1/2P5/P1PB1PPP/R3KBNR@e8f8]]
+
+A alternativa, 8... g6, deixa muito fraco o lado do rei preto: as brancas, jogando h4, obrigariam as pretas a jogar ...h5, e depois o bispo branco, indo a d3, ameaçaria o enfraquecido peão de g6. Com o lance do texto as pretas abrem mão do roque, mas ganham tempo para atacar o centro e a ala da dama brancos.
+
+▶ 9. Bc1 c5
+
+[[fen:rnbq1k1r/pp3pp1/4p2p/2ppP3/3Pn1Q1/2P5/P1P2PPP/R1B1KBNR@c7c5]]
+
+Ameaça ...Dh4 e com isso neutraliza a ameaça branca de Ba3. Mostra que o último lance branco foi pura perda de tempo e só enfraqueceu a posição.
+
+▶ 10. Bd3 Da5 11. Ce2 cxd4 12. O-O dxc3 13. Bxe4 dxe4
+
+[[fen:rnb2k1r/pp3pp1/4p2p/q3P3/4p1Q1/2p5/P1P1NPPP/R1B2RK1@d5e4]]
+
+▶ 14. Dxe4 Cc6
+
+[[fen:r1b2k1r/pp3pp1/2n1p2p/q3P3/4Q3/2p5/P1P1NPPP/R1B2RK1@b8c6]]
+
+As pretas saem da abertura com um peão a mais. O desenvolvimento sofreu um pouco e há bispos de cores opostas, de modo que ainda não se pode dizer que a partida esteja ganha; mas as pretas certamente estão melhor: além do peão a mais, ameaçam o peão de e5, que precisa ser defendido, e isso lhes dará oportunidade de instalar o cavalo em d5 via e7. Com o cavalo em d5, o bispo irá a c6 via d7 assim que possível, e então serão as pretas que terão a iniciativa e decidirão o rumo da partida.
+
+▶ 15. Td1
+
+[[fen:r1b2k1r/pp3pp1/2n1p2p/q3P3/4Q3/2p5/P1P1NPPP/R1BR2K1@f1d1]]
+
+Para impedir ...Ce7, que seria respondido por Cxc3 ou, melhor ainda, por Ba3. O lance, porém, é estrategicamente errado: levando as peças para a ala da dama, as brancas perdem qualquer chance de um ataque decidido no lado do rei antes que as pretas estejam totalmente preparadas.
+
+▶ 15... g6 16. f4 Rg7 17. Be3
+
+[[fen:r1b4r/pp3pk1/2n1p1pp/q3P3/4QP2/2p1B3/P1P1N1PP/R2R2K1@c1e3]]
+
+Melhor seria 17. a4, para jogar Ba3. O bispo branco ficaria muito melhor na diagonal aberta do que aqui, onde só defende.
+
+▶ 17... Ce7 18. Bf2 Cd5
+
+[[fen:r1b4r/pp3pk1/4p1pp/q2nP3/4QP2/2p5/P1P1NBPP/R2R2K1@e7d5]]
+
+Este cavalo paralisa completamente o ataque: domina toda a situação e não há como expulsá-lo. Atrás dele as pretas podem desenvolver as peças com calma. Pode-se dizer que, estrategicamente, a partida está ganha para as pretas.
+
+▶ 19. Td3 Bd7 20. Cd4 Tac8 21. Tg3 Rh7 22. h4 Thg8
+
+[[fen:2r3r1/pp1b1p1k/4p1pp/q2nP3/3NQP1P/2p3R1/P1P2BP1/R5K1@h8g8]]
+
+▶ 23. h5 Db4
+
+[[fen:2r3r1/pp1b1p1k/4p1pp/3nP2P/1q1NQP2/2p3R1/P1P2BP1/R5K1@a5b4]]
+
+Para cravar o cavalo e estar pronta para voltar a e7 ou f8; também para impedir Tb1. Na verdade, quase todas essas precauções são desnecessárias, pois o ataque branco não leva a nada. Provavelmente as pretas deviam deixar tudo isso de lado e jogar ...Da4 agora, para seguir com ...f5, como fizeram depois, mas em circunstâncias menos favoráveis.
+
+▶ 24. Th3 f5
+
+[[fen:2r3r1/pp1b3k/4p1pp/3nPp1P/1q1NQP2/2p4R/P1P2BP1/R5K1@f7f5]]
+
+Não é o melhor, como as brancas logo provam. ...Df8 evitaria tudo, mas as pretas querem tomar a iniciativa de imediato e se lançam às complicações. Ainda assim, como se verá, o lance de modo algum perde.
+
+▶ 25. exf6 Cxf6 26. hxg6+ Txg6 27. Txh6+
+
+[[fen:2r5/pp1b3k/4pnrR/8/1q1NQP2/2p5/P1P2BP1/R5K1@h3h6]]
+
+Isto ganha a dama.
+
+▶ 27... Rxh6 28. Cf5+ exf5 29. Dxb4
+
+[[fen:2r5/pp1b4/5nrk/5p2/1Q3P2/2p5/P1P2BP1/R5K1@e4b4]]
+
+A posição é muito interessante. Pensei que seria possível montar um ataque tal contra o rei branco que ele não resistiria por muito tempo, mas me enganei — a menos que isso pudesse ser feito jogando primeiro ...Bc6, forçando g3, e depois ...Rh5. Segui um plano parecido, mas perdi um tempo muito importante com ...Tcg8, o que deu às brancas tempo para jogar Td1. Estou convencido de que ...Bc6 de imediato era o lance certo. As brancas seriam forçadas a jogar g3, e as pretas responderiam ...Rh5, que parece o melhor (o plano, claro, é jogar ...Th8 e depois ...Rg4, ameaçando mate, ou outro lance conforme as circunstâncias; em alguns casos é melhor jogar ...Rg4 primeiro), ou ...Ce4, que garante pelo menos o empate. Há tantas possibilidades nesta posição que seria impossível dar todas. Vale a pena o leitor examinar com cuidado as linhas indicadas.
+
+▶ 29... Tcg8
+
+[[fen:6r1/pp1b4/5nrk/5p2/1Q3P2/2p5/P1P2BP1/R5K1@c8g8]]
+
+Como dito, ...Bc6 era o melhor lance.
+
+▶ 30. g3 Bc6 31. Td1 Rh5
+
+[[fen:6r1/pp6/2b2nr1/5p1k/1Q3P2/2p3P1/P1P2B2/3R2K1@h6h5]]
+
+O plano, claro, como explicado, é ir a g4 no momento certo e ameaçar mate em h1; mas agora é tarde, pois a torre branca chegou a tempo de impedir a manobra. Em vez do lance do texto, as pretas deviam jogar ...Ce4, que lhes daria pelo menos o empate. Depois dele os papéis se invertem: agora são as brancas que têm a vantagem, e as pretas é que lutam pelo empate.
+
+▶ 32. Td6 Be4
+
+[[fen:6r1/pp6/3R1nr1/5p1k/1Q2bP2/2p3P1/P1P2B2/6K1@c6e4]]
+
+...Ce4 ainda era o lance certo, provavelmente a última chance de empatar contra o melhor jogo branco.
+
+▶ 33. Dxc3 Cd5 34. Txg6 Rxg6
+
+[[fen:6r1/pp6/6k1/3n1p2/4bP2/2Q3P1/P1P2B2/6K1@h5g6]]
+
+34... Cxc3 35. Txg8 Cxa2 não era melhor.
+
+▶ 35. De5 Rf7 36. c4 Te8 37. Db2 Cf6 38. Bd4 Th8
+
+[[fen:7r/pp3k2/5n2/5p2/2PBbP2/6P1/PQ6/6K1@e8h8]]
+
+▶ 39. Db5 Th1+ 40. Rf2 a6 41. Db6 Th2+ 42. Re1 Cd7
+
+[[fen:8/1p1n1k2/pQ6/5p2/2PBbP2/6P1/P6r/4K3@f6d7]]
+
+▶ 43. Dd6 Bc6 44. g4 fxg4 45. f5 Th1+ 46. Rd2 Re8
+
+[[fen:4k3/1p1n4/p1bQ4/5P2/2PB2p1/8/P2K4/7r@f7e8]]
+
+▶ 47. f6 Th7 48. De6+ Rf8 49. Be3 Tf7 50. Bh6+ Rg8
+
+[[fen:6k1/1p1n1r2/p1b1QP1B/8/2P3p1/8/P2K4/8@f8g8]]
+
+A maioria dos jogadores deve estar se perguntando, como os espectadores, por que não abandonei. É que, mesmo sabendo que a partida estava perdida, eu esperava pela seguinte variante, que Chajes quase jogou: 51. Dxg4+ Rh7 52. Dh5 Txf6 53. Bg5+ Rg7 54. Bxf6+ Cxf6, e embora as brancas tenham uma partida ganha, não é nada fácil. Se o leitor duvida, pegue as brancas contra um mestre e veja o que acontece. Meu adversário, que decidiu não correr riscos, jogou 51. Bg7 e acabou ganhando como se vê a seguir.
+
+▶ 51. Bg7 g3 52. Re2 g2 53. Rf2 Cf8 54. Dg4 Cd7
+
+[[fen:6k1/1p1n1rB1/p1b2P2/8/2P3Q1/8/P4Kp1/8@f8d7]]
+
+▶ 55. Rg1 a5 56. a4 Bxa4 57. Dh3 Txf6 58. Bxf6 Cxf6
+
+[[fen:6k1/1p6/5n2/p7/b1P5/7Q/6p1/6K1@d7f6]]
+
+▶ 59. Dxg2+ Rf8 60. Dxb7
+
+[[fen:5k2/1Q6/5n2/p7/b1P5/8/8/6K1@g2b7]]
+
+e, poucos lances depois, as pretas abandonaram.
+
+Uma partida muito bonita de Chajes a partir do 25º lance: as pretas, com a melhor posição, perderam várias chances, enquanto as brancas não perderam nenhuma.

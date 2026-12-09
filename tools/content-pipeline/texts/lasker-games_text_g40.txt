@@ -1,0 +1,99 @@
+# Rubinstein × Capablanca
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Gambito da Dama Recusado.
+
+▶ 1. d4 d5 2. Cf3 c5 3. c4 e6 4. cxd5 exd5
+
+[[fen:rnbqkbnr/pp3ppp/8/2pp4/3P4/5N2/PP2PPPP/RNBQKB1R@e6d5]]
+
+▶ 5. Cc3 Cc6 6. g3 Be6 7. Bg2 Be7 8. O-O Tc8
+
+[[fen:2rqk1nr/pp2bppp/2n1b3/2pp4/3P4/2N2NP1/PP2PPBP/R1BQ1RK1]]
+
+8... Tc8 não é satisfatório neste momento. Antes favorece uma combinação muito usada em posições semelhantes: a troca do bispo da dama preto e a pressão posterior sobre o peão "e" pelo bispo do rei branco na diagonal h3–c8. Devia-se jogar 8... Cf6, depois do qual dificilmente se poderia dizer que as brancas têm vantagem, por exemplo 9. Bg5 Ce4, ou 9. Be3 Cg4, ou 9. a3, ou 8... Cf6 9. dxc5 Bxc5 10. Bg5 Be7. Depois de 9. dxc5, porém, seria fraco retomar com a dama. Numa partida E. Cohn × Ed. Lasker (match, 1909) seguiu-se 8... Cf6 9. dxc5 Da5 10. Cg5 Dxc5 11. Be3 Da5 12. Db3, e as pretas já tiveram de entregar um peão: 12... O-O-O 13. Cxe6 fxe6 14. Bh3, etc.
+
+▶ 9. dxc5 Bxc5 10. Cg5 Cf6 11. Cxe6 fxe6 12. Bh3 De7
+
+[[fen:2r1k2r/pp2q1pp/2n1pn2/2bp4/8/2N3PB/PP2PP1P/R1BQ1RK1@d8e7]]
+
+▶ 13. Bg5
+
+[[fen:2r1k2r/pp2q1pp/2n1pn2/2bp2B1/8/2N3PB/PP2PP1P/R2Q1RK1@c1g5]]
+
+13. e4 é mais forte aqui, para jogar Bg5 depois de ...dxe4. 13... d4 seria então refutado por Cd5.
+
+▶ 13... O-O 14. Bxf6 Dxf6
+
+[[fen:2r2rk1/pp4pp/2n1pq2/2bp4/8/2N3PB/PP2PP1P/R2Q1RK1@e7f6]]
+
+Depois disto as brancas ganham um peão com uma combinação complicada e bem calculada. Capablanca não considerou a sutil resposta do 17º lance de Rubinstein; do contrário teria retomado com o peão. Mesmo nesse caso, porém, as chances brancas são boas no final que surge depois de 14... gxf6 15. Cxd5 exd5 16. Dxd5+ Rh8 17. Bxc8. As torres logo ficariam eficazes, com a ala do rei aberta.
+
+▶ 15. Cxd5 Dh6
+
+[[fen:2r2rk1/pp4pp/2n1p2q/2bN4/8/6PB/PP2PP1P/R2Q1RK1@f6h6]]
+
+...Bxf2+ falha por causa de 15... Bxf2+ 16. Rg2 Df7 17. Cf4.
+
+▶ 16. Rg2 Tcd8 17. Dc1
+
+[[fen:3r1rk1/pp4pp/2n1p2q/2bN4/8/6PB/PP2PPKP/R1Q2R2]]
+
+17. Dc1!
+
+▶ 17... exd5
+
+[[fen:3r1rk1/pp4pp/2n4q/2bp4/8/6PB/PP2PPKP/R1Q2R2@e6d5]]
+
+Se ...Txd5, as brancas trocam as damas e jogam Bxe6+.
+
+▶ 18. Dxc5 Dd2 19. Db5 Cd4 20. Dd3
+
+[[fen:3r1rk1/pp4pp/8/3p4/3n4/3Q2PB/PP1qPPKP/R4R2@b5d3]]
+
+Com um peão a mais, as brancas forçam a troca de damas. As pretas não podem impedi-la, pois 20... Dxb2 21. Tfb1 perde o cavalo, e 20... Db4 21. Tfd1 perde o peão "d" com Be6+.
+
+▶ 20... Dxd3 21. exd3 Tfe8 22. Bg4
+
+[[fen:3rr1k1/pp4pp/8/3p4/3n2B1/3P2P1/PP3PKP/R4R2@h3g4]]
+
+22. Tfe1 não impediria a entrada da torre preta: 22. Tfe1 Cc2 23. Txe8+ Txe8 24. Tc1 Te2 25. Bg4 Td2. As pretas recuperariam o peão e talvez até tivessem sucesso no final, com cavalo contra bispo.
+
+▶ 22... Td6 23. Tfe1 Txe1 24. Txe1 Tb6
+
+[[fen:6k1/pp4pp/1r6/3p4/3n2B1/3P2P1/PP3PKP/4R3@d6b6]]
+
+As pretas deviam primeiro levar o rei a f6 e manter a torre branca longe de e5. Não que o peão "d" seja de importância capital — o peão "b" compensa plenamente sua perda. Mas, como se jogou, o cavalo é expulso de sua posição dominante e o bispo mal colocado entra em jogo. Sem dúvida, mesmo depois do lance do texto o final é dificílimo, e exige toda a força de Rubinstein para ser vencido.
+
+▶ 25. Te5 Txb2 26. Txd5 Cc6 27. Be6+ Rf8 28. Tf5+ Re8
+
+[[fen:4k3/pp4pp/2n1B3/5R2/8/3P2P1/Pr3PKP/8@f8e8]]
+
+▶ 29. Bf7+ Rd7 30. Bc4 a6
+
+[[fen:8/1p1k2pp/p1n5/5R2/2B5/3P2P1/Pr3PKP/8@a7a6]]
+
+A única chance preta é o peão a mais na ala da dama. Trocar o cavalo pelo bispo com 30... Rd6 31. Tf7 Ce5 32. Txg7 Cxc4 levaria tempo demais, quando o tempo é tudo. As brancas limpariam enquanto isso a ala do rei, avançariam o peão "h" e, por fim, entregariam a torre pelo último peão preto quando ele chegasse perto da promoção; depois disso, os três peões passados venceriam facilmente contra a torre. Em geral, em finais de torre como este, é prudente avançar os peões do lado onde se tem um peão a mais, para obter um peão passado o quanto antes. Assim a torre adversária precisa vigiá-lo para que não promova, e a maior mobilidade da própria torre muitas vezes salva a partida mesmo diante de superioridade de peões.
+
+▶ 31. Tf7+ Rd6 32. Txg7 b5 33. Bg8 a5 34. Txh7 a4
+
+[[fen:6B1/7R/2nk4/1p6/p7/3P2P1/Pr3PKP/8@a5a4]]
+
+▶ 35. h4 b4 36. Th6+ Rc5 37. Th5+ Rb6 38. Bd5 b3
+
+[[fen:8/8/1kn5/3B3R/p6P/1p1P2P1/Pr3PK1/8@b4b3]]
+
+...Txf2+ é tentador mas inútil, pois as brancas jogam Bc4, seguido de Tb5+ e h5–h6, etc. Depois do lance do texto, as brancas têm uma continuação digna de problema, que calcularam com grande precisão.
+
+▶ 39. axb3 a3 40. Bxc6
+
+[[fen:8/8/1kB5/7R/7P/pP1P2P1/1r3PK1/8@d5c6]]
+
+Se agora ...a2, as brancas simplesmente jogam 40... a2 41. Tb5+ Ra6 e Tb8–a8.
+
+▶ 40... Txb3 41. Bd5 a2 42. Th6+
+
+[[fen:8/8/1k5R/3B4/7P/1r1P2P1/p4PK1/8@h5h6]]
+
+As pretas abandonam, pois a torre segura o peão "a": por exemplo 42... Ra5 43. Bc4, seguido de Ta6+; ou 42... Ra7 43. Th8, etc.

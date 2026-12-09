@@ -1,0 +1,105 @@
+# Capablanca × Bernstein
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Gambito da Dama Recusado.
+
+▶ 1. d4 d5 2. Cf3 Cf6 3. c4 e6 4. Cc3 Cbd7
+
+[[fen:r1bqkb1r/pppn1ppp/4pn2/3p4/2PP4/2N2N2/PP2PPPP/R1BQKB1R@b8d7]]
+
+▶ 5. Bg5 Be7 6. e3 c6 7. Bd3 dxc4
+
+[[fen:r1bqk2r/pp1nbppp/2p1pn2/6B1/2pP4/2NBPN2/PP3PPP/R2QK2R@d5c4]]
+
+Antes de iniciar esta manobra, que visa desenvolver a ala da dama, as pretas deviam rocar; do contrário o rei fica exposto a ataques perigosos e imediatos no centro.
+
+▶ 8. Bxc4 b5 9. Bd3 a6
+
+[[fen:r1bqk2r/3nbppp/p1p1pn2/1p4B1/3P4/2NBPN2/PP3PPP/R2QK2R@a7a6]]
+
+O sistema de abertura escolhido pelas pretas tem sido muito testado ultimamente. Parece um tanto artificial, pois o peão "c" leva dois lances para chegar a c5. Por outro lado, obtém-se a formação de peões em a6, b5 e c5, que pode ser impedida em outras variantes, por exemplo 6... O-O 7. Bd3 dxc4 8. Bxc4 a6 9. a4.
+
+▶ 10. e4 e5
+
+[[fen:r1bqk2r/3nbppp/p1p2n2/1p2p1B1/3PP3/2NB1N2/PP3PPP/R2QK2R]]
+
+O único lance plausível das pretas aqui parece ser 10... c5, e muitos críticos observaram que, depois de 10... c5 11. e5 cxd4 12. Ce4 Cxe4 13. Bxe4 Tb8 14. Bxe7 Dxe7 15. Dxd4 Dc5 (se 12. exf6, ...dxc3), o jogo estaria igual. Não é o caso, porém: no 15º lance as brancas não tomam o peão com a dama, e sim com o cavalo (10... c5 11. e5 cxd4 12. Ce4 Cxe4 13. Bxe4 Tb8 14. Bxe7 Dxe7 15. Cxd4), e as pretas não têm continuação satisfatória. Se tivessem rocado, poderiam jogar 15... Bb7, o que agora não é possível por causa de 16. Cc6 Bxc6 17. Bxc6, com vantagem posicional esmagadora para as brancas. A refutação branca do lance do texto é irrepreensível.
+
+▶ 11. dxe5 Cg4 12. Bf4 Bc5
+
+[[fen:r1bqk2r/3n1ppp/p1p5/1pb1P3/4PBn1/2NB1N2/PP3PPP/R2QK2R@e7c5]]
+
+Se 12... Dc7, as brancas jogariam Tc1, e as pretas ainda não poderiam retomar o peão "e", pois o peão de c6 fica en prise: 12... Dc7 13. Tc1 Cgxe5 14. Cxe5 Cxe5 15. Cd5 Dd6 16. Bxe5 Dxe5 17. Txc6, etc.
+
+▶ 13. O-O Dc7 14. Tc1 f6
+
+[[fen:r1b1k2r/2qn2pp/p1p2p2/1pb1P3/4PBn1/2NB1N2/PP3PPP/2RQ1RK1@f7f6]]
+
+De novo ...Cxe5 não é viável, pela perda do peão de c6, como se vê facilmente.
+
+▶ 15. Bg3 fxe5
+
+[[fen:r1b1k2r/2qn2pp/p1p5/1pb1p3/4P1n1/2NB1NB1/PP3PPP/2RQ1RK1@f6e5]]
+
+O jogo preto já não tem salvação. Se 15... Cgxe5, segue 15... Cgxe5 16. Cxe5 Cxe5 17. Cd5 Dd6 18. Bxe5 fxe5 19. Txc5, ou 16... fxe5 17. Dh5+ g6 18. Dh6.
+
+▶ 16. b4
+
+[[fen:r1b1k2r/2qn2pp/p1p5/1pb1p3/1P2P1n1/2NB1NB1/P4PPP/2RQ1RK1@b2b4]]
+
+16. b4! Agora as brancas iniciam um ataque brilhante e o levam até o fim sem dar às pretas um momento de descanso. Se as pretas tomam o peão, as brancas jogam Cd4... com muitas ameaças.
+
+▶ 16... Ba7 17. Bxb5
+
+[[fen:r1b1k2r/b1qn2pp/p1p5/1B2p3/1P2P1n1/2N2NB1/P4PPP/2RQ1RK1@d3b5]]
+
+O sacrifício é bastante óbvio, pois as brancas obtêm três peões pela peça e, além disso, arrastam o rei para o campo de batalha. Mas isso não diminui a beleza da partida, cheia de fases brilhantes.
+
+▶ 17... axb5 18. Cxb5 Dd8
+
+[[fen:r1bqk2r/b2n2pp/2p5/1N2p3/1P2P1n1/5NB1/P4PPP/2RQ1RK1@c7d8]]
+
+Ou 18... Db6 19. Cd6+ Re7 20. Cf5+, seguido de Dd6.
+
+▶ 19. Cd6+ Rf8 20. Txc6 Cb6
+
+[[fen:r1bq1k1r/b5pp/1nRN4/4p3/1P2P1n1/5NB1/P4PPP/3Q1RK1@d7b6]]
+
+A ameaça era 21. Dd5, ...Ch6 22. Cxc8 Txc8 23. Td6, etc. 20... Cdf6 de nada serve, por causa de 20... Cdf6 21. Db3 Ch6 22. Cxe5, ou 21... Dd7 22. Tfc1, etc.
+
+▶ 21. Bh4 Dd7 22. Cxc8 Dxc6
+
+[[fen:r1N2k1r/b5pp/1nq5/4p3/1P2P1nB/5N2/P4PPP/3Q1RK1@d7c6]]
+
+22. Cxc8! Não ...Txc8, por causa de 23. Dxd7. Agora as pretas estão uma torre inteira à frente, mas ela está tão fora de jogo quanto as peças da ala da dama. O rei é arrastado para uma rede de mate pela concentração de forças brancas superiores, e só escapa devolvendo a peça a mais.
+
+▶ 23. Dd8+ De8 24. Be7+ Rf7 25. Cd6+ Rg6 26. Ch4+ Rh5
+
+[[fen:r2Qq2r/b3B1pp/1n1N4/4p2k/1P2P1nN/8/P4PPP/5RK1@g6h5]]
+
+Se 26... Rh6, segue mate em três: cavalo de d6 a f5 com xeque, o outro cavalo dá xeque em g3... e Bg5#.
+
+▶ 27. Cxe8 Txd8 28. Cxg7+ Rh6 29. Cgf5+ Rh5 30. h3
+
+[[fen:3r3r/b3B2p/1n6/4pN1k/1P2P1nN/7P/P4PP1/5RK1@h2h3]]
+
+30. h3! Isto ameaça 31. hxg4+ Rxg4 32. f3+, seguido de g3# ou g4#. Se as pretas jogam 30... Tdg8, as brancas vencem assim: 30... Tdg8 31. hxg4+ Txg4 32. f3 Cc8+ 33. Rh2 Cxe7 34. fxg4+ Rxg4 35. Cxe7 Rxh4 36. Tf7. Se 30... Ch6 31. Cg7#.
+
+▶ 30... Cc8 31. hxg4+ Rxg4 32. Bxd8 Txd8 33. g3 Td2 34. Rg2 Te2
+
+[[fen:2n5/b6p/8/4pN2/1P2P1kN/6P1/P3rPK1/5R2@d2e2]]
+
+▶ 35. a4 Cb6 36. Ce3+ Rh5 37. a5 Cd7 38. Chf5 Cf6
+
+[[fen:8/b6p/5n2/P3pN1k/1P2P3/4N1P1/4rPK1/5R2@d7f6]]
+
+▶ 39. b5 Bd4 40. Rf3 Ta2 41. a6 Ba7 42. Tc1 Tb2
+
+[[fen:8/b6p/P4n2/1P2pN1k/4P3/4NKP1/1r3P2/2R5@a2b2]]
+
+▶ 43. g4+ Rg5 44. Tc7 Txf2+ 45. Rxf2 Cxg4+ 46. Rf3
+
+[[fen:8/b1R4p/P7/1P2pNk1/4P1n1/4NK2/8/8@f2f3]]
+
+As pretas abandonam.

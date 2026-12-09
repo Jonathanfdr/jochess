@@ -1,0 +1,139 @@
+# Marshall × Capablanca
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Gambito da Dama Recusado (compare com o capítulo de aberturas).
+
+▶ 1. d4 d5 2. c4 e6 3. Cc3 Cf6 4. Bg5 Be7
+
+[[fen:rnbqk2r/ppp1bppp/4pn2/3p2B1/2PP4/2N5/PP2PPPP/R2QKBNR@f8e7]]
+
+▶ 5. e3 Ce4
+
+[[fen:rnbqk2r/ppp1bppp/4p3/3p2B1/2PPn3/2N1P3/PP3PPP/R2QKBNR]]
+
+Lasker jogou este lance com sucesso em seu match contra Marshall, mas ele não se generalizou. As brancas devem obter o melhor jogo com 6. Bxe7 Dxe7 7. Dc2 Cxc3 8. Dxc3 ou 6. Bxe7 Dxe7 7. cxd5 Cxc3 8. bxc3 exd5 9. Db3: no primeiro caso porque o bispo da dama preto fica fora de jogo; no segundo, pela coluna "b" aberta. 7. Cxe4 é ruim, porque ...dxe4 impede o desenvolvimento natural do cavalo em f3, e as pretas podem obter um ataque depois de rocar, com ...f5–f4.
+
+▶ 6. Bxe7 Dxe7 7. Bd3
+
+[[fen:rnb1k2r/ppp1qppp/4p3/3p4/2PPn3/2NBP3/PP3PPP/R2QK1NR@f1d3]]
+
+Também é um bom lance, pois favorece o desenvolvimento.
+
+▶ 7... Cxc3 8. bxc3 dxc4
+
+[[fen:rnb1k2r/ppp1qppp/4p3/8/2pP4/2PBP3/P4PPP/R2QK1NR@d5c4]]
+
+Abrir mão do peão central, neste caso, não contraria o espírito da abertura, pois abre a única diagonal em que o bispo da dama preto pode operar.
+
+▶ 9. Bxc4 b6 10. Df3 c6 11. Ce2 Bb7 12. O-O O-O
+
+[[fen:rn3rk1/pb2qppp/1pp1p3/8/2BP4/2P1PQ2/P3NPPP/R4RK1@e8g8]]
+
+▶ 13. a4
+
+[[fen:rn3rk1/pb2qppp/1pp1p3/8/P1BP4/2P1PQ2/4NPPP/R4RK1@a2a4]]
+
+Este lance só pode ser bom se as brancas pretendem operar na ala da dama, talvez com Tfb1 e a5. Mas a posição da dama branca torna obrigatório outro plano. Por um lado, é racional concentrar forças onde a dama pode participar, neste caso na ala do rei. Por outro, a manobra mencionada não poderia ser executada aqui, pois as pretas impedem a5 com ...c5 e ...Cc6. Um caminho bastante óbvio era e4, tomando o centro; ...c5 seria então respondido com d5, e as torres brancas ficariam muito eficazes em d1 e e1. Nesta partida as brancas acabam mesmo iniciando um ataque na ala do rei, e portanto 13. a4 é claramente um lance perdido.
+
+▶ 13... c5 14. Dg3 Cc6 15. Cf4 Tac8
+
+[[fen:2r2rk1/pb2qppp/1pn1p3/2p5/P1BP1N2/2P1P1Q1/5PPP/R4RK1@a8c8]]
+
+O tentador ...e5 não pode ser jogado por causa de 15... e5 16. Cd5 Dd8 17. dxc5 Ca5 18. Tfd1. O lance do texto ameaça ...cxd4 e ganhar material na coluna "c".
+
+▶ 16. Ba2 Tfd8 17. Tfe1 Ca5
+
+[[fen:2rr2k1/pb2qppp/1p2p3/n1p5/P2P1N2/2P1P1Q1/B4PPP/R3R1K1@c6a5]]
+
+Isto ameaça ...Bc6, atacando o peão de a4. As brancas decidem entregá-lo logo, pensando, com razão, que um ataque direto deve ter boas chances, já que as pretas tiram duas peças de jogo ao capturar o peão.
+
+▶ 18. Tad1 Bc6 19. Dg4
+
+[[fen:2rr2k1/p3qppp/1pb1p3/n1p5/P2P1NQ1/2P1P3/B4PPP/3RR1K1@g3g4]]
+
+As pretas ainda não podem tomar o peão, por causa de Cxe6 e Bxe6+.
+
+▶ 19... c4 20. d5
+
+[[fen:2rr2k1/p3qppp/1pb1p3/n2P4/P1p2NQ1/2P1P3/B4PPP/3RR1K1]]
+
+20. d5? Não há necessidade de buscar complicações violentas. O caminho lógico era abrir às torres o acesso à ala do rei com e4. A continuação poderia ser 20. e4 Bxa4 21. Ch5 g6 22. e5 Bxd1 23. Txd1, seguido de Cf6+, com ataque forte; também depois de 21... f6 22. Td2, as chances de ataque brancas são boas. Depois do lance do texto, as pretas poderiam obter vantagem simplesmente trocando: 20... exd5 21. Cxd5 Bxd5 22. Txd5 Txd5 23. Dxc8+ Td8 24. Df5 g6 25. Dc2 Da3. Ao tomar o peão "a", porém, as pretas correm riscos graves.
+
+▶ 20... Bxa4 21. Td2 e5 22. Ch5 g6 23. d6 De6 24. Dg5 Rh8
+
+[[fen:2rr3k/p4p1p/1p1Pq1p1/n3p1QN/b1p5/2P1P3/B2R1PPP/4R1K1@g8h8]]
+
+As pretas sentem as fraquezas em f6 e h6 como muito incômodas. ...Txd6 perderia logo, por causa de 24... Txd6 25. Txd6 Dxd6 26. Dh6.
+
+▶ 25. Cf6 Txd6 26. Txd6 Dxd6 27. Bb1
+
+[[fen:2r4k/p4p1p/1p1q1Np1/n3p1Q1/b1p5/2P1P3/5PPP/1B2R1K1@a2b1]]
+
+27. Dh4 seria respondido com ...Rg7.
+
+▶ 27... Cc6
+
+[[fen:2r4k/p4p1p/1pnq1Np1/4p1Q1/b1p5/2P1P3/5PPP/1B2R1K1@a5c6]]
+
+As pretas precisam trazer as peças menores de volta para a defesa. Se conseguirem a tempo, o final se ganha facilmente na ala da dama.
+
+▶ 28. Bf5 Td8
+
+[[fen:3r3k/p4p1p/1pnq1Np1/4pBQ1/b1p5/2P1P3/5PPP/4R1K1@c8d8]]
+
+Não ...gxf5, por causa de Dh6.
+
+▶ 29. h4
+
+[[fen:3r3k/p4p1p/1pnq1Np1/4pBQ1/b1p4P/2P1P3/5PP1/4R1K1]]
+
+Os recursos de ataque brancos parecem inesgotáveis. Trocando as damas, as brancas poderiam recuperar o peão assim: 29. Bd7 Df8 30. Bxc6 Bxc6 31. Dxe5 Dd6 32. Cd7+ Dxe5 33. Cxe5 Be8 34. Cxc4 (29... Txd7? 30. Dh6). Mas mesmo então as pretas manteriam superioridade no final, graças à liberdade de seu peão passado e porque podem colocar a torre na sétima depois de ...b5. Isso explica por que Marshall prefere não recuperar o peão e partir para um ataque violento de resultado duvidoso. Mas Capablanca encontra o lance certo em todas as complicações que se seguem e acaba vencendo.
+
+▶ 29... Ce7 30. Ce4 Dc7 31. Df6+ Rg8 32. Be6
+
+[[fen:3r2k1/p1q1np1p/1p2BQp1/4p3/b1p1N2P/2P1P3/5PP1/4R1K1@f5e6]]
+
+32. Be6 agora é obrigatório. Se as brancas perdem tempo recuando o bispo, as pretas consolidam a posição com ...Cd5 e ...De7.
+
+▶ 32... fxe6
+
+[[fen:3r2k1/p1q1n2p/1p2pQp1/4p3/b1p1N2P/2P1P3/5PP1/4R1K1@f7e6]]
+
+32... Tf8 em vez de ...fxe6 seria refutado por 32... Tf8 33. Cg5 fxe6 34. Dxf8+, etc.
+
+▶ 33. Dxe6+
+
+[[fen:3r2k1/p1q1n2p/1p2Q1p1/4p3/b1p1N2P/2P1P3/5PP1/4R1K1@f6e6]]
+
+Melhor que Cg5, pois depois de ...Cd5 e Dxe6+ o rei preto encontra um refúgio seguro em g7.
+
+▶ 33... Rf8 34. Cg5 Cg8 35. f4
+
+[[fen:3r1kn1/p1q4p/1p2Q1p1/4p1N1/b1p2P1P/2P1P3/6P1/4R1K1@f2f4]]
+
+35. f4, para abrir a coluna para a torre.
+
+▶ 35... Te8 36. fxe5 Te7 37. Tf1+ Rg7 38. h5 Be8 39. h6+ Rh8
+
+[[fen:4b1nk/p1q1r2p/1p2Q1pP/4P1N1/2p5/2P1P3/6P1/5RK1@g7h8]]
+
+...Cxh6 falha por causa de Df6+.
+
+▶ 40. Dd6
+
+[[fen:4b1nk/p1q1r2p/1p1Q2pP/4P1N1/2p5/2P1P3/6P1/5RK1@e6d6]]
+
+As brancas tiram todo o proveito possível da posição, mas não conseguem concluir o ataque, pois as pretas concentraram as forças na defesa. As pretas ainda precisam tomar cuidado para evitar o mate, por exemplo 40... Dxd6 41. exd6 Txe3 42. Tf7, ou 41... Td7 42. Tf8.
+
+▶ 40... Dc5 41. Dd4
+
+[[fen:4b1nk/p3r2p/1p4pP/2q1P1N1/2pQ4/2P1P3/6P1/5RK1@d6d4]]
+
+Aqui as brancas podiam tentar 41. Dxc5 e Tf8. Haveria então a ameaça permanente de Txe8, por exemplo 41. Dxc5 bxc5 42. Tf8 Txe5 43. Cf3 Te7 44. Cg5, etc. Parece que as pretas teriam de devolver a peça no 43º lance para vencer; as brancas, porém, teriam então chances de empate, o que seria um desfecho à altura desta partida maravilhosa.
+
+▶ 41... Txe5 42. Dd7 Te7
+
+[[fen:4b1nk/p2Qr2p/1p4pP/2q3N1/2p5/2P1P3/6P1/5RK1@e5e7]]
+
+As brancas abandonam.

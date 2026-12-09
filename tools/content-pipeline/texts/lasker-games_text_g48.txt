@@ -1,0 +1,137 @@
+# Blackburne × Niemzowitsch
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Abertura irregular.
+
+▶ 1. e3 d6
+
+[[fen:rnbqkbnr/ppp1pppp/3p4/8/8/4P3/PPPP1PPP/RNBQKBNR@d7d6]]
+
+É por causa desta resposta preta que a abertura é irregular. Se as pretas tivessem jogado 1... d5, resultaria uma pacífica partida do peão da dama ou, depois de 2. f4, uma abertura Holandesa.
+
+▶ 2. f4 e5 3. fxe5 dxe5
+
+[[fen:rnbqkbnr/ppp2ppp/8/4p3/8/4P3/PPPP2PP/RNBQKBNR@d6e5]]
+
+As pretas têm a posição superior: possuem um peão no centro e suas peças estão mais livres.
+
+▶ 4. Cc3 Bd6
+
+[[fen:rnbqk1nr/ppp2ppp/3b4/4p3/8/2N1P3/PPPP2PP/R1BQKBNR@f8d6]]
+
+Como já vimos, é um pouco melhor desenvolver os cavalos antes dos bispos, pois a escolha de casas para estes fica menos limitada. A alternativa seria algo como ...Cf6, com ...Bg4 e ...Cc6 em seguida.
+
+▶ 5. e4
+
+[[fen:rnbqk1nr/ppp2ppp/3b4/4p3/4P3/2N5/PPPP2PP/R1BQKBNR@e3e4]]
+
+Agora as brancas também têm um peão no centro, mas estão um tempo atrás no desenvolvimento.
+
+▶ 5... Be6 6. Cf3 f6 7. d3 Ce7 8. Be3 c5 9. Dd2 Cbc6
+
+[[fen:r2qk2r/pp2n1pp/2nbbp2/2p1p3/4P3/2NPBN2/PPPQ2PP/R3KB1R@b8c6]]
+
+▶ 10. Be2 Cd4 11. O-O O-O 12. Cd1 Cec6 13. c3
+
+[[fen:r2q1rk1/pp4pp/2nbbp2/2p1p3/3nP3/2PPBN2/PP1QB1PP/R2N1RK1@c2c3]]
+
+Agora as pretas tiraram vantagem do domínio da casa d4. O avanço do peão "c" branco, forçado pela posição dominante do cavalo preto, deixou as brancas com um peão atrasado em d3.
+
+▶ 13... Cxe2+ 14. Dxe2 Te8
+
+[[fen:r2qr1k1/pp4pp/2nbbp2/2p1p3/4P3/2PPBN2/PP2Q1PP/R2N1RK1@f8e8]]
+
+Se agora as brancas jogam d4 e há uma troca geral, o peão "e" branco acaba se perdendo.
+
+▶ 15. Ch4
+
+[[fen:r2qr1k1/pp4pp/2nbbp2/2p1p3/4P2N/2PPB3/PP2Q1PP/R2N1RK1@f3h4]]
+
+O contra-ataque branco na ala do rei fica ameaçador, e as pretas precisam prosseguir suas operações na ala da dama com o máximo cuidado, pois a qualquer momento podem ter de concentrar as peças na defesa do rei.
+
+▶ 15... Bf8 16. Cf5 Rh8 17. g4 Dd7 18. Cf2 a5
+
+[[fen:r3rb1k/1p1q2pp/2n1bp2/p1p1pN2/4P1P1/2PPB3/PP2QN1P/R4RK1@a7a5]]
+
+As pretas querem abrir colunas na ala da dama.
+
+▶ 19. a3
+
+[[fen:r3rb1k/1p1q2pp/2n1bp2/p1p1pN2/4P1P1/P1PPB3/1P2QN1P/R4RK1@a2a3]]
+
+19. a3, liberando a torre de a1.
+
+▶ 19... b5 20. Tad1 Tab8 21. Td2 b4 22. axb4 axb4 23. c4 Ta8
+
+[[fen:r3rb1k/3q2pp/2n1bp2/2p1pN2/1pP1P1P1/3PB3/1P1RQN1P/5RK1@b8a8]]
+
+▶ 24. Df3 Ta2
+
+[[fen:4rb1k/3q2pp/2n1bp2/2p1pN2/1pP1P1P1/3PBQ2/rP1R1N1P/5RK1@a8a2]]
+
+Antes de tentar concretizar a vantagem na ala da dama, possibilitada pela fraqueza do peão "d" branco, as pretas deviam cuidar da ala do rei, onde as brancas reuniram uma quantidade alarmante de forças. Depois do lance do texto, a torre fica completamente fora de jogo.
+
+▶ 25. g5 g6
+
+[[fen:4rb1k/3q3p/2n1bpp1/2p1pNP1/1pP1P3/3PBQ2/rP1R1N1P/5RK1]]
+
+25... g6? As pretas deviam simplesmente jogar ...fxg5, com a seguinte continuação: 25... fxg5 26. Bxg5 Cd4 27. Cxd4 Dxd4 28. Be3 Dd6. Depois do lance do texto, o ataque branco é avassalador.
+
+▶ 26. Cg4
+
+[[fen:4rb1k/3q3p/2n1bpp1/2p1pNP1/1pP1P1N1/3PBQ2/rP1R3P/5RK1@f2g4]]
+
+26. Cg4! As brancas obtêm torre e dois peões por seus dois cavalos, o que em si é material equivalente. Neste caso, porém, a troca dá vantagem decisiva às brancas, pois as pretas precisam perder vários tempos para trazer a torre de volta à defesa do rei desprotegido.
+
+▶ 26... gxf5 27. Cxf6 Cd4
+
+[[fen:4rb1k/3q3p/4bN2/2p1ppP1/1pPnP3/3PBQ2/rP1R3P/5RK1@c6d4]]
+
+Se ...fxe4, as brancas vencem com 27... fxe4 28. Dh5 Df7 29. g6 Dxg6+ 30. Dxg6 e Cxe8.
+
+▶ 28. Df2 Dc6 29. Cxe8 Dxe8 30. Bxd4 exd4 31. exf5 Bd7
+
+[[fen:4qb1k/3b3p/8/2p2PP1/1pPp4/3P4/rP1R1Q1P/5RK1@e6d7]]
+
+▶ 32. Te1 Df7 33. Dh4 Ta8
+
+[[fen:r4b1k/3b1q1p/8/2p2PP1/1pPp3Q/3P4/1P1R3P/4R1K1@a2a8]]
+
+33. Dh4! Não ...Bxf5, por causa de 34. Tf2, seguido de Tef1.
+
+▶ 34. Tf2 Bc6 35. Dg4
+
+[[fen:r4b1k/5q1p/2b5/2p2PP1/1pPp2Q1/3P4/1P3R1P/4R1K1@h4g4]]
+
+A ameaça é abrir a coluna "h" com g6, atacando o rei com as torres.
+
+▶ 35... Te8 36. Txe8 Dxe8
+
+[[fen:4qb1k/7p/2b5/2p2PP1/1pPp2Q1/3P4/1P3R1P/6K1@f7e8]]
+
+36... Bxe8, para jogar ...Dh5, talvez fosse melhor: sem as damas no tabuleiro, as pretas teriam chances de vitória graças aos dois bispos. Mas então as brancas poderiam evitar a troca com 37. Df4 e tomar a coluna "e" com a torre.
+
+▶ 37. Te2 Dd7 38. Te6 Ba8
+
+[[fen:b4b1k/3q3p/4R3/2p2PP1/1pPp2Q1/3P4/1P5P/6K1@c6a8]]
+
+38... Ba8, para jogar ...Db7 ou ...Da7.
+
+▶ 39. g6 hxg6
+
+[[fen:b4b1k/3q4/4R1p1/2p2P2/1pPp2Q1/3P4/1P5P/6K1@h7g6]]
+
+39. g6! Se ...Db7, 40. Te8!; se ...Da7, 40. Dh4. As brancas vencem em qualquer caso.
+
+▶ 40. Txg6 Dh7 41. Dg3
+
+[[fen:b4b1k/7q/6R1/2p2P2/1pPp4/3P2Q1/1P5P/6K1@g4g3]]
+
+Ameaça De5+.
+
+▶ 41... Dh5 42. Tg4
+
+[[fen:b4b1k/8/8/2p2P1q/1pPp2R1/3P2Q1/1P5P/6K1@g6g4]]
+
+42. Tg4! As pretas abandonam.

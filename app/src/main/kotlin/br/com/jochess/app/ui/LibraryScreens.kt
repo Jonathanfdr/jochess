@@ -312,7 +312,7 @@ fun SectionScreen(id: String) {
                     BoardBox { ChessBoard(position, it, interactive = false, style = style) }
                     Row { TextButton({ nav.navigate(Routes.analysis(s.fen)) }) { Text(stringResource(R.string.analyze)) } }
                 }
-                Translatable(s.text) { RichText(it) }
+                RichText(s.text)
                 library.games["${s.id.substringBefore("/text/")}/${s.id.substringAfterLast('/')}"]?.takeIf { "/text/" in s.id }?.let { g ->
                     OutlinedButton({ nav.navigate(Routes.analysis(pgn = g.pgn)) }) { Text("Rever a partida no tabuleiro, lance a lance") }
                 }

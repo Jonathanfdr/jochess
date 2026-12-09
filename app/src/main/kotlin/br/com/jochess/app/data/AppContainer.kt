@@ -183,7 +183,6 @@ class AppContainer(val context: Context) {
         const val BOARD_THEME = "board.theme"
         const val BOARD_COORDINATES = "board.coordinates"
         const val TIMER = "timer.visible"
-        const val AUTO_TRANSLATE = "translate.auto"
         const val SYNC_FOLDER = "sync.folder"
         const val LICHESS_USER = "username.lichess"
         const val CHESSCOM_USER = "username.chesscom"

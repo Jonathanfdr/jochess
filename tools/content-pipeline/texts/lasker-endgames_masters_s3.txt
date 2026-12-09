@@ -1,0 +1,71 @@
+# Finais de partidas de mestres (3/4)
+
+As pretas querem jogar ...a5 para obter também um peão passado — a única chance de salvar a partida.
+
+27. h3 Rb8
+
+Agora ...a5 seria respondido por Cf5, forçando a troca e deixando um peão atrasado em b7; o peão de a5 acabaria caindo.
+
+28. Cf5 Bxf5 29. gxf5 Rc7
+
+[[fen:8/1pk3pp/p4p2/P1PP1P2/3K4/7P/8/8]]
+
+Diagrama 86.
+
+Pareceria que as pretas poderiam jogar aqui 29... g5, garantindo um peão passado e forçando o empate: depois de 30. h4 as pretas jogariam ...h6, e não é evidente como as brancas venceriam. Mas 29... g5 é respondido por fxg6 (en passant). A diferença nas estruturas de peões, que decide a favor das brancas, está em que o peão passado branco de d5 é inatacável, porque as pretas não conseguem tirar o apoio do peão de c5 com ...b6, enquanto o peão passado preto de f6 pode ser isolado a qualquer momento com h4–h5. As brancas colocariam o rei na coluna "g" e avançariam o peão "h"; os peões isolados seriam então presa fácil. Também depois do lance do texto as brancas avançam o peão "h" para forçar ...h6 e deixar as pretas só com lances de rei. O peão passado de d5 decide a partida.
+
+30. Re4 Rd7 31. Rf4 Re7 32. Rg4 Rd7 33. h4 Rc8 34. h5 h6
+
+Senão viria h6 e Rh5, etc.
+
+35. Rf4 Rd7 36. Re4 Rc7 37. d6+ Rc8 38. Rd5 Rd7 39. c6+ bxc6+
+
+(compare com o Diagrama 68)
+
+40. Rc5, e as pretas abandonam.
+
+IV. DA PARTIDA BIRD × JANOWSKI
+
+[[fen:6k1/p1B4p/8/P4p2/1P2p3/2P3P1/4K2P/r7]]
+
+Apesar da superioridade material, a vitória não é fácil para as pretas, por causa da ameaçadora formação de peões brancos na ala da dama. O rei preto precisa primeiro usar sua grande força como peça de final.
+
+1... Rf7 2. b5 Re6 3. b6 axb6 4. axb6 Rd7 5. Be5
+
+ameaçando b7. Mas, como as brancas precisam primeiro mover o bispo para proteger o peão, o peão de b6 se perde, e a manobra é incorreta. Indicado era 5. h3, ameaçando desmontar os peões pretos com g4 e capturá-los com o rei.
+
+5... Rc6 6. Bd4 Ta2+ 7. Re3 Txh2 8. Rf4 Td2! 9. g4 Txd4
+
+As pretas reduzem a posição a um final elementar teoricamente ganho: os dois peões passados brancos estão isolados e caem um a um, enquanto as pretas obtêm dois peões passados unidos e inatacáveis.
+
+10. cxd4 e3 11. Rxe3 fxg4 12. Rf4 h5 13. d5+ Rxb6 14. Re5 Rc7, e as brancas abandonam.
+
+V. DA PARTIDA STEINER × FORGÁCS (SZÉKESFEHÉRVÁR, 1907)
+
+[[fen:r7/p1p1kppp/1p6/4P3/1R6/3P4/P1P3PP/5K2]]
+
+As brancas têm a vantagem de uma torre mais ativa e a aproveitam de forma instrutiva.
+
+1. Tg4 g6
+
+As brancas provocam este lance para criar uma fraqueza em f6.
+
+2. Re2 Re6 3. Tf4 Tf8
+
+As pretas, naturalmente, não podem deixar a torre entrar na sétima fileira.
+
+4. d4 c5
+
+Este lance venceria a partida se as torres tivessem sido trocadas, pois o peão passado distante que as pretas obteriam na coluna "b" decidiria. Mas, apoiados pela torre ativa, os peões centrais brancos ficam irresistíveis. Em vez do lance do texto, era necessário ...f5 para liberar a torre.
+
+5. c3 cxd4 6. cxd4 f5
+
+Não fossem as torres, os peões centrais não ajudariam as brancas, pois as pretas obteriam um peão passado em cada ala.
+
+7. Rd3 g5 8. Tf2 Tc8 9. g4 f4
+
+Se 9... fxg4, 10. Tf6+ Re7 11. Th6 vence.
+
+10. h4 h6 11. hxg5 hxg5 12. Th2 Tf8 13. Th6+ Re7 14. d5 f3 15. Te6+ Rd7 16. Tf6!, e as pretas abandonam.
+
+Pois depois de 16... Txf6 17. exf6, as brancas capturam o peão de f3 e ainda alcançam o peão passado que as pretas obtêm na ala da dama; os peões de d5 e f6 são inatacáveis (...Re8, d6, ...Rf7, d7, etc.). As consequências de 16. Tf6 tinham de ser calculadas com precisão. Se, por exemplo, o peão "b" preto já estivesse em b5, as brancas perderiam: em quatro lances as pretas teriam um peão em a3 e o outro em b4; nesse tempo as brancas teriam tomado o peão de f3 e voltado à coluna "d". Então as pretas venceriam com ...b3, pois depois de axb3 o peão "a" promove sem ser molestado.

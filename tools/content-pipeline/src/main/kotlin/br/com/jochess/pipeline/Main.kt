@@ -1,6 +1,7 @@
 package br.com.jochess.pipeline
 
 import br.com.jochess.core.UciProcessEngine
+import br.com.jochess.core.Position
 import br.com.jochess.library.ContentJson
 import br.com.jochess.library.ContentPack
 import br.com.jochess.library.ContentValidator
@@ -38,10 +39,17 @@ fun main(args: Array<String>) = runBlocking {
                 "lasker" -> writePack("lasker", laskerPack(File(data, "pg/5614/book.txt"), args[1]), base)
                 "capablanca-games" -> writePack("capablanca-games", capablancaGamesPack(File(data, "gutenberg/capablanca.txt"), args[1]), Library(listOf(basePack())))
                 "evaluation-text" -> writePack("evaluation", retextEvaluation(File(OUT, "evaluation.json")), base)
+                "notation-test" -> {
+                    val r = Notation.rewrite("the first move, R - R 7, which; 1 R - R 7, K - Kt 1; 2 K - Kt 2.", Notation.Context(listOf(Position.parseFen("7k/8/8/8/8/8/8/R6K w - - 0 1")!!)))
+                    println(r)
+                }
                 "woodpecker-guide" -> writePack("woodpecker-guide", woodpeckerGuide(), base)
                 else -> error("etapa desconhecida $step")
             }
         }
+        File("build/notation-failures.txt").apply { parentFile.mkdirs() }.writeText(NOTATION_FAILURES.joinToString("\n"))
+        println("notação: ${NOTATION_FAILURES.size} trechos não convertidos")
+        println("textos sem tradução: ${MISSING_TEXTS.size}")
     } finally {
         engine.close()
     }

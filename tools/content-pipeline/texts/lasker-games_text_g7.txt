@@ -1,0 +1,75 @@
+# Marshall × Tarrasch
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Ataque Max Lange.
+
+▶ 1. e4 e5 2. d4 exd4 3. Cf3 Cc6 4. Bc4 Bc5
+
+[[fen:r1bqk1nr/pppp1ppp/2n5/2b5/2BpP3/5N2/PPP2PPP/RNBQK2R@f8c5]]
+
+▶ 5. O-O Cf6
+
+[[fen:r1bqk2r/pppp1ppp/2n2n2/2b5/2BpP3/5N2/PPP2PPP/RNBQ1RK1@g8f6]]
+
+As pretas podem evitar as complicações do ataque Max Lange com 5... d6. Nesse caso as brancas não recuperam o peão e, para desenvolver bem o cavalo da dama, teriam de jogar c3, buscando desenvolvimento rápido em troca depois de ...dxc3 Cxc3. Mas as pretas podem frustrar esse plano avançando o peão a d3, o que tira a casa c3 do cavalo, ou jogando ...Bg4, com a provável continuação 5... d6 6. c3 Bg4 7. Db3 Bxf3 8. Bxf7+ Rf8 9. gxf3 Cf6, e as pretas ficam melhor: a ala do rei branca está quebrada e as peças brancas não desenvolvidas, enquanto as pretas têm perspectivas de ataque pela coluna "f" aberta.
+
+▶ 6. e5 d5 7. exf6 dxc4 8. Te1+ Be6 9. Cg5 Dd5
+
+[[fen:r3k2r/ppp2ppp/2n1bP2/2bq2N1/2pp4/8/PPP2PPP/RNBQR1K1]]
+
+Esta é a posição típica do ataque Max Lange. Com o 9º lance, as brancas ameaçavam ganhar uma peça com Cxe6 e Dh5+. As pretas não podiam aparar a ameaça com 9... Dd6, por causa de fxg7 seguido de Ce4–f6+. A posição parece favorável às pretas, pois todas as suas peças menores estão em jogo, enquanto o desenvolvimento branco é um tanto restringido pelos fortes peões pretos de c4 e d4. Durante muito tempo esta abertura não foi jogada em torneios, por ser considerada insatisfatória para as brancas. Com esta partida e seu novo lance 15. Bh6, Marshall reabriu a questão de saber se o ataque branco na coluna "e", mais o peão de g7, é suficientemente atraente.
+
+▶ 10. Cc3 Df5 11. Cce4 O-O-O
+
+[[fen:2kr3r/ppp2ppp/2n1bP2/2b2qN1/2ppN3/8/PPP2PPP/R1BQR1K1@e8c8]]
+
+11... O-O-O é obrigatório. Se as pretas retirarem o bispo de sua posição insegura, as brancas impedem para sempre o roque, o que seria fatal diante da coluna "e" aberta. Por exemplo: 11... Bb6 12. fxg7 Tg8 13. g4 Dg6 14. Cxe6 fxe6 15. Bg5 Txg7 16. Df3, com ataque violento.
+
+▶ 12. Cxe6
+
+[[fen:2kr3r/ppp2ppp/2n1NP2/2b2q2/2ppN3/8/PPP2PPP/R1BQR1K1@g5e6]]
+
+Se as brancas tentam ganhar a qualidade com 12. g4 De5 13. Cf3 Dd5 14. fxg7, seguido de Cf6, as pretas podem iniciar um contra-ataque promissor com 14... Bxg4!!: 12. g4 De5 13. Cf3 Dd5 14. fxg7 Bxg4 15. gxh8=D Txh8 16. Cf6 Dxf3 17. Dxf3 Bxf3. Aqui as brancas expõem a ala do rei com g4 para aproveitar a posição instável do bispo de c5, mas, sem cuidado, podem facilmente ser vítimas de um ataque na coluna "g" aberta.
+
+▶ 12... fxe6 13. g4 De5
+
+[[fen:2kr3r/ppp3pp/2n1pP2/2b1q3/2ppN1P1/8/PPP2P1P/R1BQR1K1@f5e5]]
+
+Não 13... Dd5, por causa de fxg7 e Cf6.
+
+▶ 14. fxg7 Thg8 15. Bh6
+
+[[fen:2kr2r1/ppp3Pp/2n1p2B/2b1q3/2ppN1P1/8/PPP2P1P/R2QR1K1@c1h6]]
+
+15. Bh6 é a novidade de Marshall. O bispo sai de jogo, pois g5 terá de vir, mas o peão de g7 prende a torre preta, e há a ameaça permanente de Cf6, que ganha a qualidade ou, se o cavalo for tomado, dá às brancas um par de peões passados formidáveis.
+
+▶ 15... d3 16. c3 Bd6
+
+[[fen:2kr2r1/ppp3Pp/2nbp2B/4q3/2p1N1P1/2Pp4/PP3P1P/R2QR1K1@c5d6]]
+
+Isto agrada às brancas, que querem avançar os peões centrais. A única chance preta de escapar do desastre seria ...Be7, com ...Td7 e ...Cd8–f7. Em vez disso, os lances seguintes não revelam nenhum plano coerente, e as pretas perdem em pouquíssimo tempo.
+
+▶ 17. f4 Dd5 18. Df3 Be7 19. g5 Df5 20. Cg3 Df7
+
+[[fen:2kr2r1/ppp1bqPp/2n1p2B/6P1/2p2P2/2Pp1QN1/PP5P/R3R1K1@f5f7]]
+
+Manobrando a dama, as pretas não conseguiram nada, nem para contra-atacar nem para defender. Agora as brancas têm inúmeras chances de ataque. Primeiro voltam a atenção para o peão de e6.
+
+▶ 21. Dg4 Tde8 22. Te4 b5 23. a4
+
+[[fen:2k1r1r1/p1p1bqPp/2n1p2B/1p4P1/P1p1RPQ1/2Pp2N1/1P5P/R5K1@a2a4]]
+
+Agora até a torre da dama participa do assalto. O jogo preto é desesperador.
+
+▶ 23... a6 24. axb5 axb5 25. Rg2
+
+[[fen:2k1r1r1/2p1bqPp/2n1p2B/1p4P1/2p1RPQ1/2Pp2N1/1P4KP/R7@g1g2]]
+
+25. Rg2 ataca o peão de e6, evitando antes o xeque (...Bc5+).
+
+▶ 25... Cd8 26. Df3 Dg6 27. Td4 c6 28. Txd8+ Rxd8 29. Dxc6
+
+[[fen:3kr1r1/4b1Pp/2Q1p1qB/1p4P1/2p2P2/2Pp2N1/1P4KP/R7@f3c6]]
+
+As pretas abandonam. Depois desta partida, nenhum mestre tentou defender um "Max Lange" num torneio internacional.

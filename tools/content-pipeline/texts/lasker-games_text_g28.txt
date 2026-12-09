@@ -1,0 +1,81 @@
+# Alapin × Rubinstein
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa Siciliana.
+
+▶ 1. e4 c5
+
+[[fen:rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR@c7c5]]
+
+À primeira vista este lance parece perder tempo, pois nada faz pelo objetivo principal da estratégia de abertura, o desenvolvimento das peças. Mas veremos que contribui para isso, ainda que indiretamente. Por um lado, pode levar, por transposição, a uma abertura em que ...c5 é jogado de qualquer forma; em outras aberturas é útil por agir desde o início contra a formação de um centro branco forte. Ao mesmo tempo prepara a abertura de uma coluna para as torres.
+
+▶ 2. Cf3 Cf6
+
+[[fen:rnbqkb1r/pp1ppppp/5n2/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R@g8f6]]
+
+2... Cf6? As pretas não devem jogar ...Cf6 enquanto e5 significar ganho claro de tempo para as brancas. Há muitos lances de desenvolvimento à escolha.
+
+As pretas podem seguir dois sistemas, conforme o bispo do rei se desenvolva em e7 ou g7. No primeiro caso joga-se ...e6. No segundo, a abertura poderia seguir assim: 2... Cc6 3. d4 cxd4 4. Cxd4 Cf6 5. Cc3 d6 (não ...g6 de imediato, pois as brancas trocariam os cavalos e expulsariam o cavalo de f6 com e5) 6. Be3 g6 e ...Bg7. A posição branca é superior, pois tem um peão no centro e maior mobilidade, e as pretas terão dificuldade para pôr em jogo o bispo da dama. Ainda assim, a posição preta é compacta e difícil de atacar.
+
+▶ 3. e5
+
+[[fen:rnbqkb1r/pp1ppppp/5n2/2p1P3/8/5N2/PPPP1PPP/RNBQKB1R@e4e5]]
+
+Sem dúvida Rubinstein tinha levado este lance em conta ao jogar 2... Cf6. Sua ideia era provocar o avanço do peão "e". O peão em e5 é mais fraco que em e4, sobretudo porque o peão "c" preto impede seu apoio natural com d4. Além disso, a casa d5 fica livre da interferência branca. As brancas refutam essa sutileza excessiva com jogo simples e direto, e obtêm tal vantagem de desenvolvimento que o ataque dá certo antes que as pretas consigam mostrar qualquer fraqueza no jogo branco.
+
+▶ 3... Cd5 4. Cc3 Cxc3 5. dxc3 Cc6 6. Bc4 d6
+
+[[fen:r1bqkb1r/pp2pppp/2np4/2p1P3/2B5/2P2N2/PPP2PPP/R1BQK2R@d7d6]]
+
+Depois de 6... e6, 7. Bf4 conteria o peão "d".
+
+▶ 7. Bf4 dxe5
+
+[[fen:r1bqkb1r/pp2pppp/2n5/2p1p3/2B2B2/2P2N2/PPP2PPP/R2QK2R@d6e5]]
+
+Nesta fase inicial as pretas não têm meio satisfatório de desenvolvimento. O peão de d6 está atacado três vezes, por isso o peão "e" não pode se mover, nem o bispo do rei pode ser desenvolvido em g7. ...Bg4, para jogar ...Bxf3 e ...dxe5, é refutado por Bxf7+. O lance do texto, que leva à troca de damas mas ao mesmo tempo desenvolve mais uma peça branca, é mais ou menos forçado. É instrutivo ver como a vantagem de desenvolvimento branca logo se concretiza.
+
+▶ 8. Cxe5 Dxd1+ 9. Txd1 Cxe5 10. Bxe5 a6
+
+[[fen:r1b1kb1r/1p2pppp/p7/2p1B3/2B5/2P5/PPP2PPP/3RK2R]]
+
+A ameaça branca Bb5+ não podia ser aparada com ...Bd7, por causa de 11. Bxf7+.
+
+▶ 11. Bc7 Bg4 12. f3 Tc8 13. Bb6 Bf5 14. Bb3 e5
+
+[[fen:2r1kb1r/1p3ppp/pB6/2p1pb2/8/1BP2P2/PPP3PP/3RK2R@e7e5]]
+
+▶ 15. Ba4+ Re7 16. c4
+
+[[fen:2r2b1r/1p2kppp/pB6/2p1pb2/B1P5/5P2/PPP3PP/3RK2R@c3c4]]
+
+Aqui as brancas podiam ganhar logo um peão com 16. Td5. Se então ...Re6, 17. c4.
+
+▶ 16... f6 17. Rf2 Rf7 18. Bd7 Bxd7 19. Txd7+ Be7 20. Thd1
+
+[[fen:2r4r/1p1Rbkpp/pB3p2/2p1p3/2P5/5P2/PPP2KPP/3R4@h1d1]]
+
+20. Thd1! Os peões podem esperar. 20. Txb7 não seria proveitoso, por causa de ...Tb8.
+
+▶ 20... Re6 21. Txb7 Bd6
+
+[[fen:2r4r/1R4pp/pB1bkp2/2p1p3/2P5/5P2/PPP2KPP/3R4@e7d6]]
+
+As pretas podiam abandonar aqui. É só questão de tempo.
+
+▶ 22. Ba7 Tc6
+
+[[fen:7r/BR4pp/p1rbkp2/2p1p3/2P5/5P2/PPP2KPP/3R4@c8c6]]
+
+Do contrário viria Tb6.
+
+▶ 23. Txg7 a5 24. Tb7 Ta8 25. Td5 h5 26. a4 h4
+
+[[fen:r7/BR6/2rbkp2/p1pRp3/P1P4p/5P2/1PP2KPP/8@h5h4]]
+
+▶ 27. b3 Tac8 28. Tb5
+
+[[fen:2r5/B7/2rbkp2/pRpRp3/P1P4p/1P3P2/2P2KPP/8@b7b5]]
+
+As pretas abandonam.

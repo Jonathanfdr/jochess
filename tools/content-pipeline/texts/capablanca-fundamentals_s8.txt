@@ -1,0 +1,33 @@
+# 8. Armadilhas
+
+Seguem algumas armadilhas de abertura em que, a prática mostra, os iniciantes caem com frequência.
+
+Exemplo 20.
+
+[[fen:r2qkbnr/ppp2pp1/2np3p/4p3/2BPP1b1/2N2N2/PPP2P1P/R1BQK2R]]
+
+As brancas jogam:
+
+1. dxe5 Cxe5
+
+As pretas deveriam ter retomado com o peão (1... dxe5).
+
+2. Cxe5 Bxd1 3. Bxf7+ Re7 4. Cd5#.
+
+As pretas ganharam a dama, mas levam mate: o cavalo de e5, o bispo de f7 e o cavalo de d5 fecham todas as casas do rei.
+
+Exemplo 21.
+
+[[fen:rn1qkbnr/ppp1pppp/8/8/2B3b1/2N2N2/PPPP1P1P/R1BQK2R]]
+
+É a vez das pretas, e o correto é 1... e6. Mas suponha que joguem 1... Cf6; então vem:
+
+2. Bxf7+
+
+2. Ce5 também daria vantagem às brancas, com a ameaça de 3. Bxf7# se 2... Bxd1. Nem 2... Bh5 resolve, por causa de 3. Dxh5; e 2... Be6 3. Bxe6 deixa as pretas com a posição inferior. Mas o lance do texto garante vantagem material imediata, e o iniciante nunca deve deixar escapar uma oportunidade assim em troca de uma vantagem posicional especulativa.
+
+2... Rxf7 3. Ce5+ Rg8 4. Cxg4
+
+As brancas ganharam um peão e ainda têm a melhor posição.
+
+Existem muitas outras armadilhas — há até livros inteiros sobre elas —, mas o tipo mostrado acima é o mais comum.

@@ -1,0 +1,105 @@
+# J. Mieses × J. R. Capablanca
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Berlim, 1913
+
+▶ 1. e4 e5 2. d4 exd4 3. Dxd4 Cc6 4. De3 Cf6
+
+[[fen:r1bqkb1r/pppp1ppp/2n2n2/8/4P3/4Q3/PPP2PPP/RNB1KBNR@g8f6]]
+
+▶ 5. Cc3 Bb4 6. Bd2 O-O 7. O-O-O Te8
+
+[[fen:r1bqr1k1/pppp1ppp/2n2n2/8/1b2P3/2N1Q3/PPPB1PPP/2KR1BNR@f8e8]]
+
+Nesta posição, em vez do lance do texto, costuma-se jogar ...d6 para desenvolver o bispo da dama. Minha ideia era pressionar o peão de e4 o suficiente para ganhá-lo, obtendo uma vantagem material que compensasse, no mínimo, qualquer pequena vantagem posicional das brancas. Acho que o plano é perfeitamente viável; minhas dificuldades posteriores vieram de uma execução falha.
+
+▶ 8. Dg3 Cxe4 9. Cxe4 Txe4 10. Bf4 Df6
+
+[[fen:r1b3k1/pppp1ppp/2n2q2/8/1b2rB2/6Q1/PPP2PPP/2KR1BNR@d8f6]]
+
+A ameaça branca de recuperar o peão servia só para ganhar tempo e desenvolver as peças. As pretas poderiam ter jogado 10... d6, abrindo caminho para o bispo da dama; seguiria 11. Bd3 Te8 12. Cf3, e as brancas logo iniciariam um forte ataque direto contra o rei preto. Com o lance do texto, as pretas procuram tirar a iniciativa das brancas, segundo os princípios expostos neste livro.
+
+▶ 11. Ch3
+
+[[fen:r1b3k1/pppp1ppp/2n2q2/8/1b2rB2/6QN/PPP2PPP/2KR1B1R@g1h3]]
+
+Se 11. Bxc7, 11... d6, e o bispo branco ficaria completamente trancado; só poderia ser liberado, se é que poderia, com sério prejuízo posicional. O lance do texto busca desenvolvimento rápido para manter a iniciativa.
+
+▶ 11... d6
+
+[[fen:r1b3k1/ppp2ppp/2np1q2/8/1b2rB2/6QN/PPP2PPP/2KR1B1R@d7d6]]
+
+Agora este lance não só desenvolve como ameaça ganhar uma peça com ...Bxh3.
+
+▶ 12. Bd3 Cd4
+
+[[fen:r1b3k1/ppp2ppp/3p1q2/8/1b1nrB2/3B2QN/PPP2PPP/2KR3R@c6d4]]
+
+Isto complica o jogo sem necessidade. ...Te8 era simples e perfeitamente seguro.
+
+▶ 13. Be3 Bg4
+
+[[fen:r5k1/ppp2ppp/3p1q2/8/1b1nr1b1/3BB1QN/PPP2PPP/2KR3R@c8g4]]
+
+Um erro sério. A posição era muito interessante e, embora parecesse perigosa para as pretas, na realidade não era. O lance certo seria 13... Tg4: 14. Bxd4 Txd4 15. c3 Bxc3 16. bxc3 Tg4 17. De3 (o melhor) Dxc3+ 18. Bc2 Dxe3+ 19. fxe3 Txg2, e as pretas estão melhor, com quatro peões pelo cavalo, além de todos os peões brancos isolados.
+
+▶ 14. Cg5 Txe3
+
+[[fen:r5k1/ppp2ppp/3p1q2/6N1/1b1n2b1/3Br1Q1/PPP2PPP/2KR3R@e4e3]]
+
+Não havia nada melhor.
+
+▶ 15. Dxg4 Ce2+ 16. Bxe2 Txe2 17. Ce4 Txe4 18. Dxe4 Dg5+
+
+[[fen:r5k1/ppp2ppp/3p4/6q1/1b2Q3/8/PPP2PPP/2KR3R@f6g5]]
+
+▶ 19. f4 Db5 20. c3 Bc5 21. The1 Dc6 22. Td5
+
+[[fen:r5k1/ppp2ppp/2qp4/2bR4/4QP2/2P5/PP4PP/2K1R3@d1d5]]
+
+22. Dxc6 daria às brancas uma vantagem clara, suficiente para ganhar com jogo correto. Mas Mieses temeu as dificuldades de um final em que, com a qualidade a mais, teria um peão a menos, e preferiu manter as damas e o ataque. À primeira vista, e mesmo depois de muita reflexão, não parece haver objeção ao plano; mas não é bem assim. Daqui em diante a partida vai melhorando aos poucos para as pretas, até que as brancas, mesmo com a qualidade a mais, ficam perdidas.
+
+▶ 22... Dd7 23. f5 c6 24. Td2 d5
+
+[[fen:r5k1/pp1q1ppp/2p5/2bp1P2/4Q3/2P5/PP1R2PP/2K1R3@d6d5]]
+
+Meu plano por ora é muito simples: levar o bispo a f6. Depois, tentar paralisar o ataque branco contra meu rei com ...h6 e impedir que as brancas joguem g5. Com o rei a salvo, começarei a avançar os peões da ala da dama, onde tenho quatro contra três; essa vantagem, somada à enorme força de ataque do bispo em f6, me dará pelo menos chances iguais de sucesso.
+
+▶ 25. Df3 Be7 26. Tde2 Bf6 27. Dh5 h6 28. g4 Rh7
+
+[[fen:r7/pp1q1ppk/2p2b1p/3p1P1Q/6P1/2P5/PP2R2P/2K1R3@g8h7]]
+
+Para impedir h4, que eu responderia com ...g6, ganhando a dama. Agora pode-se considerar o rei preto a salvo. As brancas terão de recuar a dama via h3, e as pretas podem usar o tempo para iniciar o avanço na ala da dama.
+
+▶ 29. Rb1 Td8 30. Td1 c5
+
+[[fen:3r4/pp1q1ppk/5b1p/2pp1P1Q/6P1/2P5/PP2R2P/1K1R4@c6c5]]
+
+Repare que, ao assumir a defensiva, as brancas colocaram corretamente as torres, do ponto de vista estratégico: ambas em casas brancas, livres de um possível ataque do bispo preto.
+
+▶ 31. Dh3 Da4
+
+[[fen:3r4/pp3ppk/5b1p/2pp1P2/q5P1/2P4Q/PP2R2P/1K1R4@d7a4]]
+
+Isto ganha tempo atacando a torre e prende por ora a dama branca em h3, por causa do peão de g4. Além disso, a dama precisa estar no centro da luta agora que o ataque tem de ser concretizado. As brancas têm mais material, e por isso as pretas precisam usar todos os recursos para ter sucesso.
+
+▶ 32. Ted2 De4+ 33. Ra1 b5
+
+[[fen:3r4/p4ppk/5b1p/1ppp1P2/4q1P1/2P4Q/PP1R3P/K2R4@b7b5]]
+
+ameaçando ...g5, que abriria a diagonal do bispo e garantiria um peão passado.
+
+▶ 34. Dg2 Da4
+
+[[fen:3r4/p4ppk/5b1p/1ppp1P2/q5P1/2P5/PP1R2QP/K2R4@e4a4]]
+
+defendendo indiretamente o peão de d5, que as brancas não podem tomar por causa de ...Dxd1+.
+
+A partida terminou assim: 35. Rb1 b4. O ataque ganha força à medida que se aproxima do rei. A posição agora é muito interessante e extremamente difícil; é duvidoso que haja defesa válida contra o melhor jogo preto, e as variantes são numerosas e difíceis.
+
+36. cxb4 Dxb4. As pretas agora têm um peão passado e o bispo exerce grande pressão. As brancas não podem jogar 37. Txd5, por causa de 37... Txd5 38. Txd5 Bxb2, e não poderiam tomar o bispo, porque um xeque de dama ganharia a torre, deixando as pretas com um peão passado a mais.
+
+37. a3 Da4! 38. Txd5 Tb8 39. T1d2 c4 40. Dg3 Tb3 41. Dd6 c3. 41... Bxb2+ também ganharia, o que mostra que o jogo branco está totalmente perdido. Nesses casos, porém, não se deve jogar o lance mais bonito, e sim o mais eficaz — o que fará o adversário abandonar mais cedo.
+
+42. Tc2 cxb2 43. Td3 De4! 44. Td1 Tc3, e as brancas abandonam.

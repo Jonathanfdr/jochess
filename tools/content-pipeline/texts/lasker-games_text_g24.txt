@@ -1,0 +1,67 @@
+# Atkins × Barry
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa Francesa.
+
+▶ 1. e4 e6 2. d4 d5 3. Cc3 Cf6 4. Bg5 Be7
+
+[[fen:rnbqk2r/ppp1bppp/4pn2/3p2B1/3PP3/2N5/PPP2PPP/R2QKBNR@f8e7]]
+
+▶ 5. e5 Cfd7 6. Bxe7 Dxe7
+
+[[fen:rnb1k2r/pppnqppp/4p3/3pP3/3P4/2N5/PPP2PPP/R2QKBNR]]
+
+▶ 7. Cb5
+
+[[fen:rnb1k2r/pppnqppp/4p3/1N1pP3/3P4/8/PPP2PPP/R2QKBNR@c3b5]]
+
+A intenção é reforçar o centro com c3. Embora sejam necessários vários lances para trazer o cavalo de volta ao jogo, a maioria das partidas de torneio nesta variante foi vencida pelas brancas, quase sempre com um ataque na ala do rei. As investigações de Alapin indicam que isso se deve ao fato de as pretas sempre se dedicarem a operações na ala da dama, quando poderiam aproveitar o atraso no desenvolvimento branco iniciando elas mesmas um contra-ataque na ala do rei. Podem visar logo o centro branco com ...f6, ou jogar ...f5 e preparar o avanço do peão "g" com manobras do cavalo. Essas linhas ainda estão em discussão. O desenvolvimento simples é provavelmente preferível ao lance do texto, por exemplo 7. Bd3 O-O 8. f4 c5 9. Cf3.
+
+▶ 7... Rd8
+
+[[fen:rnbk3r/pppnqppp/4p3/1N1pP3/3P4/8/PPP2PPP/R2QKBNR@e8d8]]
+
+Não há vantagem em abrir mão do roque, a não ser que não exista outro modo de pôr o rei em segurança e coordenar as torres. Do contrário, é evidente que o livre desenvolvimento das peças é prejudicado e o rei corre perigo considerável, pois é mais fácil abrir colunas no centro do que nas alas, onde os peões ainda não avançaram. Por isso, 7... Cb6 é o único lance a considerar.
+
+▶ 8. c3 f6 9. exf6
+
+[[fen:rnbk3r/pppnq1pp/4pP2/1N1p4/3P4/2P5/PP3PPP/R2QKBNR@e5f6]]
+
+Com o rei preto no centro, as brancas não têm mais interesse em manter o peão de e5. Ao contrário: vão tentar abrir o centro.
+
+▶ 9... gxf6 10. Dd2 c6 11. Ca3 Cf8
+
+[[fen:rnbk1n1r/pp2q2p/2p1pp2/3p4/3P4/N1P5/PP1Q1PPP/R3KBNR@d7f8]]
+
+Já nesta fase fica claro que as pretas terão dificuldades para completar o desenvolvimento. O caminho habitual (...c5) está bloqueado pelos perigos que a abertura do centro traria para o rei preto.
+
+▶ 12. Cf3 Bd7 13. g3
+
+[[fen:rn1k1n1r/pp1bq2p/2p1pp2/3p4/3P4/N1P2NP1/PP1Q1P1P/R3KB1R@g2g3]]
+
+13. g3! Como as pretas podem forçar este avanço a qualquer momento com ...Tg8, as brancas decidem desenvolver o bispo do rei em g2, cobrindo f3 e h3. A fraqueza dessas casas não teria grande importância se as brancas rocassem na ala da dama. Mas como c4 é necessário para romper o centro, rocar pequeno é o caminho certo.
+
+▶ 13... Be8 14. Bg2 Cbd7 15. c4 dxc4 16. Cxc4 Cb6 17. Cxb6 axb6
+
+[[fen:r2kbn1r/1p2q2p/1pp1pp2/8/3P4/5NP1/PP1Q1PBP/R3K2R@a7b6]]
+
+▶ 18. O-O Cg6 19. Tfe1 Bd7 20. Dc3 Te8 21. Cd2 Df8
+
+[[fen:r2krq2/1p1b3p/1pp1ppn1/8/3P4/2Q3P1/PP1N1PBP/R3R1K1@e7f8]]
+
+▶ 22. a4
+
+[[fen:r2krq2/1p1b3p/1pp1ppn1/8/P2P4/2Q3P1/1P1N1PBP/R3R1K1@a2a4]]
+
+22. a4! As brancas querem eliminar o peão de b6 para entrar com o cavalo em c5. As pretas não têm como impedir isso e logo sucumbem diante do esmagador conjunto de forças brancas.
+
+▶ 22... Ce7 23. a5 b5 24. Cb3 Cd5 25. Bxd5 exd5 26. Txe8+ Bxe8
+
+[[fen:r2kbq2/1p5p/2p2p2/Pp1p4/3P4/1NQ3P1/1P3P1P/R5K1@d7e8]]
+
+▶ 27. Cc5 Df7 28. Te1 Rc7 29. De3 Bd7 30. Df4+
+
+[[fen:r7/1pkb1q1p/2p2p2/PpNp4/3P1Q2/6P1/1P3P1P/4R1K1@e3f4]]
+
+As pretas abandonam. Se 30... Rd8, 31. Cxb7+, seguido de Cd6+; se 30... Rc8, as brancas vencem com 31. Dd6 e Te7.

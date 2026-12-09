@@ -1,0 +1,49 @@
+# 24. Tirando peças do centro da luta
+
+Muitas vezes um mestre joga só para "desligar" uma das peças adversárias do centro da luta. Às vezes um bispo ou um cavalo fica completamente fora de ação. Nesses casos podemos dizer que a partida está ganha a partir dali, porque na prática um lado terá uma peça a mais que o outro. A partida a seguir ilustra muito bem isso.
+
+Exemplo 54 — Torneio da Vitória de Hastings, 1919. Quatro Cavalos. Brancas: W. Winter. Pretas: J. R. Capablanca.
+
+1. e4 e5 2. Cf3 Cc6 3. Cc3 Cf6 4. Bb5 Bb4 5. O-O O-O 6. Bxc6
+
+A variante de Nimzowitsch, que joguei com sucesso em muitas partidas. Dá às brancas um jogo muito sólido. A ideia de Nimzowitsch é que as brancas poderão, no momento certo, jogar f4, abrindo uma linha para as torres; isso, junto com um cavalo instalado em f5, bastaria para ganhar. Ele acha que, se as pretas tentarem impedir o cavalo de chegar a f5, terão de enfraquecer o jogo de outra forma. Se isso é verdade ainda está por provar, mas na minha opinião o lance é perfeitamente bom. Por outro lado, não há dúvida de que as pretas desenvolvem as peças com facilidade. É preciso considerar que, nesta variante, as brancas não tentam atrapalhar o desenvolvimento preto: apenas constroem uma posição que consideram inexpugnável, de onde atacarão no momento oportuno.
+
+6... dxc6
+
+A alternativa, 6... bxc6, sem dúvida dá às brancas o melhor jogo.
+
+7. d3 Bd6 8. Bg5
+
+Este lance não combina com o espírito da variante. O plano estratégico geral das brancas é jogar h3, depois avançar o peão "g" até g4 e levar o cavalo da dama a f5 via e2 e g3, ou via d1 e e3. Então, se possível, o outro cavalo se liga a ele em h4, g3 ou e3, conforme o caso. O rei branco às vezes fica em g1, outras vezes vai a g2, mas na maioria das vezes a h1. Por fim, na maioria dos casos, vem f4 e começa o ataque de verdade — às vezes um assalto direto ao rei, outras vezes apenas sutilezas por vantagem posicional no final, depois de trocada a maioria das peças.
+
+8... h6 9. Bh4 c5
+
+[[fen:r1bq1rk1/ppp2pp1/3b1n1p/2p1p3/4P2B/2NP1N2/PPP2PPP/R2Q1RK1]]
+
+Para impedir d4 e atrair as brancas a jogar Cd5, que seria fatal. O plano preto é jogar ...g5 assim que possível, para livrar dama e cavalo da cravada do bispo.
+
+10. Cd5
+
+As brancas caem na armadilha. Só a falta de experiência explica este lance: elas deviam ter considerado que um jogador com a minha experiência e força jamais permitiria esse lance se ele fosse bom.
+
+10... g5
+
+[[fen:r1bq1rk1/ppp2p2/3b1n1p/2pNp1p1/4P2B/3P1N2/PPP2PPP/R2Q1RK1]]
+
+Depois deste lance a partida branca está perdida. As brancas não podem jogar 11. Cxg5 (por causa de ...hxg5 e o bispo de h4 cai), então precisam jogar Bg3, antes ou depois de Cxf6+, com resultado desastroso nos dois casos, como se verá.
+
+11. Cxf6+ Dxf6 12. Bg3 Bg4 13. h3 Bxf3 14. Dxf3 Dxf3 15. gxf3 f6
+
+[[fen:r4rk1/ppp5/3b1p1p/2p1p1p1/4P3/3P1PBP/PPP2P2/R4RK1]]
+
+Um exame simples mostra que, na prática, as brancas estão com um bispo a menos: o bispo de g3 está trancado pelos próprios peões. Só podem libertá-lo sacrificando um peão, e talvez nem assim; no mínimo perderiam tempo além do peão. Agora as pretas concentram toda a energia no lado da dama e, tendo praticamente um bispo a mais, o resultado não deixa dúvida. Segue o resto da partida, para o estudante ver como é simples ganhar uma partida assim.
+
+16. Rg2 a5 17. a4 Rf7 18. Th1 Re6 19. h4 Tfb8
+
+Não é preciso dar atenção ao lado do rei: as brancas nada ganham trocando peões e abrindo a coluna "h".
+
+20. hxg5 hxg5 21. b3 c6 22. Ta2 b5 23. Tha1 c4
+
+Se as brancas tomarem o peão oferecido, as pretas o recuperam imediatamente com ...Tb4, depois de axb5 e cxb5.
+
+24. axb5 cxb3 25. cxb3 Txb5 26. Ta4 Txb3 27. d4 Tb5 28. Tc4 Tb4 29. Txc6 Txd4, e as brancas abandonam.

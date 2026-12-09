@@ -1,0 +1,57 @@
+# Barasz × Mieses
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa Escandinava.
+
+▶ 1. e4 d5 2. exd5 Dxd5 3. Cc3 Da5 4. Cf3
+
+[[fen:rnb1kbnr/ppp1pppp/8/q7/8/2N2N2/PPPP1PPP/R1BQKB1R@g1f3]]
+
+É melhor avançar logo o peão "d" e assim ameaçar Bd2, depois do que as pretas quase são obrigadas a preparar uma retirada para a dama com ...c6, bloqueando o cavalo da dama.
+
+▶ 4... Cc6 5. Be2 Bf5 6. d3
+
+[[fen:r3kbnr/ppp1pppp/2n5/q4b2/8/2NP1N2/PPP1BPPP/R1BQK2R@d2d3]]
+
+Já agora se vê o erro de ter deixado as pretas desenvolver a ala da dama sem incômodo. d4 é agora impossível, pois as pretas rocariam grande e manteriam a iniciativa pressionando sem parar o peão de d4 com ...e5. As brancas precisam ceder o centro às pretas.
+
+▶ 6... e5 7. Bd2 O-O-O 8. a3 Dc5
+
+[[fen:2kr1bnr/ppp2ppp/2n5/2q1pb2/8/P1NP1N2/1PPBBPPP/R2QK2R@a5c5]]
+
+A dama precisa escapar da ameaça branca b4.
+
+▶ 9. O-O Cf6 10. b4 De7 11. b5
+
+[[fen:2kr1b1r/ppp1qppp/2n2n2/1P2pb2/8/P1NP1N2/2PBBPPP/R2Q1RK1@b4b5]]
+
+Este avanço é um tanto sem propósito, pois as peças brancas não estão prontas para atacar o rei preto. É difícil, porém, encontrar um plano sensato, já que as peças brancas têm tão pouca mobilidade. Talvez o melhor fosse jogar Te1, Bf1 e Ce4.
+
+▶ 11... Cd4 12. Te1 Dc5 13. Bf1 Bd6 14. Db1
+
+[[fen:2kr3r/ppp2ppp/3b1n2/1Pq1pb2/3n4/P1NP1N2/2PB1PPP/RQ2RBK1]]
+
+14. Db1? O objetivo deste lance não é claro. O avanço do peão "b" só se justificaria pelo desejo de abrir uma coluna, e parece ilógico protegê-lo agora. Se as brancas queriam escapar da cravada do cavalo de f3, não precisavam mover a dama: Cxd4 resolveria isso e impediria que a ala do rei ficasse desguarnecida. O jogo branco continuaria ruim, sobretudo porque a troca em d4 abre a diagonal do bispo de d6, mas o lance do texto tem efeito ainda pior. Mieses encerra a partida com um sacrifício elegante.
+
+▶ 14... Cxf3+ 15. gxf3 e4 16. dxe4 Bxh2+ 17. Rxh2 Dxf2+ 18. Bg2 Txd2
+
+[[fen:2k4r/ppp2ppp/5n2/1P3b2/4P3/P1N2P2/2Pr1qBK/RQ2R3@d8d2]]
+
+▶ 19. Te2 Txe2 20. Cxe2 Dxe2 21. exf5 De5+ 22. Rh1 Te8
+
+[[fen:2k1r3/ppp2ppp/5n2/1P2qP2/8/P4P2/2P3B1/RQ5K@h8e8]]
+
+As pretas causaram estragos terríveis nas fileiras brancas, e o rei indefeso não pode resistir por muito tempo ao assalto das três peças pretas.
+
+▶ 23. c4 Ch5 24. Rg1 Dd4+ 25. Rh2 Te2
+
+[[fen:2k5/ppp2ppp/8/1P3P1n/2Pq4/P4P2/4r1BK/RQ6@e8e2]]
+
+Ameaçando ...Dh4+, ...Df2+ e mate em g2 ou h2.
+
+▶ 26. Dh1 De5+ 27. f4 Dxf4+ 28. Rg1 Dd4+
+
+[[fen:2k5/ppp2ppp/8/1P3P1n/2Pq4/P7/4r1B1/R5KQ@f4d4]]
+
+As brancas abandonam.

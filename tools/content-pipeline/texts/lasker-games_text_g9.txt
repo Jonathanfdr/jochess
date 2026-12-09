@@ -1,0 +1,69 @@
+# Salwe × Marshall
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa dos Dois Cavalos.
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Bc4 Cf6 4. Cg5
+
+[[fen:r1bqkb1r/pppp1ppp/2n2n2/4p1N1/2B1P3/8/PPPP1PPP/RNBQK2R@f3g5]]
+
+Este ataque pode ser tentador, pois o peão de f7 não pode ser protegido, mas contraria o princípio elementar de que nenhum ataque deve ser empreendido na abertura antes de mobilizar as peças menores — desde que, claro, as pretas também tenham jogado corretamente. Muito provavelmente o ataque não levará a nada. Levou muitos anos para encontrar a resposta correta, mas, agora que é conhecida, a abertura praticamente sumiu da prática dos mestres. Em vez do lance do texto, as brancas podem jogar d3, que leva quase inevitavelmente a uma variante de empate do Giuoco Piano, ou O-O, que pode levar ao ataque Max Lange depois de 4. O-O Bc5 5. d4 exd4.
+
+▶ 4... d5 5. exd5 Ca5
+
+[[fen:r1bqkb1r/ppp2ppp/5n2/n2Pp1N1/2B5/8/PPPP1PPP/RNBQK2R]]
+
+5... Ca5! Esta é uma posição típica da Defesa dos Dois Cavalos. A antiga continuação 5... Cxd5 foi abandonada há muito, pois o ataque que as brancas podem iniciar com 5... Cxd5 6. Cxf7 Rxf7 7. Df3+, forçando o rei preto a e6, é perigoso, embora de resultado incerto. O lance do texto quebra o ataque desde o início e dá vantagem às pretas, que ganham tempo atacando as duas peças menores brancas — que, note-se, estão sem apoio — e obtêm um desenvolvimento rápido, que vale mais que o peão entregue.
+
+▶ 6. d3
+
+[[fen:r1bqkb1r/ppp2ppp/5n2/n2Pp1N1/2B5/3P4/PPP2PPP/RNBQK2R@d2d3]]
+
+6. Bb5+ é uma alternativa, mas também aí a vantagem é das pretas, por exemplo: 6. Bb5+ c6 7. dxc6 bxc6 8. Be2 h6 9. Cf3 e4 10. Ce5 Dc7 11. d4 Bd6 (ou ...exd3 e.p. seguido de ...Bd6) 12. f4 exf3 e.p. 13. Cxf3 Cg4; ou 11. f4 Bd6 12. d4 exd3 e.p. 13. Cxd3 O-O. As pretas têm jogo fácil e linhas abertas.
+
+▶ 6... h6 7. Cf3 e4 8. De2 Cxc4 9. dxc4 Bc5 10. Cfd2
+
+[[fen:r1bqk2r/ppp2pp1/5n1p/2bP4/2P1p3/8/PPPNQPPP/RNB1K2R@f3d2]]
+
+O cavalo tinha de se mover, mais cedo ou mais tarde.
+
+▶ 10... O-O 11. Cb3 Bg4 12. Df1
+
+[[fen:r2q1rk1/ppp2pp1/5n1p/2bP4/2P1p1b1/1N6/PPP2PPP/RNB1KQ1R@e2f1]]
+
+Uma retirada triste, mas a plausível 12. Dd2 seria desastrosa: 12. Dd2 e3 13. fxe3 Ce4, e ...Dh4+.
+
+▶ 12... Bb4+
+
+[[fen:r2q1rk1/ppp2pp1/5n1p/3P4/1bP1p1b1/1N6/PPP2PPP/RNB1KQ1R@c5b4]]
+
+O melhor desenvolvimento preto começa a pesar sem deixar dúvidas. Agora as brancas não podem jogar 13. Bd2 Bxd2+ 14. C1xd2 Te8, seguido de ...e3, nem 13. Cc3 Bxc3+ 14. bxc3 c6, recuperando o peão e mantendo a vantagem posicional. As brancas não têm, portanto, outra opção senão c3, que enfraquece d3, onde um cavalo preto logo se instalará.
+
+▶ 13. c3 Be7 14. h3 Bh5 15. g4 Bg6
+
+[[fen:r2q1rk1/ppp1bpp1/5nbp/3P4/2P1p1P1/1NP4P/PP3P2/RNB1KQ1R@h5g6]]
+
+Finalmente as brancas podem rocar — e só do lado da dama, pois os peões da ala do rei estão desmantelados. Partidas em que os reis rocam em alas opostas são mais ou menos incalculáveis, como já foi dito. Em geral, vence quem ataca primeiro. Mas a experiência mostra que a ala da dama é mais difícil de defender, por ser mais extensa, e esta partida confirma essa teoria. Além disso, o desenvolvimento branco ainda não está completo, enquanto todas as forças pretas estão prontas para golpear.
+
+▶ 16. Be3 Cd7 17. C1d2 Ce5 18. O-O-O b5
+
+[[fen:r2q1rk1/p1p1bpp1/6bp/1p1Pn3/2P1p1P1/1NP1B2P/PP1N1P2/2KR1Q1R@b7b5]]
+
+Atacar a posição com peões é próprio deste tipo de partida. A intenção é quebrar a estrutura de peões adversária e abrir colunas para as torres. Peões são baratos nesses casos: o que importa são linhas abertas para as peças, e quanto menos peões restarem, mais linhas abertas haverá para o ataque.
+
+▶ 19. cxb5 Cd3+ 20. Rb1 Dxd5 21. Ra1
+
+[[fen:r4rk1/p1p1bpp1/6bp/1P1q4/4p1P1/1NPnB2P/PP1N1P2/K2R1Q1R@b1a1]]
+
+O rei não estava seguro na diagonal. As brancas querem avançar os peões da ala do rei (f4–f5 e assim por diante), mas depois de ...exf3 e.p. viria um xeque descoberto fatal do cavalo preto.
+
+A partida continuou 21... Dxb5. A vantagem preta fica mais nítida: recuperaram o peão e estão mais bem colocadas para os ataques dos dois lados, já com duas colunas abertas para as torres. 22. f4 a5 23. Tb1 f5 24. Cd4 Da4
+
+A posição está cheia de chances para sacrifícios ousados. Depois de 25. Cxf5, por exemplo, as pretas poderiam jogar ...Txf5!, com um ataque devastador contra o rei branco.
+
+25. b3 Dd7 26. gxf5 Bxf5 27. Dg2 c5. O obrigatório 25. b3 enfraqueceu c3, e o lance do texto pretende abrir a diagonal f6–c3 para o bispo preto.
+
+28. Cxf5 Dxf5 29. Dxe4 Bf6 30. Dc4+ Rh8 31. Ce4 Tae8. As brancas não conseguem aparar todas as ameaças de uma vez. Embora se livrem do bispo ameaçador, deixam entrar a torre adversária pela coluna "e", e o fim não pode tardar.
+
+32. Cxf6 Txf6 33. Bc1 Tfe6 34. Ba3 Te2 35. Thd1 Ce1 36. Bxc5 Cc2+ 37. Rb2 Cb4+, e mate em seguida.

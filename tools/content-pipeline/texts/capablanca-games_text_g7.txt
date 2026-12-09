@@ -1,0 +1,103 @@
+# J. R. Capablanca × A. Burn
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+San Sebastián, 1911
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Bb5 a6 4. Ba4 Cf6
+
+[[fen:r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R@g8f6]]
+
+▶ 5. d3
+
+[[fen:r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/3P1N2/PPP2PPP/RNBQK2R@d2d3]]
+
+Um desenvolvimento muito sólido, que eu usava muito na época por desconhecer as inúmeras variantes das aberturas.
+
+▶ 5... d6 6. c3 Be7
+
+[[fen:r1bqk2r/1pp1bppp/p1np1n2/4p3/B3P3/2PP1N2/PP3PPP/RNBQK2R@f8e7]]
+
+Nesta variante há a alternativa de desenvolver este bispo por g7, depois de ...g6.
+
+▶ 7. Cbd2 O-O 8. Cf1 b5 9. Bc2 d5 10. De2 dxe4
+
+[[fen:r1bq1rk1/2p1bppp/p1n2n2/1p2p3/4p3/2PP1N2/PPB1QPPP/R1B1KN1R@d5e4]]
+
+▶ 11. dxe4 Bc5
+
+[[fen:r1bq1rk1/2p2ppp/p1n2n2/1pb1p3/4P3/2P2N2/PPB1QPPP/R1B1KN1R@e7c5]]
+
+Evidentemente para dar lugar à dama em e7, mas não acho o lance aconselhável neste momento. ...Be6 é mais natural e eficaz: desenvolve uma peça e ameaça ...Bc4, que teria de ser impedido.
+
+▶ 12. Bg5 Be6
+
+[[fen:r2q1rk1/2p2ppp/p1n1bn2/1pb1p1B1/4P3/2P2N2/PPB1QPPP/R3KN1R@c8e6]]
+
+Agora não é tão eficaz, porque o bispo da dama branco já saiu e o cavalo, indo a e3 para defender c4, não o bloqueia.
+
+▶ 13. Ce3 Te8 14. O-O De7
+
+[[fen:r3r1k1/2p1qppp/p1n1bn2/1pb1p1B1/4P3/2P1NN2/PPB1QPPP/R4RK1@d8e7]]
+
+Isto é ruim. O jogo preto já não era bom; provavelmente as pretas não tinham escolha senão tomar o cavalo com o bispo antes deste lance.
+
+▶ 15. Cd5 Bxd5 16. exd5 Cb8
+
+[[fen:rn2r1k1/2p1qppp/p4n2/1pbPp1B1/8/2P2N2/PPB1QPPP/R4RK1@c6b8]]
+
+para levá-lo a d7, apoiando o outro cavalo e o peão de e5. Mas as brancas não dão tempo para isso e, aproveitando a posição superior, ganham um peão.
+
+▶ 17. a4 b4
+
+[[fen:rn2r1k1/2p1qppp/p4n2/2bPp1B1/Pp6/2P2N2/1PB1QPPP/R4RK1@b5b4]]
+
+Como não havia forma de evitar a perda de um peão, as pretas deviam entregá-lo onde está e jogar ...Cbd7, para tornar a posição mais sólida. O lance do texto não só perde um peão como enfraquece muito o jogo preto.
+
+▶ 18. cxb4 Bxb4 19. Bxf6 Dxf6 20. De4 Bd6 21. Dxh7+ Rf8
+
+[[fen:rn2rk2/2p2ppQ/p2b1q2/3Pp3/P7/5N2/1PB2PPP/R4RK1@g8f8]]
+
+Com um peão a mais e todas as peças prontas, enquanto as pretas ainda estão atrasadas no desenvolvimento, resta às brancas concretizar a vantagem antes que as pretas tirem as peças; nesse caso, usando a coluna "h" aberta, elas poderiam iniciar um ataque forte contra o rei branco. Com o próximo lance as brancas eliminam todo o perigo.
+
+▶ 22. Ch4 Dh6
+
+[[fen:rn2rk2/2p2ppQ/p2b3q/3Pp3/P6N/8/1PB2PPP/R4RK1@f6h6]]
+
+Praticamente forçado. As pretas não podiam jogar ...b3, por causa de Bxb3, e as brancas ameaçavam Dh8+ seguido de Cf5.
+
+▶ 23. Dxh6 gxh6 24. Cf5 h5 25. Bd1 Cd7 26. Bxh5 Cf6
+
+[[fen:r3rk2/2p2p2/p2b1n2/3PpN1B/P7/8/1P3PPP/R4RK1@d7f6]]
+
+▶ 27. Be2 Cxd5 28. Tfd1 Cf4 29. Bc4 Ted8 30. h4 a5
+
+[[fen:r2r1k2/2p2p2/3b4/p3pN2/P1B2n1P/8/1P3PP1/R2R2K1@a6a5]]
+
+As pretas precisam perder tempo garantindo a segurança deste peão.
+
+▶ 31. g3 Ce6 32. Bxe6 fxe6 33. Ce3 Tdb8 34. Cc4 Re7
+
+[[fen:rr6/2p1k3/3bp3/p3p3/P1N4P/6P1/1P3P2/R2R2K1@f8e7]]
+
+As pretas travam uma batalha sem esperança. Na prática estão com dois peões a menos, e os que têm são isolados e precisam ser defendidos por peças.
+
+▶ 35. Tac1 Ta7
+
+[[fen:1r6/r1p1k3/3bp3/p3p3/P1N4P/6P1/1P3P2/2RR2K1@a8a7]]
+
+As brancas ameaçavam Cxd6, seguido de Tc7+.
+
+▶ 36. Te1 Rf6 37. Te4 Tb4 38. g4 Ta6
+
+[[fen:8/2p5/r2bpk2/p3p3/PrN1R1PP/8/1P3P2/2R3K1@a7a6]]
+
+Se 38... Txa4, 39. Cxd6, claro, ganharia uma peça.
+
+▶ 39. Tc3 Bc5 40. Tf3+ Rg7 41. b3 Bd4 42. Rg2 Ta8
+
+[[fen:r7/2p3k1/4p3/p3p3/PrNbR1PP/1P3R2/5PK1/8@a6a8]]
+
+▶ 43. g5 Ta6 44. h5 Txc4 45. bxc4 Tc6 46. g6
+
+[[fen:8/2p3k1/2r1p1P1/p3p2P/P1PbR3/5R2/5PK1/8@g5g6]]

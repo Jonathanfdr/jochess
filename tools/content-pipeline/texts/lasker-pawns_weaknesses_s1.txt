@@ -1,0 +1,23 @@
+# Fraquezas na posição de peões (1/3)
+
+A cada lance de peão deve-se considerar se as casas que ele protegia antes de avançar não vão precisar dessa proteção mais tarde. Isso vale sobretudo para as casas à frente do rei rocado. Se um desses peões avança, as casas que perderam sua proteção muitas vezes abrem caminho para um ataque direto das peças inimigas contra o rei.
+
+Uma segunda consideração: o próprio peão avançado vira alvo de um assalto, em que o adversário avança o peão da coluna vizinha e põe as torres em jogo, ou sacrifica uma peça pelo peão avançado e pelo que o protege, tirando do rei a proteção que ele buscou ao rocar.
+
+Os exemplos seguintes ajudarão muito a entender este assunto importantíssimo, cujo domínio é um grande passo à frente para o estudante.
+
+A posição do Diagrama 93 é da partida v. Scheve × Teichmann (Berlim, 1907). As brancas jogaram 1. h3 para evitar a cravada do cavalo com ...Bg4. O lance não é injustificado, pois o cavalo é necessário para apoiar a casa d4. Mas o lance de peão tem os inconvenientes enumerados acima, e as brancas precisam manter peças suficientes para a luta no lado do rei, para que as pretas não aproveitem a fraqueza criada num assalto com forças superiores.
+
+[[fen:r1b1k1nr/bpp1qppp/p1np4/P3p3/2BPP3/2P2N2/1P3PPP/RNBQ1RK1]]
+
+Neste caso as brancas não tomam precauções e sucumbem em pouquíssimo tempo.
+
+1. h3 Cf6 2. dxe5? Com este lance as brancas abrem sem motivo aparente a diagonal do bispo de a7. 2... Cxe5 3. Cxe5? Em vez de cuidar da defesa da ala do rei, as brancas trocam uma das peças desse lado. 3... Dxe5 4. Cd2 Bxh3! As brancas provocaram este sacrifício com os dois últimos lances. O peão de f2 está cravado (pelo bispo de a7), e a dama entra por g3, casa que deixou de ser protegida quando o peão "h" avançou. O resto é fácil: 5. gxh3 Dg3+ 6. Rh1 Dxh3+ 7. Rg1 Cg4 8. Cf3 Dg3+ 9. Rh1 Bxf2, e as brancas abandonam.
+
+O Diagrama 94 mostra uma posição da partida Marshall × Burn (Ostende, 1907). Sabendo que as peças pretas da ala da dama não estão desenvolvidas e só com dificuldade podem ajudar a defender o lado do rei, por causa de sua pouca mobilidade, as brancas aproveitam a fraqueza criada pelo avanço do peão "g" preto para g6 e iniciam um assalto imediato à fortaleza do rei.
+
+[[fen:r1bq1rk1/pppnppbp/3p1np1/8/3P1B2/3BPN2/PPPN1PPP/R2QK2R]]
+
+1. h4 Te8 2. h5. Isto força a abertura da coluna "h". Se o peão preto ainda estivesse em g7, as pretas simplesmente deixariam o peão branco avançar até h6 e responderiam ...g6. 2... Cxh5 3. Txh5! As brancas terminam a partida em grande estilo; o desenvolvimento errado das pretas deu uma ótima oportunidade para combinações de sacrifício. Agora o bispo de d3 tem a diagonal aberta, a estrutura de peões está quebrada, e a dama e a torre brancas usam sem dificuldade a coluna "h" para um ataque mortal. 3... gxh5 4. Bxh7+ Rxh7 5. Cg5+ Rg6 (se 5... Rg8, então 6. Dxh5 Cf6 7. Dxf7+ Rh8 8. O-O-O, etc.) 6. Cdf3 e5 7. Ch4+ Rf6 8. Ch7+ Re7 9. Cf5+ Re6 10. Cxg7+ Re7 11. Cf5+ Re6 12. d5+ Rxf5 13. Dxh5+ Re4 14. O-O-O, e o mate vem em seguida.
+
+Quando os dois lados já rocaram na mesma ala e o adversário enfraqueceu a posição avançando um dos peões dessa ala, raramente convém começar um ataque avançando um dos peões à frente do próprio rei, pois isso enfraqueceria a própria posição. Um ataque assim só se justifica se houver perspectiva de concentrar rapidamente forças superiores antes que o adversário tenha tempo de contra-atacar.

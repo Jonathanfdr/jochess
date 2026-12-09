@@ -1,0 +1,139 @@
+# F. J. Marshall × J. R. Capablanca
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Nova York, 1918
+
+▶ 1. d4 d5 2. Cf3 Cf6 3. c4 e6 4. Cc3 Cbd7
+
+[[fen:r1bqkb1r/pppn1ppp/4pn2/3p4/2PP4/2N2N2/PP2PPPP/R1BQKB1R@b8d7]]
+
+▶ 5. Bg5 Be7 6. e3 O-O 7. Tc1 c6
+
+[[fen:r1bq1rk1/pp1nbppp/2p1pn2/3p2B1/2PP4/2N1PN2/PP3PPP/2RQKB1R@c7c6]]
+
+É um dos sistemas de defesa mais antigos contra o Gambito da Dama. Eu já o tinha jogado neste torneio contra Kostic, e Marshall sem dúvida o esperava. Às vezes mudo de defesa, ou melhor, de sistema de defesa; mas, durante um torneio, se um deles me deu bons resultados, costumo jogá-lo o tempo todo.
+
+▶ 8. Dc2 dxc4 9. Bxc4 Cd5 10. Bxe7 Dxe7 11. O-O Cxc3
+
+[[fen:r1b2rk1/pp1nqppp/2p1p3/8/2BP4/2n1PN2/PPQ2PPP/2R2RK1@d5c3]]
+
+▶ 12. Dxc3 b6
+
+[[fen:r1b2rk1/p2nqppp/1pp1p3/8/2BP4/2Q1PN2/PP3PPP/2R2RK1@b7b6]]
+
+Esta é a chave deste sistema de defesa. Depois de simplificar bastante o jogo com uma série de trocas, as pretas vão desenvolver o bispo da dama na grande diagonal sem ter criado nenhuma fraqueza aparente. O desenvolvimento correto do bispo da dama é o maior problema das pretas no Gambito da Dama.
+
+▶ 13. e4 Bb7 14. Tfe1 Tfd8
+
+[[fen:r2r2k1/pb1nqppp/1pp1p3/8/2BPP3/2Q2N2/PP3PPP/2R1R1K1@f8d8]]
+
+Pode-se dizer que a fase de desenvolvimento está completa para os dois lados: termina a abertura e começa o meio-jogo. As brancas, como em geral acontece, ficaram com o centro. As pretas estão entrincheiradas nas três primeiras fileiras e, se tiverem tempo, colocarão a torre da dama em c8 e o cavalo em f6 e, por fim, jogarão ...c5 para desfazer o centro branco e dar plena ação ao bispo de b7. Nesta partida as brancas tentam se antecipar a esse plano com um avanço no centro que, bem analisado, é na verdade um ataque contra o peão de e6.
+
+▶ 15. d5 Cc5
+
+[[fen:r2r2k1/pb2qppp/1pp1p3/2nP4/2B1P3/2Q2N2/PP3PPP/2R1R1K1@d7c5]]
+
+Contra Kostic, numa partida anterior, eu tinha jogado ...Cf8. Foi descuido meu, mas Marshall pensou diferente; senão não teria entrado nesta variante, pois, se tivesse analisado este lance, teria percebido, creio, que as pretas obtêm um ótimo jogo. Agora as pretas ameaçam não só ...cxd5 como também ...Cxe4 seguido de ...cxd5. A posição é muito interessante e cheia de possibilidades.
+
+▶ 16. dxe6 Cxe6 17. Bxe6 Dxe6
+
+[[fen:r2r2k1/pb3ppp/1pp1q3/8/4P3/2Q2N2/PP3PPP/2R1R1K1@e7e6]]
+
+jogado na suposição de que as brancas teriam de perder tempo defendendo o peão de a2, quando eu poderia jogar ...c5, obtendo um jogo muito superior. Mas, como se verá, meu adversário tinha uma pequena surpresa para mim.
+
+▶ 18. Cd4 De5
+
+[[fen:r2r2k1/pb3ppp/1pp5/4q3/3NP3/2Q5/PP3PPP/2R1R1K1@e6e5]]
+
+Claro que, se 18... Dxa2, 19. Ta1 ganharia a dama. O lance do texto provavelmente é o único satisfatório na posição. O lance óbvio seria 18... Dd7 para defender o peão de c6, e então viria 19. Cf5 f6 20. Dg3 (ameaçando Tcd1) Rh8 21. Tcd1 Df7 22. h4, com tremenda vantagem posicional. Já o lance do texto garante às pretas pelo menos igualdade, como logo se verá.
+
+▶ 19. Cxc6 Dxc3 20. Txc3 Td2 21. Tb1
+
+[[fen:r5k1/pb3ppp/1pN5/8/4P3/2R5/PP1r1PPP/1R4K1@e1b1]]
+
+Um erro de julgamento muito sério. As brancas acham que estão melhor por terem um peão a mais, mas não é assim: a poderosa posição da torre preta em d2 compensa plenamente o peão. Além disso, com torres o bispo é melhor que o cavalo (veja as seções em que comparamos os dois) e, como já dito, com peões nos dois lados do tabuleiro o bispo é superior pelo longo alcance. Aliás, este final vai demonstrar a grande força do bispo. A melhor chance branca era aceitar logo o empate: 21. Ce7+ Rf8 22. Tc7 Te8 (não 22... Bxe4, porque 23. f3 daria vantagem às brancas) 23. Txb7 (o melhor; não 23. Cg6+, por causa de ...fxg6 seguido de ...Txe4) Txe7 24. Tb8+ Te8 25. Txe8+ Rxe8, e com jogo correto as brancas empatam.
+
+É curioso que, mesmo com um peão a mais, sejam as brancas que estão sempre em perigo. Só agora, depois dessa análise, se pode apreciar plenamente o valor do 18º lance preto, ...De5.
+
+▶ 21... Te8
+
+[[fen:4r1k1/pb3ppp/1pN5/8/4P3/2R5/PP1r1PPP/1R4K1@a8e8]]
+
+Com este lance poderoso as pretas começam um assalto contra o centro branco, que logo será transferido contra o próprio rei. As brancas têm medo de jogar 22. f3, por causa de ...f5.
+
+▶ 22. e5 g5
+
+[[fen:4r1k1/pb3p1p/1pN5/4P1p1/8/2R5/PP1r1PPP/1R4K1@g7g5]]
+
+Para impedir f4. O cavalo branco está praticamente cravado: não ousa se mover, por causa de ...Txe5.
+
+▶ 23. h4
+
+[[fen:4r1k1/pb3p1p/1pN5/4P1p1/7P/2R5/PP1r1PP1/1R4K1@h2h4]]
+
+Continuação do lance anterior: as brancas esperam desmontar os peões pretos e assim enfraquecê-los.
+
+▶ 23... gxh4
+
+[[fen:4r1k1/pb3p1p/1pN5/4P3/7p/2R5/PP1r1PP1/1R4K1@g5h4]]
+
+Embora dobrado e isolado, este peão exerce enorme pressão. Agora as pretas ameaçam ...Te6, seguido no momento certo de ...Tg6, ...h3 e ...h2.
+
+▶ 24. Te1
+
+[[fen:4r1k1/pb3p1p/1pN5/4P3/7p/2R5/PP1r1PP1/4R1K1@b1e1]]
+
+As brancas não aguentam mais a morte lenta. Veem perigo em toda parte e tentam evitá-lo entregando os peões da ala da dama, esperando recuperar-se depois tomando a iniciativa no lado do rei.
+
+▶ 24... Te6
+
+[[fen:6k1/pb3p1p/1pN1r3/4P3/7p/2R5/PP1r1PP1/4R1K1@e8e6]]
+
+Muito melhor do que tomar peões. Isto obriga as brancas a defender o cavalo com a torre de e1, por causa da ameaça ...Tg6 (atacando g2 junto com a torre de d2).
+
+▶ 25. Tec1 Rg7
+
+[[fen:8/pb3pkp/1pN1r3/4P3/7p/2R5/PP1r1PP1/2R3K1@g8g7]]
+
+Preparando ...Tg6. A partida vai ser decidida no lado do rei, e é o peão dobrado e isolado que dará o toque final.
+
+▶ 26. b4 b5
+
+[[fen:8/pb3pkp/2N1r3/1p2P3/1P5p/2R5/P2r1PP1/2R3K1@b6b5]]
+
+Para impedir b5, que defenderia o cavalo e liberaria as torres.
+
+▶ 27. a3 Tg6 28. Rf1 Ta2
+
+[[fen:8/pb3pkp/2N3r1/1p2P3/1P5p/P1R5/r4PP1/2R2K2@d2a2]]
+
+Repare na posição notável das peças: as brancas não podem mover nada sem perder algo. A melhor chance seria 29. e6, mas isso só prolongaria a partida, que está perdida de qualquer jeito.
+
+▶ 29. Rg1 h3 30. g3 a6
+
+[[fen:8/1b3pkp/p1N3r1/1p2P3/1P6/P1R3Pp/r4P2/2R3K1@a7a6]]
+
+De novo obrigando as brancas a mover e, com isso, perder algo, pois todas as peças estão amarradas.
+
+▶ 31. e6 Txe6
+
+[[fen:8/1b3pkp/p1N1r3/1p6/1P6/P1R3Pp/r4P2/2R3K1@g6e6]]
+
+Nem agora as brancas podem mover o cavalo, por causa de ...h2+, Rxh2 Th6+, Rg1 Th1+.
+
+▶ 32. g4 Th6 33. f3
+
+[[fen:8/1b3pkp/p1N4r/1p6/1P4P1/P1R2P1p/r7/2R3K1@f2f3]]
+
+Se 33. g5, 33... h2+ 34. Rh1 Txc6 35. Txc6 Txf2, ganhando facilmente.
+
+▶ 33... Td6 34. Ce7 Tdd2 35. Cf5+ Rf6 36. Ch4 Rg5 37. Cf5 Tg2+
+
+[[fen:8/1b3p1p/p7/1p3Nk1/1P4P1/P1R2P1p/r5r1/2R3K1@d2g2]]
+
+▶ 38. Rf1 h2 39. f4+ Rxf4
+
+[[fen:8/1b3p1p/p7/1p3N2/1P3kP1/P1R5/r5rp/2R2K2@g5f4]]
+
+Um final que merece estudo muito cuidadoso.

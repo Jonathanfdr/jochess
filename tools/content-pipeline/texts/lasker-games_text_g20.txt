@@ -1,0 +1,69 @@
+# Eduard Lasker × Englund
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Partida dos Quatro Cavalos.
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Cc3 Cf6 4. Bb5 Cd4
+
+[[fen:r1bqkb1r/pppp1ppp/5n2/1B2p3/3nP3/2N2N2/PPPP1PPP/R1BQK2R@c6d4]]
+
+▶ 5. Cxe5
+
+[[fen:r1bqkb1r/pppp1ppp/5n2/1B2N3/3nP3/2N5/PPPP1PPP/R1BQK2R@f3e5]]
+
+Agora as pretas podem ganhar o peão "e" branco com ...De7 e ainda trocar o valioso bispo branco. Em vez do lance do texto, é aconselhável recuar o bispo para a4 ou c4, ou jogar 5. Cxd4 exd4 6. e5 dxc3 7. exf6 Dxf6. As pretas não devem retomar com ...cxd2+, pois isso permite às brancas desenvolver-se rapidamente e não dá tempo às pretas para rocar, por exemplo 5. Cxd4 exd4 6. e5 dxc3 7. exf6 cxd2+ 8. Bxd2 Dxf6 9. O-O Be7 10. Bc3, seguido de Te1.
+
+▶ 5... De7 6. Cf3 Cxe4
+
+[[fen:r1b1kb1r/ppppqppp/8/1B6/3nn3/2N2N2/PPPP1PPP/R1BQK2R]]
+
+6... Cxe4? Aqui era essencial ...Cxb5, seguido de ...Dxe4, liberando o bispo. Depois de 6... Cxb5 7. Cxb5 Dxe4+ 8. De2 Dxe2+ 9. Rxe2 Cd5 (10. c4 a6), as pretas completam o desenvolvimento um pouco mais tarde (10. Te1 f6 11. Rf1+ Rf7), mas, trocadas as damas, não há muito a temer de um ataque imediato, e o valor do par de bispos logo se impõe. Numa partida de match Ed. Lasker × Cole (Londres, 1913), a continuação foi 12. d4 a6 13. Cc3 Cxc3 14. bxc3 d5. Aqui o peão dobrado é uma desvantagem, pois o peão de c2 fica imóvel e sujeito a ataques constantes de ...Bf5. 14... d6 era melhor.
+
+▶ 7. O-O Cxc3
+
+[[fen:r1b1kb1r/ppppqppp/8/1B6/3n4/2n2N2/PPPP1PPP/R1BQ1RK1@e4c3]]
+
+Agora ...Cxb5 já não era possível: as brancas retomariam em d4 e ameaçariam ao mesmo tempo Cxb5, Te1 e d3. A partida está quase perdida para as pretas, pois o rei não consegue escapar, pelo roque, do ataque iminente na coluna "e".
+
+▶ 8. dxc3 Cxf3+ 9. Dxf3 Dc5 10. Te1+ Be7 11. Bd3
+
+[[fen:r1b1k2r/ppppbppp/8/2q5/8/2PB1Q2/PPP2PPP/R1B1R1K1@b5d3]]
+
+11. Bd3 impede o roque, pois ...De5 ganharia uma peça.
+
+▶ 11... d5 12. Be3
+
+[[fen:r1b1k2r/ppp1bppp/8/2qp4/8/2PBBQ2/PPP2PPP/R3R1K1@c1e3]]
+
+As brancas desenvolvem o bispo de graça, já que as pretas têm de perder tempo com a dama.
+
+▶ 12... Dd6 13. Bf4 Df6 14. Dxd5
+
+[[fen:r1b1k2r/ppp1bppp/5q2/3Q4/5B2/2PB4/PPP2PPP/R3R1K1@f3d5]]
+
+14. Dxd5!! As pretas, atrasadas no desenvolvimento, já estão ameaçadas por combinações de sacrifício. Se tomam o bispo, perdem com 14... Dxf4 15. Bb5+ Rf8 16. Dd8+ Bxd8 17. Te8#, ou 14... Dxf4 15. Bb5+ c6 16. Bxc6+, e assim por diante.
+
+▶ 14... c6 15. De4 Be6 16. Te3 Bc5
+
+[[fen:r3k2r/pp3ppp/2p1bq2/2b5/4QB2/2PBR3/PPP2PPP/R5K1@e7c5]]
+
+Aqui as pretas poderiam rocar grande, mas ...Td8 teria praticamente a mesma continuação da partida.
+
+▶ 17. Be5 Dh6 18. Tg3 Bf8
+
+[[fen:r3kb1r/pp3ppp/2p1b2q/4B3/4Q3/2PB2R1/PPP2PPP/R5K1@c5f8]]
+
+Uma retirada triste. Mas depois de ...Dd2, que talvez fosse a intenção original das pretas, as brancas jogam Taf1, ameaçando Bf4 e prender a dama.
+
+▶ 19. Td1
+
+[[fen:r3kb1r/pp3ppp/2p1b2q/4B3/4Q3/2PB2R1/PPP2PPP/3R2K1@a1d1]]
+
+Este lance completa o desenvolvimento branco e parece apenas dar às pretas a chance de rocar. Mas as pretas não têm continuação satisfatória.
+
+▶ 19... O-O-O 20. Dxc6+ bxc6 21. Ba6#
+
+[[fen:2kr1b1r/p4ppp/B1p1b2q/4B3/8/2P3R1/PPP2PPP/3R2K1@d3a6]]
+
+19... O-O-O? permite um mate bonito: 20. Dxc6+! bxc6 21. Ba6#.

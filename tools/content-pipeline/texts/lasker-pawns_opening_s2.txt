@@ -1,0 +1,51 @@
+# Jogo de peões e centro na abertura (2/4)
+
+Um exemplo serve de ilustração. Suponha que, depois de
+
+1. d4 d5, as brancas joguem 2. c4.
+
+O objetivo é atrair o peão central preto para fora e tornar as casas c4 e e4 acessíveis às próprias forças. As pretas poderiam tomar o peão se realmente conseguissem mantê-lo; veremos depois que não conseguem, e que as brancas o recuperam com facilidade e vantagem. Por isso as pretas mais provavelmente jogarão 2... e6. Não 2... Cf6, pois depois de 3. cxd5 Cxd5 4. e4 as brancas abririam o jogo e expulsariam o cavalo de imediato, ganhando um tempo. Suponha, porém, que as pretas joguem 2... Bf5. Se as brancas pensarem mecanicamente — "vou tomar o peão central e terei o melhor jogo" —, estarão erradas. Depois de trocar o bispo pelo cavalo, que de outro modo expulsaria sua dama, as pretas levam a dama a uma casa dominante no centro.
+
+[[fen:rn1qkbnr/ppp1pppp/8/3p1b2/2PP4/8/PP2PPPP/RNBQKBNR]]
+
+Diagrama 17.
+
+3. cxd5 Bxb1 4. Txb1 Dxd5
+
+A dama preta não pode ser expulsa facilmente dessa posição dominante, sobretudo porque as brancas precisam perder um tempo para salvar o peão de a2. Enquanto isso, as pretas ganham tempo para concentrar forças num ataque que ganha o peão de d4:
+
+5. b3 Cc6 6. e3 O-O-O 7. Cf3 e5
+
+e ganha o peão de d4; ou
+
+5. a3 Cc6 6. e3 O-O-O
+
+e ...e5 é de novo uma ameaça difícil de enfrentar.
+
+Esta posição mostra que tirar o peão central do adversário e manter o próprio nem sempre significa dominar o centro: abrir colunas e diagonais em direção ao centro para as próprias peças é um momento importante na luta pela vantagem posicional.
+
+Considerações assim ajudarão a julgar melhor muitas das aberturas tratadas a seguir.
+
+Vamos classificar as aberturas assim:
+
+A. Brancas 1. e4.
+(a) Pretas 1... e5
+(b) Pretas: qualquer outro lance
+
+B. Brancas 1. d4.
+(a) Pretas 1... d5
+(b) Pretas: qualquer outro lance
+
+C. Brancas: qualquer outro primeiro lance
+
+Veremos que as aberturas do grupo C geralmente levam a posições dos grupos A e B.
+
+A. Já concluímos que, depois de 1. e4 e5, as brancas fazem bem em tentar forçar a troca do peão central preto com d4 ou f4, e que as pretas tentarão impedir isso, a menos que, permitindo a troca, consigam pressionar o centro com as peças.
+
+Vejamos primeiro o que acontece quando as brancas fazem esse avanço já no segundo lance. Superficialmente, a diferença entre 2. d4 e 2. f4 é que no primeiro caso o peão avançado está protegido e no segundo não. Uma abertura em que se oferece um peão chama-se "gambito"; 2. f4 é, portanto, um gambito (o Gambito do Rei).
+
+2. d4 só é gambito se, depois de 2... exd4, as brancas não recuperarem o peão. Mesmo assim, essa abertura ficou conhecida como "Gambito Central", e manteremos o nome por ser de uso geral.
+
+Uma diferença muito grande entre o Gambito Central e o Gambito do Rei é que no primeiro aceitar é obrigatório, enquanto no segundo se pode recusar.
+
+De fato, 2. d4 ameaça tomar o peão de e5. Defendê-lo com 2... d6 não é sensato, pois as brancas trocam os peões e depois as damas, e as pretas perdem o roque e atrasam o desenvolvimento das torres. 2... Cc6 também é ruim: depois de 3. dxe5 Cxe5 4. f4, as brancas expulsam o cavalo e firmam-se no centro, e as pretas não têm compensação pelo peão central entregue. Note-se ainda que, depois de 2... Cc6, 3. d5 seria um lance inútil: incoerente, pois d4 foi jogado para limpar o centro, e além disso fecharia uma diagonal que poderia ser muito útil ao bispo do rei.

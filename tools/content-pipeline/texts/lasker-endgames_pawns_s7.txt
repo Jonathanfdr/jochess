@@ -1,0 +1,37 @@
+# Finais de peões e mistos (7/8)
+
+As brancas, com a vez, perdem: 1. Rh8 Ce5 2. Rh7 Cd7 3. Rh8 Cf8 4. h7 Cg6#.
+
+As pretas, com a vez, não conseguem vencer, pois não podem recriar a mesma posição com as brancas a jogar.
+
+Nos finais de BISPO CONTRA BISPO, de que já vimos um exemplo no Diagrama 70, um peão a mais vence na maioria dos casos se os bispos forem da mesma cor. Em geral é possível forçar a troca dos bispos e chegar a um dos finais de peões conhecidos.
+
+Já um final com bispos de cores opostas costuma terminar empatado, muitas vezes até com dois peões a mais. A posição do Diagrama 75 é empate, porque o rei branco não consegue contornar o peão de g5 para expulsar o bispo.
+
+[[fen:8/8/6b1/1p1k2P1/3P2K1/2P5/3B4/8]]
+
+Com dois peões passados distantes um do outro, em geral se força a vitória, como na posição seguinte (Diagrama 76).
+
+[[fen:3b4/8/5k2/1P3P2/5K2/3B4/8/8]]
+
+O rei avança até o peão cujo avanço é barrado pelo bispo (e não pelo rei) e força o sacrifício do bispo. Se o rei preto vier socorrer o bispo, o outro peão decide.
+
+1. Re4 Re7 2. Rd5 Rd7 3. Be4 Be7 4. b6 Bd8 5. b7 Rc7 6. Re6, e vencem; ou 5... Bc7 6. f6 Bh2 7. Bc2 Re8 8. Re6 Bb8 9. Bg6+ Rf8 10. Rd7, e vencem.
+
+Com os peões unidos, deve-se seguir esta regra: se forem atacados, devem, quando possível, avançar para casas da cor do bispo adversário.
+
+Por isso, na posição do Diagrama 77, as brancas não devem jogar 1. f5, e sim 1. e5. Depois de 1. f5, as brancas não teriam como dominar as casas escuras, e para avançar os peões é preciso
+
+[[fen:8/2b3k1/8/8/4PP2/8/5K2/3B4]]
+
+conquistar acesso às casas claras e às escuras. No caso presente, o jogo seguiria assim:
+
+1. e5 Ba5 2. Re3 Rf7 3. Re4 Re7 4. f5 Bb4 5. f6+ Rf8 6. e6 Ba3 7. Ba4 Bb4. As brancas só conseguem passar com o peão "e", pois f7 é inútil pelos motivos expostos. Mas, para jogar e7+, é preciso antes cobrir a casa e7 uma segunda vez, para que o bispo não possa ser entregue pelos dois peões. Portanto: 8. Rd5 Ba3 (se 8... Bc3, 9. e7+) 9. Rc6 Re8 10. Rc7+ Rf8 11. Rd7, e vencem.
+
+Nos finais com um cavalo de cada lado, um peão a mais geralmente decide, de modo parecido com os finais de bispos da mesma cor; muitas vezes, mesmo com peões iguais, basta ter um peão passado, pois ele ocupa o rei ou o cavalo adversário, e sobra só uma peça para defender os peões. Um exemplo instrutivo é o final Ed. Lasker × Rotlevi, visto mais adiante.
+
+Os finais de torre contra torre são os mais frequentes e os mais difíceis. Aqui um peão a mais raramente basta para vencer, a menos que o lado mais forte também tenha uma torre mais ativa. O Diagrama 78 é típico desses casos, frequentes na prática, em
+
+[[fen:3r4/2R3pk/P6p/8/8/6P1/6KP/8]]
+
+que a maior mobilidade é o fator decisivo. Embora tenham um peão a mais, as brancas só vencem reduzindo a mobilidade da torre preta com a manobra: 1. Tc2 Td7 2. Ta2 Ta7. Agora a torre preta só tem um lance disponível, enquanto a torre branca tem toda a coluna "a". Por exemplo, a torre pode ir para a5 e impedir que o rei preto ataque os peões brancos do lado do rei, enquanto o rei branco vai até a torre de a7 e a captura. Se, ao contrário, o rei preto tentar barrar o caminho para a ala da dama, o rei branco invade a posição dos peões pretos. As pretas não conseguem manter a oposição porque a torre branca tem lances de espera e a preta não. Por exemplo: 3. Rf3 Rg6 4. Ta5 Rf6 5. Re4 Re6 6. Ta4 g6 7. Ta5 Rd6 8. Rd4 Rc6 9. Re5, e ganha os peões.

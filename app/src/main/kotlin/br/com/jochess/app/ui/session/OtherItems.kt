@@ -94,7 +94,7 @@ fun ReadingItem(context: ItemContext, section: Section) {
             val position = remember(section) { Position.fromFen(section.fen) }
             BoardBox { ChessBoard(position, it, interactive = false, style = style) }
         }
-        Translatable(section.text) { RichText(it) }
+        RichText(section.text)
         if (section.reference.isNotBlank()) Muted("${stringResource(R.string.reference)}: ${section.reference}")
         ConceptChips(section.concepts, context.services.library)
         Button(

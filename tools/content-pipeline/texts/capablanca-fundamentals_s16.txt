@@ -1,0 +1,69 @@
+# 16. Dama contra torre
+
+É um dos finais sem peões mais difíceis. A defesa tem muitos recursos e, bem usados, só um jogador muito bom vence dentro dos cinquenta lances permitidos. (Pela regra, a qualquer momento você pode exigir que o adversário lhe dê mate em cinquenta lances; a contagem recomeça a cada captura ou movimento de peão.)
+
+[[fen:1k6/1r6/2K5/Q7/8/8/8/8]]
+
+Exemplo 40 — Esta é uma das posições típicas que as pretas costumam alcançar. É a vez das brancas. Se fosse a vez das pretas seria simples: elas teriam de afastar a torre do rei (descubra por quê), e então ganhá-la seria relativamente fácil. Daí concluímos que o objetivo é obrigar a torre a se afastar do rei, e para isso precisamos reproduzir a posição do diagrama com as pretas a jogar. Sabendo o que se quer, fica mais fácil achar o caminho:
+
+1. De5+
+
+Não 1. Da6, por causa de 1... Tc7+ 2. Rb6 Tc6+ 3. Rxc6, afogado. (O iniciante cai invariavelmente nessa armadilha.)
+
+1... Ra8 (ou 1... Ra7) 2. Da1+ Rb8 3. Da5
+
+Em poucos lances atingimos o objetivo: é a posição inicial, agora com as pretas a jogar. Começa a segunda parte. A torre só pode ir para uma casa branca; numa casa preta, o primeiro xeque da dama a ganharia (xeque duplo de ataque: rei e torre). Assim:
+
+3... Tb3 4. De5+ Ra8 (o melhor) 5. Dh8+ Ra7 6. Dg7+ Ra8 7. Dg8+ Tb8 8. Da2#
+
+(O estudante deve descobrir sozinho como ganhar depois de 3... Tb1 4. De5+ Ra7.)
+
+[[fen:8/k7/2K5/4Q3/8/8/8/1r6]]
+
+Exemplo 41 — O procedimento é muito parecido. O que se deve lembrar: impedir que a torre se interponha em b8 (por causa de um mate imediato) e impedir que o rei vá para a6 ou c8.
+
+Exemplo 42 — Agora uma posição mais difícil.
+
+[[fen:8/5rk1/8/5Q1K/8/8/8/8]]
+
+Muitos jogadores se enganariam aqui: o lance mais natural não é o melhor. Suponha:
+
+1. De5+ Rf8 2. Rg6 Td7
+
+A única defesa, mas, infelizmente, muito eficaz. As brancas não podem jogar 3. De6, por causa de 3... Tg7+ 4. Rf6 Tg6+, empate; nem ganham rápido com 3. Dc5+, porque 3... Re8 4. Rf6 Td6+! empurra o rei branco de volta.
+
+Vistas as dificuldades, voltemos. O melhor lance é
+
+1. Dg5+ Rh8
+
+Se 1... Rh7, 2. Dg6+ Rh8 3. Rh6.
+
+2. De5+ Rh7 (o melhor) 3. Rg5 Ta7! (o melhor)
+
+Se 3... Tg7+, 4. Rf6 leva a uma posição parecida com as dos Exemplos 40 e 41.
+
+4. De4+ Rg8 5. Dc4+ Rh7 6. Rf6 Tg7 7. Dh4+ Rg8 8. Dh5
+
+e temos a posição do Exemplo 40 com as pretas a jogar.
+
+Voltemos mais uma vez:
+
+1. Dg5+ Rf8 2. Dd8+ Rg7 3. Rg5 Tf3
+
+A melhor casa para a torre longe do rei. 3... Rh7 4. Dd4 Tg7+ 5. Rf6 levaria a posições parecidas com as já vistas.
+
+4. Dd4+ Rf8 5. Rg6
+
+5. Dd6+ Rg7 6. De5+ Rf8 7. Rg6 também ganharia a torre; o lance do texto mostra a finura desses finais. As brancas ameaçam mate em d8.
+
+5... Tg3+ 6. Rf6 Tf3+ 7. Re6 Th3
+
+As brancas ameaçavam mate em h8.
+
+8. Df4+
+
+e a torre está perdida.
+
+Repare que, nesses exemplos, os xeques à distância pelas diagonais foram muitas vezes a chave das manobras vencedoras, e que dama e rei frequentemente ficam em linhas diferentes. O estudante deve rever essas posições com cuidado e considerar as possibilidades não mostradas no texto.
+
+Antes de seguir adiante, convém reler tudo o que foi visto até aqui.

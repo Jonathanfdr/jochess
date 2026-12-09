@@ -1,0 +1,91 @@
+# R. C. Griffith × W. H. Gunston
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Giuoco Piano.
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Bc4 Bc5 4. c3 Cf6
+
+[[fen:r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R@g8f6]]
+
+▶ 5. d3
+
+[[fen:r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R@d2d3]]
+
+5. d4 parece a consequência lógica de c3 e, portanto, preferível. Depois do lance do texto, mais cedo ou mais tarde as pretas conseguirão avançar o próprio peão a d5, e suas peças terão então mais mobilidade.
+
+▶ 5... d6
+
+[[fen:r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R@d7d6]]
+
+Aqui as pretas podiam jogar 5... d5 de imediato. Se as brancas tomam o peão, deixam as pretas com o peão central (...Cxd5). Se, em vez disso, jogam Bb5, as pretas respondem ...De7, e segue a troca de peões em e4. O lance c3 das brancas fica então claramente perdido.
+
+▶ 6. Be3 Bb6 7. Cbd2 Ce7 8. Cf1 c6 9. De2 O-O
+
+[[fen:r1bq1rk1/pp2nppp/1bpp1n2/4p3/2B1P3/2PPBN2/PP2QPPP/R3KN1R@e8g8]]
+
+▶ 10. Cg3 d5 11. exd5 cxd5 12. Bb3 Cg6
+
+[[fen:r1bq1rk1/pp3ppp/1b3nn1/3pp3/8/1BPPBNN1/PP2QPPP/R3K2R@e7g6]]
+
+As pretas têm agora a posição superior, graças ao centro de peões.
+
+▶ 13. O-O Bc7 14. Bg5 h6 15. Bxf6 gxf6
+
+[[fen:r1bq1rk1/ppb2p2/5pnp/3pp3/8/1BPP1NN1/PP2QPPP/R4RK1@g7f6]]
+
+A fraqueza de f6 e h6, causada pelo desaparecimento do peão "g", não tem importância, pois as brancas perderam o bispo das casas escuras. Ao contrário: a coluna aberta deve ser um trunfo, pois, com um centro forte, as peças pretas têm mais mobilidade e mais chances de ataque.
+
+▶ 16. De3 Rh7 17. h3
+
+[[fen:r1bq1r2/ppb2p1k/5pnp/3pp3/8/1BPPQNNP/PP3PP1/R4RK1@h2h3]]
+
+Para jogar Ch5, que de outro modo seria respondido com ...Bg4.
+
+▶ 17... Tg8 18. Rh1 f5 19. Ch5 Be6
+
+[[fen:r2q2r1/ppb2p1k/4b1np/3ppp1N/8/1BPPQN1P/PP3PP1/R4R1K@c8e6]]
+
+Ameaçava-se ...Bxh3.
+
+▶ 20. Tg1 f4
+
+[[fen:r2q2r1/ppb2p1k/4b1np/3pp2N/5p2/1BPPQN1P/PP3PP1/R5RK]]
+
+20... e4 parece melhor, pois abre uma diagonal para o bispo de c7 e outra para o bispo da dama, já que as brancas precisam trocar os peões. Na verdade, as pretas logo obteriam vantagem decisiva, por exemplo: 20... e4 21. dxe4 fxe4 22. Ch2 Dh4 23. De2 Ce5, ameaçando ...Cg4 e ...Cd3 (também 21. Ch2 Dh4 22. De2 Ce5 seria bom para as pretas). Como se jogou, as brancas ganham um pouco de tempo, embora a posição preta continue superior.
+
+▶ 21. De2 De7 22. g4 f6
+
+[[fen:r5r1/ppb1q2k/4bpnp/3pp2N/5pP1/1BPP1N1P/PP2QP2/R5RK@f7f6]]
+
+Para impedir g5.
+
+▶ 23. Tg2 Tae8 24. Te1 Df7 25. Cd2
+
+[[fen:4r1r1/ppb2q1k/4bpnp/3pp2N/5pP1/1BPP3P/PP1NQPR1/4R2K@f3d2]]
+
+Para jogar f3 e atrasar ...e4, que ainda paira sobre as brancas como a espada de Dâmocles. O lance, porém, deixa o cavalo preto entrar.
+
+▶ 25... Ch4 26. Th2 f5 27. f3 e4
+
+[[fen:4r1r1/ppb2q1k/4b2p/3p1p1N/4ppPn/1BPP1P1P/PP1NQ2R/4R2K@e5e4]]
+
+Agora este lance já não é viável, como mostra o brilhante sacrifício branco. Para torná-lo possível, seriam necessárias longas preparações, como ...Tg6, ...Bd7–c6, etc.
+
+▶ 28. dxe4 dxe4 29. Cxe4 fxe4 30. Dxe4+ Tg6 31. The2
+
+[[fen:4r3/ppb2q1k/4b1rp/7N/4QpPn/1BP2P1P/PP2R3/4R2K@h2e2]]
+
+A cena mudou com uma rapidez surpreendente. As brancas têm colunas e diagonais abertas para todas as suas forças, enquanto as peças pretas estão imobilizadas. Jogue o que jogar, as pretas vão perder a peça que ganharam.
+
+▶ 31... Bd6 32. Dd3 Bxb3 33. Txe8 Dc4
+
+[[fen:4R3/pp5k/3b2rp/7N/2q2pPn/1bPQ1P1P/PP6/4R2K@f7c4]]
+
+As pretas não podem jogar ...Bd5 por causa de Dd4.
+
+▶ 34. Cf6+ Rg7 35. T1e7+ Bxe7 36. Txe7+ Rxf6 37. Dd6+
+
+[[fen:8/pp2R3/3Q1krp/8/2q2pPn/1bP2P1P/PP6/7K@d3d6]]
+
+As pretas abandonam.

@@ -1,0 +1,39 @@
+# Finais de peões e mistos (1/8)
+
+Chegamos agora à parte mais interessante dos finais: os FINAIS DE PEÕES. O melhor é estudar primeiro como transformar uma superioridade material em peões em vantagem decisiva; depois veremos posições especiais em que se pode vencer com igualdade ou até inferioridade de peões.
+
+O final de REI E PEÃO CONTRA REI é um dos casos elementares mais simples e, ao mesmo tempo, mais importantes. O lado mais forte tenta, evidentemente, promover o peão. Mas em geral isso não é possível se o rei adversário domina a casa de promoção — com uma condição importante: o rei mais fraco precisa tomar a "oposição". A oposição é um dos fatores característicos e decisivos na maioria dos finais de peões. É absolutamente necessário que o aprendiz entenda bem o significado desse termo e seu valor nos casos elementares; esse conhecimento tem enorme influência nos finais.
+
+[[fen:8/8/5k2/3P4/4K3/8/8/8]]
+
+No Diagrama 49, as brancas tentam promover o peão.
+
+1. Rd4 Re7 2. Re5
+
+Com este lance as brancas tomam a oposição: colocam o rei na mesma coluna (ou fileira) que o rei adversário, separados por uma única casa, e é a vez do adversário jogar. Diz-se então que "as brancas têm a oposição". Veremos que as pretas só empatam se conseguirem tomar elas mesmas a oposição. 2... Rd7 3. d6 (Diagrama 50).
+
+[[fen:8/3k4/3P4/4K3/8/8/8/8]]
+
+Recapitulemos.
+
+Este é o momento crítico: o peão chegou à sexta fileira. Se agora as pretas jogarem 3... Re8, estão perdidas, pois com 4. Re6 as brancas têm a oposição. Depois de 4... Rd8 5. d7, as pretas são obrigadas a deixar o rei branco ir a e7, cobrindo a casa de promoção: 5... Rc7 6. Re7, qualquer lance, e 7. d8=D. Mas na posição do Diagrama 50 as pretas empatam jogando 3... Rd8 (não 3... Re8). Agora, depois de 4. Re6, mantêm a oposição com 4... Re8; e depois de 5. d7+ Rd8 6. Rd6, estão afogadas — ou ganham o peão, se as brancas jogarem outra coisa no sexto lance. Regra: o rei empata contra rei e peão se domina a casa de promoção e consegue manter a oposição na primeira fileira assim que o peão chega à sexta.
+
+É da maior importância que o peão esteja na sexta fileira; se estiver mais atrás, a oposição na primeira fileira não adianta.
+
+O Diagrama 51 serve de exemplo. Com a vez,
+
+[[fen:6k1/8/7K/8/2P5/8/8/8]]
+
+as brancas só empatariam com 1. c5, porque 1... Rf7 ganha o peão.
+
+Mas as brancas vencem assim: 1. Rg6 Rf8 2. Rf6 Re8 3. Re6 Rd8 4. Rd6 Rc8
+
+[[fen:3k4/8/3K4/2P5/8/8/8/8]]
+
+Diagrama 52.
+
+5. c5 Rd8. Veja: as pretas acabaram de tomar a oposição, mas o peão ainda não chegou à sexta fileira, e as brancas, jogando 6. c6, obrigam de novo as pretas a ceder a oposição. Dito de forma mais clara: com c6 as brancas ganham a oposição, porque criam uma posição com as pretas a jogar. Por isso a partida está ganha (6... Rc8 7. c7, e o rei branco controla d7 e d8). Como a oposição na última fileira não adianta enquanto o peão não chega à sexta, o lado mais fraco precisa impedir que o rei adversário chegue à sexta fileira antes do peão. Isso é possível em posições como a do Diagrama 53, em que o rei mais forte
+
+[[fen:8/8/2k5/8/8/3K4/2P5/8]]
+
+não está mais de uma fileira à frente do peão e o rei mais fraco pode tomar a oposição. No Diagrama 53, com a vez, as pretas jogam 1... Rd5 e mantêm a oposição até o peão se mover; depois surge uma posição típica, semelhante à do Diagrama 50.

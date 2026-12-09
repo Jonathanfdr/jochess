@@ -1,0 +1,35 @@
+# Sistemas de abertura (3/10)
+
+A abertura poderia seguir assim: 5. d4 Be7 6. De2 Cd6 7. Bxc6 bxc6 (tomando com o peão "b" para abrir espaço para o cavalo) 8. dxe5 Cb7 (Diagrama 25).
+
+[[fen:r1bqk2r/pnppbppp/2p5/4P3/8/5N2/PPP1QPPP/RNB2RK1]]
+
+Todas as manobras giram agora em torno do esforço preto para forçar ...d5 e da tentativa branca de impedi-lo. As pretas acabam conseguindo, como se verá, mas ao preço de desvantagens tais na estrutura de peões que é duvidoso se a variante inteira (chamada Defesa Rio de Janeiro) é jogável.
+
+9. Cc3 O-O 10. Te1 Cc5 (o cavalo vai para e6 para afastar o cavalo branco de d4, de onde ele impede o avanço do peão "d" preto atacando c6) 11. Cd4 Ce6 12. Be3 Cxd4 13. Bxd4 c5 14. Be3 d5 15. exd6 (en passant) Bxd6. Esta é a posição crítica da Defesa Rio de Janeiro. As pretas eliminaram o peão central branco e seus bispos varrem longas diagonais, mas a vantagem não se sustenta. As brancas trocam o bispo de d6 e resta um peão atrasado que as pretas dificilmente conseguirão manter. A prática mostrou que o final deve ser ganho pelas brancas, apesar dos bispos de cores opostas, pois o peão preto de c5 é difícil de defender.
+
+16. Ce4 Bb7 17. Cxd6 (não 17. Bxc5, por causa de 17... Bxc5 18. Cxc5 Bxg2, seguido de ...Dg5+) 17... cxd6 18. Tad1 e c4.
+
+O jogo é muito mais favorável às pretas se elas jogam antes 3... a6, guardando a opção de expulsar o bispo do rei branco com ...b5, depois do que ...d5 pode ser forçado logo: 3. Bb5 a6 4. Ba4 Cf6 5. O-O Cxe4 6. d4 b5 7. Bb3 d5 8. dxe5 Be6 9. c3.
+
+Agora as peças pretas têm mais mobilidade, e por isso este sistema de defesa (a Defesa Aberta) está ficando mais popular que qualquer outro.
+
+Por outro lado, não se pode negar que a estrutura de peões preta na ala da dama é fraca e que o centro preto é menos seguro. Enquanto as brancas têm um peão firme no centro, as pretas têm ali um cavalo que logo será expulso. A casa d4, base do centro branco, está inteiramente em mãos brancas, enquanto a casa d5 das pretas sofre pressão constante das peças brancas. Por fim, o cavalo da dama preto está mal colocado: obstrui o peão "c" e o impede de se alinhar com os companheiros.
+
+O Diagrama 26 mostra a posição depois de 9. c3. Este lance impede a troca do bispo depois de ...Ca5, troca que permitiria às pretas completar a estrutura de peões com ...c5. Os especialistas ainda não concordam sobre a melhor continuação preta nesta posição crítica. Entram em consideração ...Bc5, ...Be7 e ...Cc5. Hoje se prefere ...Be7 a ...Bc5, porque a casa c5 deve ficar livre para o cavalo de e4 caso ele seja expulso da posição dominante, por exemplo com 10. Te1 e 11. Cbd2. Se nesse caso as pretas trocarem os cavalos, só ajudam o desenvolvimento branco, sem fortalecer a casa d5.
+
+Se as pretas defenderem o cavalo com ...f5, as brancas jogam exf6 (en passant) e Cg5, eliminam o bispo da dama preto e enfraquecem ainda mais o peão de d5.
+
+Por isso ...Cc5 pareceria a melhor escolha, pois o bispo da dama preto volta a ter mobilidade depois de Bc2, e as brancas
+
+[[fen:r2qkb1r/2p2ppp/p1n1b3/1p1pP3/4n3/1BP2N2/PP3PPP/RNBQ1RK1]]
+
+Diagrama 26.
+
+ainda não podem jogar Cd4. A posição do diagrama leva, portanto, às seguintes variantes:
+
+A. 9... Be7 10. Te1 O-O 11. Cbd2 Cc5 12. Bc2 Bg4. Esta manobra foi introduzida por Emanuel Lasker (São Petersburgo, 1909).
+
+B. 9... Cc5 10. Cbd2 d4 (Capablanca × Em. Lasker, São Petersburgo, 1914); ou 9... Be7 10. Te1 O-O 11. Cbd2 Cc5 12. Bc2 d4 (Em. Lasker × Tarrasch, São Petersburgo, 1914).
+
+Capablanca acredita que o avanço precoce ...d4 pode ser refutado com Ce4, por exemplo: 9... Be7 10. Cbd2 Cc5 11. Bc2 d4 12. Ce4 dxc3 13. Cxc5 Bxc5 14. Be4 Dd7 15. Dc2 ou 15. bxc3.

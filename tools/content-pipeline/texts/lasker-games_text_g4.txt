@@ -1,0 +1,51 @@
+# Tarrasch × Capablanca
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Giuoco Piano.
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Bc4 Bc5 4. c3
+
+[[fen:r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R@c2c3]]
+
+O início de operações interessantes no centro. O desenvolvimento tranquilo com 4. d3 d6 5. Cc3 Cf6 6. Bg5 Be6 (ou ...O-O) tende ao empate desde o começo e é considerado sem graça.
+
+▶ 4... Cf6
+
+[[fen:r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R@g8f6]]
+
+As pretas podem evitar a troca de peões, que as brancas buscam com d4, jogando ...De7. Isso protege o peão de e5 uma segunda vez, e d4 pode ser respondido com ...Bb6; o peão de c3 então atrapalha o desenvolvimento natural do cavalo branco. Numa partida v. Schewe × Teichmann (Berlim, 1907), a posição do Diagrama 93 surgiu depois de 4... De7 5. O-O d6 6. d4 Bb6 7. a4 a6 8. a5 Ba7.
+
+▶ 5. d4 exd4 6. cxd4 Bb4+
+
+[[fen:r1bqk2r/pppp1ppp/2n2n2/8/1bBPP3/5N2/PP3PPP/RNBQK2R]]
+
+▶ 7. Bd2
+
+[[fen:r1bqk2r/pppp1ppp/2n2n2/8/1bBPP3/5N2/PP1B1PPP/RN1QK2R@c1d2]]
+
+O sacrifício de peão com 7. Cc3 Cxe4 8. O-O é muito mais interessante e mais no espírito da abertura. Duas partidas curtas dão ideia das várias linhas de ataque:
+
+a) Howell × Michell (match por cabo, Inglaterra × América, 1907): 7. Cc3 Cxe4 8. O-O Bxc3 9. d5 Bf6 10. Te1 Ce7 11. Txe4 d6 12. Bg5 Bxg5 13. Cxg5. Aqui as pretas jogaram 13... Bf5. A única chance de empate seria 13... O-O 14. Cxh7 Rxh7 15. Dh5+ Rg8 16. Th4 f5 17. Be2 Cg6 18. Dh7+ Rf7 19. Th6 Cf4 20. Bh5+ Cxh5 21. Dg6+, com xeque perpétuo. A partida seguiu 13... Bf5 14. Df3 (se 14... Bxe4 15. Dxf7+, seguido de De6+ e Dxe4) 14... Dd7 15. Bb5 Dxb5 16. Dxf5 f6 17. Tae1 fxg5 18. Txe7+, e mate em poucos lances.
+
+b) X × Y, com os mesmos 10 primeiros lances: 7. Cc3 Cxe4 8. O-O Bxc3 9. d5 Bf6 10. Te1 Ce7 11. Txe4 O-O 12. d6 cxd6 13. Bg5 Cf5 14. Dd5 Bxg5 15. Cxg5 Ch6 (se 15... Dxg5, 16. Dxf7+) 16. Tae1, e as pretas abandonam.
+
+Com o sacrifício, as brancas obtêm desenvolvimento rápido e impedem as pretas de liberar o jogo com ...d5. Depois de 8... Bxc3, segue 9. d5 (ataque Møller), e depois de 9... Bf6 as brancas recuperam a peça com Te1 (10. dxc6 não seria bom, pois as pretas liberariam o jogo com ...bxc6 e ...d5). Por outro lado, depois de 8... Cxc3 9. bxc3, as brancas ganham ainda um tempo, pois ...Bxc3 é respondido com Db3.
+
+Como se jogou aqui, as pretas conseguem jogar ...d5 e o jogo fica igual. Na verdade, o peão isolado de d4 é uma fraqueza na posição branca.
+
+A partida continuou: 7... Bxd2+ 8. Cbxd2 d5 9. exd5 Cxd5 10. Db3 Cce7 11. O-O O-O 12. Tfe1 c6. Agora o cavalo está firmemente instalado no centro, e as pretas podem acumular forças contra o peão de d4, talvez com ...Db6, ...Td8 e ...Cf5.
+
+13. a4, para expulsar a dama de b6; mas este avanço é de "três gumes", como diria o mestre Gregory, e o peão certamente ficará fraco no final. 13... Db6 14. Da3 Be6 15. a5 Dc7 16. Ce4. Aqui 16. Cg5 parece mais forte: ...Bf5 seria respondido com Bd3, e depois de ...Bxd3 Dxd3 as brancas teriam chances de ataque na ala do rei, com a torre cooperando via e4 e g4 ou h4.
+
+16... Tad8 17. Cc5 Bc8 18. g3. Isto cria pontos fracos em f3 e h3 e, como ainda não havia ameaça concreta em ...Cf4, devia ser evitado. É claro que é difícil formular um plano de ataque, pois não há ponto fraco na armadura preta. Em todo caso, as brancas podiam jogar com segurança Tad1 e Td2, para dobrar as torres na coluna "e" ou na "d", conforme as circunstâncias. Mas agora, assim que uma torre for a d1 — o que terá de acontecer, para apoiar o fraco peão de d4 —, ...Bg4 pode ficar incômodo.
+
+18... Cf5 19. Tad1 Cd6 20. Bxd5 Cb5, evitando de forma sutil um peão isolado. 21. Db4 Txd5 22. Cd3 Bg4 23. Cde5 h5 24. Cxg4 hxg4 25. Ch4. Se 25. Ce5 Tfd8 26. Cxg4 Cxd4, ameaçando ...Cf3+ e ...Cc2; se as brancas param as duas ameaças com Dc3, ...Ce2+ ganha a dama.
+
+25... Tfd8 26. Te7 Dd6. Aqui as pretas abrem mão da vantagem merecida: não veem o lance sutil 28. a6. O indicado era 26... Dc8: o peão de d4 não escaparia, e haveria tempo de expulsar a torre branca da sétima com ...Td7.
+
+27. Dxd6 Cxd6 28. a6 bxa6 29. Txa7 Cb5 30. Txa6 Cxd4 31. Rf1 g5 32. Cg2 Cf3 33. Txd5 cxd5. O peão ameaça promover. Tomar o peão de h2 com o cavalo não seria tão bom, pois o deslocaria; as brancas não só recuperariam o peão facilmente com Ce3, como também poriam o rei em jogo.
+
+34. Ce1 Te8. Aqui ...Tc8 dava chances de vitória às pretas: pela ameaça ...Tc1, a troca de cavalos seria forçada, e o jogo branco ficaria muito apertado pelo peão preto. Depois do lance do texto, a partida é empate.
+
+35. Cxf3 gxf3 36. Td6 Tc8. Não há nada neste lance, pois o peão passado preto agora está atacado. 37. Re1 Te8+ 38. Rf1 Tc8, empate.

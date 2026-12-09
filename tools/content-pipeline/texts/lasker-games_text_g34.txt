@@ -1,0 +1,61 @@
+# Em. Lasker × Niemzowitsch
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa Caro-Kann (compare com o capítulo de aberturas).
+
+▶ 1. e4 c6 2. d4 d5 3. Cc3 dxe4 4. Cxe4 Cf6
+
+[[fen:rnbqkb1r/pp2pppp/2p2n2/8/3PN3/8/PPP2PPP/R1BQKBNR@g8f6]]
+
+▶ 5. Cxf6+ gxf6 6. Be2 Bf5 7. Bf3 Da5+ 8. c3 h5
+
+[[fen:rn2kb1r/pp2pp2/2p2p2/q4b1p/3P4/2P2B2/PP3PPP/R1BQK1NR@h7h5]]
+
+8... h5! Uma concepção profunda. Se as brancas aceitam o sacrifício de peão oferecido, perdem tempo, pois precisam recuar o bispo antes de desenvolver o cavalo; além disso, com a coluna "h" aberta, só podem rocar na ala da dama — mas ali a dama preta está pronta para o ataque. Se recusam o sacrifício, o lance do texto ainda tem valor, pois mesmo então dificilmente será aconselhável para as brancas rocar na ala do rei, enquanto as pretas podem jogar ...Bh6 assim que convier trocar o bispo da dama branco.
+
+▶ 9. Bxh5 Cd7 10. Bg4 Bxg4 11. Dxg4 O-O-O 12. Ce2 e6
+
+[[fen:2kr1b1r/pp1n1p2/2p1pp2/q7/3P2Q1/2P5/PP2NPPP/R1B1K2R@e7e6]]
+
+▶ 13. Bf4 Db5
+
+[[fen:2kr1b1r/pp1n1p2/2p1pp2/1q6/3P1BQ1/2P5/PP2NPPP/R3K2R@a5b5]]
+
+13... Db5! As pretas são as primeiras a completar o desenvolvimento e passam à ofensiva.
+
+▶ 14. O-O-O
+
+[[fen:2kr1b1r/pp1n1p2/2p1pp2/1q6/3P1BQ1/2P5/PP2NPPP/2KR3R@e1c1]]
+
+14. O-O-O! Muito mais forte que a alternativa b3, que perturbaria fatalmente o esqueleto de peões, sobretudo porque o roque só é possível na ala da dama. Embora as pretas possam agora ganhar dois peões, as brancas obtêm um ataque, e as pretas só por pouco escapam com um empate.
+
+▶ 14... Cb6 15. Cg3
+
+[[fen:2kr1b1r/pp3p2/1np1pp2/1q6/3P1BQ1/2P3N1/PP3PPP/2KR3R@e2g3]]
+
+Pretendendo De2 em resposta a ...Cc4. De novo, b3 está fora de questão, e Td2 também falha por causa de 15. Td2 Cc4 16. Tc2 Cxb2.
+
+▶ 15... Dd5 16. Rb1 Dxg2 17. Tdg1 Dxf2 18. Ce4 Dh4 19. Df3 Cc4
+
+[[fen:2kr1b1r/pp3p2/2p1pp2/8/2nPNB1q/2P2Q2/PP5P/1K4RR]]
+
+19... Cc4! Enquanto as pretas estavam ocupadas capturando dois peões, movendo a dama quatro vezes, as brancas concentraram todas as suas forças e agora ameaçam recuperar um peão com Tg4. O lance do texto se antecipa à ameaça, pois agora 20. Tg4 seria respondido com 20. Tg4 Dh5 21. Cxf6 Df5+ 22. Ce4 Cd2+, ganhando a dama.
+
+▶ 20. Ra1 f5 21. Cg5 Bd6 22. Bc1 Td7 23. Tg2 Bc7
+
+[[fen:2k4r/ppbr1p2/2p1p3/5pN1/2nP3q/2P2Q2/PP4RP/K1B4R@d6c7]]
+
+23... Bc7, com a intenção de se livrar do incômodo cavalo branco com ...Cd6–e4.
+
+A partida continuou 24. Thg1 Cd6 25. De2 Ce4 26. Cf3 Dh3 27. a3. As brancas parecem estar em apuros de tempo, ou permanecem passivas para dar às pretas a chance de fazer a arriscada tentativa de segurar o peão a mais com ...f6 e ...e5.
+
+27... a6 28. Be3 Thd8 29. Ra2 Th8. Se as pretas querem jogar para ganhar, precisam jogar ...f6. Diante da boa posição das peças brancas, preferem não arriscar nada e evitar o enfraquecimento que se segue a praticamente todo lance de peão.
+
+30. Ra1 Thd8 31. Ra2 Te8 32. Tg8 Txg8 33. Txg8+ Td8 34. Tg7 Td7 35. Tg8+. Enquanto as pretas jogarem com firmeza, as brancas não podem esperar mais que um empate.
+
+35... Td8 36. Tg7 Tf8 37. c4 Cf6, para expulsar a torre. As brancas agora forçam o empate com uma bela combinação: 38. Bg5 Ch5 39. Txf7 Txf7 40. Dxe6+ Td7. Não 40... Rb8, por causa de De8+, ...Ra7, Dxd7 (ou Dxc7), com ataque decisivo.
+
+41. Ce5, empate. Pois depois de ...Bxe5 segue De8+, ...Rc7 e Dxe5+, com xeque perpétuo.
+
+Os dois jogadores mostraram profunda compreensão posicional, e a partida mostra de modo interessante como a superioridade material pode ser compensada pela maior mobilidade das peças.

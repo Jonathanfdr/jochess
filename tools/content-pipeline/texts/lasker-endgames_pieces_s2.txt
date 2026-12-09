@@ -1,0 +1,53 @@
+# Finais com peças (2/3)
+
+Mas, como dissemos, é sempre possível dar mate no canto da mesma cor do bispo. O rei é empurrado para o canto assim: o cavalo lhe tira as casas que o bispo não domina. O Diagrama 43 serve de ilustração.
+
+[[fen:B6k/8/8/8/8/8/8/K6N]]
+
+Diagrama 43.
+
+1. Rb2 Rg7 2. Rc3 Rf6 3. Rd4 Re6 4. Cg3 Rf6 5. Bf3 Rg5 6. Re5 Rg6 7. Ce4 Rg7 8. Rf5 Rh8 9. Rf6 Rg8 10. Cg5 Rh8 11. Cf7+ Rg8 12. Be4 Rf8 13. Bh7 Re8 14. Ce5 Rd8 15. Cc4 Rc7 16. Be4 Rd7 17. Rf7 Rc7 18. Re7 Rc8 19. Rd6 Rd8 20. Bg6 Rc8 21. Ca5 Rd8 22. Cb7+ Rc8 23. Rc6 Rb8 24. Rb6 Rc8 25. Bf5+ Rb8 26. Cc5 Ra8 27. Be6 Rb8 28. Ca6+ Ra8 29. Bd5#.
+
+(Repare: o rei preto foge primeiro para h8, canto que o bispo de casas claras não domina, e precisa ser levado ao longo da oitava fileira até a8, o canto "certo".)
+
+É impossível forçar o mate com REI E DOIS CAVALOS. Pelos mesmos motivos do Diagrama 42, o mate só acontece se o adversário errar. Mas o mate pode ser forçado se o lado mais fraco tiver um lance de peão sobrando que evite o afogamento, como no Diagrama 44.
+
+[[fen:2k5/5p2/5N2/1K6/8/4N3/8/8]]
+
+1. Ced5 Rb7 2. Rc5 Ra6 3. Rb4 Rb7 4. Rb5 Ra7 5. Cc7 Rb7 6. Cce8 Ra7 7. Cd6 Rb8 8. Rb6 Ra8 9. Cd7 f5 10. Cb5 f4 11. Cc7#.
+
+Sabendo qual é a vantagem material mínima para forçar o mate, passemos aos finais simples (ainda sem peões). Para julgá-los corretamente basta descobrir se é possível obter essa vantagem mínima. Basta discutir os casos em que uma peça de um lado enfrenta uma mais forte do outro: nos finais com várias peças de cada lado, circunstâncias fortuitas costumam decidir, e seria impossível classificá-los com exemplos típicos. Além disso, cedo ou tarde eles se reduzem, por trocas, aos finais já vistos ou aos que veremos agora.
+
+A dama vence contra qualquer outra peça; só a torre pode dar trabalho. O Diagrama 45 mostra
+
+[[fen:1k6/1r6/2K5/Q7/8/8/8/8]]
+
+uma das posições mais favoráveis ao lado mais fraco.
+
+1. Da6 não leva a nada, pois segue 1... Tc7+, e depois de 2. Rb6 as pretas forçam o afogamento com 2... Tc6+ (se 3. Rxc6, afogado; senão a torre segue dando xeques).
+
+As brancas precisam ganhar um tempo nesta posição, ou seja, passar ao adversário a obrigação de jogar. Então, se a torre se afastar do rei, ela se perde depois de alguns xeques; e se o rei preto for para c8, a torre também se perde, com Da6+ ou Da8+.
+
+As brancas jogam, portanto: 1. De5+ Ra8 2. Da1+ Rb8 3. Da5, e vencem. Por exemplo: 3... Tf7 4. De5+ Ra7 5. De3+ Ra8 6. De8+ e Dxf7.
+
+A torre só vence uma peça menor em casos excepcionais. Nos finais de TORRE CONTRA BISPO, o rei mais fraco deve se refugiar num canto de cor diferente da do bispo. Por exemplo, Diagrama 46:
+
+[[fen:7k/8/7K/7R/8/3b4/8/8]]
+
+Diagrama 46.
+
+1. Td5 Bc4 (ou ...Bb1, etc.) 2. Td8+ Bg8, e as pretas ficam afogadas a menos que a torre deixe a oitava fileira. Qualquer casa da borda que não seja da cor do bispo é perigosa para o rei. Imagine as peças do Diagrama 46 deslocadas duas colunas em direção ao centro, como no Diagrama 47, e as brancas vencem com
+
+[[fen:5k2/8/5K2/5R2/8/1b6/8/8]]
+
+1. Tb5 Ba4 2. Tb8+ Be8 3. Ta8
+
+O bispo se perde, pois é a vez das pretas (que não podem cobri-lo e tirar o rei da cravada ao mesmo tempo).
+
+Nos finais de TORRE CONTRA CAVALO, o lado mais fraco perde quando o cavalo está separado do rei.
+
+Por exemplo, no Diagrama 48:
+
+[[fen:1k6/8/6K1/2R5/8/5n2/8/8]]
+
+1. Td5! Nesta "oposição oblíqua" a torre tira quatro casas do cavalo: 1... Ce1 2. Rf5 Cc2 3. Re4 Ca3 (3... Cb4? 4. Tb5+! ganha o cavalo). Neste final sempre surge, em algum momento, um xeque fatal, e a posição do diagrama não é de modo algum uma vitória por acaso. 4. Rd3 Rc7 5. Ta5 Cb1 6. Ta1, e vencem.

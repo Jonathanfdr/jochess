@@ -1,0 +1,33 @@
+# Reti × Tartakower
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa Caro-Kann.
+
+▶ 1. e4 c6 2. d4 d5 3. Cc3 dxe4 4. Cxe4 Cf6
+
+[[fen:rnbqkb1r/pp2pppp/2p2n2/8/3PN3/8/PPP2PPP/R1BQKBNR@g8f6]]
+
+▶ 5. Dd3
+
+[[fen:rnbqkb1r/pp2pppp/2p2n2/8/3PN3/3Q4/PPP2PPP/R1B1KBNR@d1d3]]
+
+As brancas querem rocar o quanto antes na ala da dama, para operar na coluna "d" com a ajuda da torre.
+
+▶ 5... e5
+
+[[fen:rnbqkb1r/pp3ppp/2p2n2/4p3/3PN3/3Q4/PPP2PPP/R1B1KBNR@e7e5]]
+
+Aqui as pretas perdem dois tempos para eliminar o peão central branco. A manobra, portanto, não é correta. ...Cbd7, ...Cxe4 e ...Cf6, ou quaisquer outros lances de desenvolvimento, seriam preferíveis.
+
+▶ 6. dxe5 Da5+ 7. Bd2 Dxe5 8. O-O-O
+
+[[fen:rnb1kb1r/pp3ppp/2p2n2/4q3/4N3/3Q4/PPPB1PPP/2KR1BNR]]
+
+8. O-O-O! As brancas preparam uma magnífica combinação de mate, só possível numa fase tão inicial porque o adversário negligenciou totalmente o desenvolvimento.
+
+▶ 8... Cxe4 9. Dd8+ Rxd8 10. Bg5+ Rc7 11. Bd8#
+
+[[fen:rnbB1b1r/ppk2ppp/2p5/4q3/4n3/8/PPP2PPP/2KR1BNR@g5d8]]
+
+Um belo mate. Se 10... Re8, 11. Td8#.

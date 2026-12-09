@@ -96,8 +96,10 @@ private fun sectionsOf(part: BookPart, body: List<String>, reference: String): L
 private class BookGame(
     val id: String, val title: String, val white: String, val black: String, val event: String, val year: Int,
     val opening: String, val moves: List<Move>, val notes: Map<Int, String>, val text: String, val result: String,
+    /** Last ply of each stretch of moves -> the "▶" line that shows it in the text. */
+    val chunks: Map<Int, String> = emptyMap(),
 ) {
-    fun withOpening(name: String) = BookGame(id, title, white, black, event, year, name, moves, notes, text, result)
+    fun withOpening(name: String) = BookGame(id, title, white, black, event, year, name, moves, notes, text, result, chunks)
 }
 
 private fun scoreLines(lines: List<String>): List<ScoreLine> {
@@ -127,9 +129,9 @@ private fun scoreLines(lines: List<String>): List<ScoreLine> {
  * The commented game as the student reads it: the moves in algebraic notation, a board after every
  * stretch of play and the author's comments. The printed descriptive notation never reaches the screen.
  */
-private fun annotatedText(moves: List<Move>, segments: List<Pair<Int, List<String>>>, opening: String, event: String, complete: Boolean): String {
+private fun annotatedText(moves: List<Move>, segments: List<Pair<Int, List<String>>>, opening: String, event: String, complete: Boolean, chunks: MutableMap<Int, String>): String {
     val out = ArrayList<String>()
-    out.add("Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor estão no idioma original.")
+    out.add("Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.")
     if (opening.isNotBlank() || event.isNotBlank()) out.add(listOf(opening, event).filter { it.isNotBlank() }.joinToString(" · "))
     var position = Position.start()
     var from = 0
@@ -143,11 +145,22 @@ private fun annotatedText(moves: List<Move>, segments: List<Pair<Int, List<Strin
         if (chunk.isNotEmpty()) {
             val start = position
             val ucis = chunk.map { it.uci }
-            out.add("▶ " + San.toPortuguese(San.numberedLine(start, ucis)))
+            val line = "▶ " + San.toPortuguese(San.numberedLine(start, ucis))
+            out.add(line)
+            chunks[from + chunk.size - 1] = line
             for (m in chunk) position = position.play(m)
             if (blocks.none { it.startsWith("[[fen:") }) out.add("[[fen:${position.toFen().substringBefore(' ')}@${chunk.last().uci}]]")
         }
-        out.addAll(blocks)
+        val game = ArrayList<Position>().apply { var q = Position.start(); add(q); for (m in moves) { q = q.play(m); add(q) } }
+        val beforeLast = if (chunk.isNotEmpty()) game[minOf(plies, moves.size) - 1] else null
+        var quoted: Position? = null
+        for (b in blocks) {
+            if (b.startsWith("[[")) { out.add(b); continue }
+            val r = Notation.rewrite(b, Notation.Context(listOfNotNull(quoted, position, beforeLast), game))
+            NOTATION_FAILURES.addAll(r.failed)
+            if (r.last != null) quoted = r.last
+            out.add(r.text)
+        }
         from = minOf(plies, moves.size)
     }
     if (!complete) out.add("O restante da partida não pôde ser transcrito do livro com segurança e foi omitido.")
@@ -177,6 +190,7 @@ private fun bookGame(id: String, number: String, lines: List<String>): BookGame?
         return null
     }
     if (!read.complete) println("  partida $number: transcrita até ${read.moves.size} meios-lances ('${read.stuck}')")
+    val gameLine = ArrayList<Position>().apply { var q = Position.start(); add(q); for (m in read.moves) { q = q.play(m); add(q) } }
     // Commentary printed after a score line belongs to the last move of that line.
     val notes = LinkedHashMap<Int, String>()
     val marks = read.after.entries.map { score[it.key].index to it.value }.sortedBy { it.first }
@@ -184,7 +198,8 @@ private fun bookGame(id: String, number: String, lines: List<String>): BookGame?
         val (at, plies) = mark
         val end = if (k + 1 < marks.size) marks[k + 1].first else body.size
         val between = body.subList(at + 1, end).filter { !(it.startsWith("     ") && !isDiagramLine(it)) }
-        val text = prose(between).filter { !it.startsWith("[[") }.joinToString("\n\n")
+        val raw = prose(between).filter { !it.startsWith("[[") }.joinToString("\n\n")
+        val text = if (plies in 1..gameLine.lastIndex) Notation.rewrite(raw, Notation.Context(listOf(gameLine[plies], gameLine[plies - 1]), gameLine)).text else raw
         if (text.length > 60 && plies > 0) notes[plies - 1] = text
     }
     val last = lines.takeLast(40).joinToString(" ")
@@ -199,8 +214,9 @@ private fun bookGame(id: String, number: String, lines: List<String>): BookGame?
         val end = if (k + 1 < marks.size) marks[k + 1].first else body.size
         plies to prose(body.subList(at + 1, end).filter { !(it.startsWith("     ") && !isDiagramLine(it)) })
     }
-    val text = annotatedText(read.moves, segments, opening, event, read.complete)
-    return BookGame(id, "$white × $black", white, black, event, year, opening, read.moves, notes, text, result)
+    val chunks = HashMap<Int, String>()
+    val text = annotatedText(read.moves, segments, opening, event, read.complete, chunks)
+    return BookGame(id, "$white × $black", white, black, event, year, opening, read.moves, notes, text, result, chunks)
 }
 
 private fun sansOf(moves: List<Move>): List<String> {
@@ -208,13 +224,14 @@ private fun sansOf(moves: List<Move>): List<String> {
     return moves.map { m -> San.format(p, m).also { p = p.play(m) } }
 }
 
-private suspend fun toClassic(engine: Engine, g: BookGame, book: String, chapter: String, author: String, hero: Color, order: Int, concept: String): ClassicGame {
+private suspend fun toClassic(engine: Engine, g: BookGame, book: String, chapter: String, author: String, hero: Color, order: Int, concept: String, sectionId: String): ClassicGame {
+    val translated = ptText(sectionId)?.let { notesByLine(it) }
     var p = Position.start()
     val candidates = ArrayList<Pair<Int, KeyMoment>>()
     for ((ply, move) in g.moves.withIndex()) {
         val before = p
         p = p.play(move)
-        val note = g.notes[ply] ?: continue
+        val note = (if (translated != null) g.chunks[ply]?.let { translated[it] } else g.notes[ply]) ?: continue
         if (before.sideToMove != hero || ply < 8 || before.legalMoves().size < 3) continue
         val analysis = engine.analyse(before, SearchLimit(depth = 13), multiPv = 3)
         val best = analysis.best ?: continue
@@ -229,7 +246,7 @@ private suspend fun toClassic(engine: Engine, g: BookGame, book: String, chapter
         candidates.add(
             note.length to KeyMoment(
                 ply, "Qual é o seu plano aqui? Escolha o lance antes de ler o comentário.",
-                "Comentário de $author (original em inglês):\n\n$excerpt",
+                if (translated != null) "Comentário de $author (tradução adaptada):\n\n$excerpt" else "Comentário de $author (original em inglês):\n\n$excerpt",
                 (insights.map { it.concept } + concept).distinct(), alternatives, alsoGood,
             ),
         )
@@ -246,7 +263,7 @@ private suspend fun toClassic(engine: Engine, g: BookGame, book: String, chapter
         pgn = Pgn.write(mapOf("Event" to g.event, "White" to g.white, "Black" to g.black, "Result" to g.result), sans, g.result),
         title = g.title,
         context = "${g.white} contra ${g.black}" + (if (g.event.isNotEmpty()) ", ${g.event}" else "") + ". " + (if (g.opening.isNotEmpty()) "${g.opening}. " else "") +
-            "Os comentários exibidos nos momentos críticos são de $author, em inglês; as perguntas e as linhas do Stockfish são do aplicativo.",
+            "Os comentários dos momentos críticos são de $author" + (if (translated != null) ", em tradução adaptada" else ", em inglês") + "; as perguntas e as linhas do Stockfish são do aplicativo.",
         hero = if (hero == Color.WHITE) "w" else "b", moments = chosen, concepts = listOf(concept, "classics"),
         difficulty = 1300, order = order, opening = g.opening,
     )
@@ -265,7 +282,7 @@ private fun split(body: List<String>, header: Regex, from: Int): List<Pair<Strin
 }
 
 private fun gameSections(chapter: String, games: List<BookGame>, concept: String, reference: String) = games.mapIndexed { i, g ->
-    Section("$chapter/${g.id.substringAfterLast('/')}", chapter, g.title, i + 1, g.text, listOf(concept, "classics"), reference)
+    localized(Section("$chapter/${g.id.substringAfterLast('/')}", chapter, g.title, i + 1, g.text, listOf(concept, "classics"), reference))
 }
 
 private const val EL_REF = "Edward Lasker, Chess Strategy, 2ª ed. (1915), trad. J. Du Mont. Project Gutenberg, eBook 5614."
@@ -307,7 +324,7 @@ suspend fun laskerPack(file: File, stockfish: String): ContentPack {
         BookPart("lasker-endgames", "lasker-endgames/pawns", "Finais de peões e mistos", pawnEndings, masterEndings, "pawn-endgame passed-pawn"),
         BookPart("lasker-endgames", "lasker-endgames/masters", "Finais de partidas de mestres", masterEndings + 1, middle, "rook-endgame minor-endgame"),
     )
-    val sections = parts.flatMap { sectionsOf(it, body, EL_REF) }.toMutableList()
+    val sections = parts.flatMap { sectionsOf(it, body, EL_REF) }.map { localized(it.copy(text = rewriteBookText(it.text))) }.toMutableList()
 
     val raw = split(body, Regex("^\\s*(?:GAME No\\.|GAME NO\\.)\\s*(\\d+a?)\\.?\\s*$"), partTwo)
     println("partidas no livro: ${raw.size}")
@@ -317,11 +334,11 @@ suspend fun laskerPack(file: File, stockfish: String): ContentPack {
         Chapter("lasker-games/moments", "lasker-games", "Estudo ativo das partidas", 1, level = 1200) +
         Chapter("lasker-games/text", "lasker-games", "Texto comentado completo", 2)
     val classics = withEngines(stockfish, games.withIndex().toList()) { engine, (i, g) ->
-        toClassic(engine, g, "lasker-games", "lasker-games/moments", "Edward Lasker", heroOf(g, "Ed. Lasker"), i, "planning")
+        toClassic(engine, g, "lasker-games", "lasker-games/moments", "Edward Lasker", heroOf(g, "Ed. Lasker"), i, "planning", "lasker-games/text/${g.id.substringAfterLast('/')}")
     }
     sections.addAll(gameSections("lasker-games/text", games, "planning", EL_REF))
     fun book(id: String, title: String, category: Category, description: String, order: Int) = Book(
-        id, title, listOf("ed-lasker"), category, Provenance.PUBLIC_DOMAIN, "$description Texto original em inglês, notação descritiva.", EL_REF, "Domínio público.", order,
+        id, title, listOf("ed-lasker"), category, Provenance.PUBLIC_DOMAIN, "$description Tradução adaptada para o português, com lances em notação algébrica.", EL_REF, "Domínio público.", order,
     )
     return ContentPack(
         id = "lasker", version = 1,
@@ -354,14 +371,14 @@ suspend fun capablancaGamesPack(file: File, stockfish: String): ContentPack {
     println("partidas transcritas: ${games.size}")
     val book = "capablanca-games"
     val classics = withEngines(stockfish, games.withIndex().toList()) { engine, (i, g) ->
-        toClassic(engine, g, book, "$book/moments", "Capablanca", heroOf(g, "Capablanca"), i, "planning")
+        toClassic(engine, g, book, "$book/moments", "Capablanca", heroOf(g, "Capablanca"), i, "planning", "$book/text/${g.id.substringAfterLast('/')}")
     }
     return ContentPack(
         id = book, version = 1,
         books = listOf(
             Book(
                 book, "Capablanca — Planos em partidas comentadas", listOf("capablanca"), Category.PLANNING, Provenance.PUBLIC_DOMAIN,
-                "As partidas da segunda parte de Chess Fundamentals, com os comentários em que Capablanca explica os planos. Em inglês.",
+                "As partidas da segunda parte de Chess Fundamentals, com os comentários em que Capablanca explica os planos, traduzidos para o português.",
                 CAP_REF, "Domínio público.", order = 12,
             ),
         ),

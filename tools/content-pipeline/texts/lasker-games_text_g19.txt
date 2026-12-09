@@ -1,0 +1,111 @@
+# Eduard Lasker × Janowski
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Partida dos Quatro Cavalos.
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Cc3 Cf6 4. Bb5 Bb4
+
+[[fen:r1bqk2r/pppp1ppp/2n2n2/1B2p3/1b2P3/2N2N2/PPPP1PPP/R1BQK2R@f8b4]]
+
+4... Be7 5. O-O d6 levaria à Ruy López.
+
+▶ 5. O-O O-O 6. d3 d6
+
+[[fen:r1bq1rk1/ppp2ppp/2np1n2/1B2p3/1b2P3/2NP1N2/PPP2PPP/R1BQ1RK1@d7d6]]
+
+É melhor, claro, rocar antes de jogar ...d6, pois o adversário poderia jogar logo Cd5 e aproveitar a cravada para um ataque imediato, por exemplo 5. O-O d6 6. Cd5 Bc5 7. d4 exd4 8. Bg5.
+
+▶ 7. Bg5
+
+[[fen:r1bq1rk1/ppp2ppp/2np1n2/1B2p1B1/1b2P3/2NP1N2/PPP2PPP/R2Q1RK1]]
+
+A posição lembra a do Diagrama 90, e valem as mesmas observações. Aqui ...Be6 não é aconselhável, porque d4, ameaçando garfar duas peças, força a troca do peão central preto. Por outro lado, depois de 7... Bg4 8. Cd5 Cd4 9. Bc4 Bc5, chegamos à posição discutida no capítulo do meio-jogo, em que as brancas obtêm vantagem com Dd2. Em vez de 9... Bc5, as pretas deveriam jogar ...Dd7, com ameaça semelhante. Mas sem a cooperação do bispo do rei no ataque, as brancas conseguem escapar com empate: 7... Bg4 8. Cd5 Cd4 9. Bc4 Dd7 10. Cxf6+ gxf6 11. Bxf6 h6 (11... Bxf3 12. gxf3 Dh3 falha por causa de Rh1 e Tg1) 11... h6 12. c3 Cxf3+ 13. gxf3 Bh5 14. Rh1 Rh7 (Diagrama 129) 15. Tg1.
+
+Esta é a salvação. Se as pretas tivessem o bispo em c5, como as brancas têm no ataque correspondente, as brancas teriam primeiro de proteger o peão "f" com 15. De2 e estariam perdidas depois de ...Tg8 16. Tg1 Tg6, pois 17. Bh4 falha por ...Dh3 18. Bg3 Tf6; e, por outro lado, depois de 17. Txg6 fxg6, as pretas jogam ...Tf8, atacando o peão "f" pela segunda vez.
+
+Com o bispo preto em b4, porém, as pretas não conseguem: a continuação poderia ser 15... Tg8 16. Tg3 Tg6 17. Bh4, com provável empate.
+
+Esta linha é dificílima para os dois lados, e até agora foi evitada nos torneios.
+
+No Diagrama 128, a continuação preferida durante muitos anos foi 7... Bxc3 8. bxc3 Ce7. A abertura da coluna "g" com 9. Bxf6 não deve ser temida, pelas razões dadas ao discutir o Diagrama 90. Mas as brancas obtêm vantagem com 9. Ch4, preparando a abertura da coluna "f" com f4 e fxe5. 7... Bxc3 8. bxc3 Ce7 9. Ch4 Cg6, para retomar com o peão "f" depois de 10. Cxg6 e abrir a coluna para as torres pretas, não é resposta suficiente, pois depois de 11. f4 e fxe5 as brancas têm clara vantagem — na prática, um peão a mais no final, já que os três peões pretos da ala do rei são contidos pelos dois brancos, que eles não conseguem ultrapassar.
+
+A tentativa de expulsar o bispo incômodo com ...Ce8 e ...f6, para depois buscar um centro com ...c6, ...Cc7 e ...d5, falha pelo ataque devastador que as brancas obtêm na coluna "f", por exemplo 7... Bxc3 8. bxc3 Ce7 9. Ch4 Ce8 10. Bc4 Rh8 11. f4 f6 12. Dh5 fxg5 13. fxg5, etc.
+
+Por isso a defesa com 7... Bxc3 e ...Ce7 foi abandonada.
+
+Nesta partida as pretas voltam a uma defesa muito antiga: ...Bxc3, ...De7 e ...Cd8–e6. Ela tinha sido abandonada porque as brancas, com Te1, d4 e, eventualmente, Bc1 e Ba3, forçam a troca do peão central preto e obtêm vantagem, por razões conhecidas. Aqui as pretas reforçam a defesa intercalando ...h6!, depois do que as brancas precisam decidir se mantêm a cravada. Se mantiverem, o bispo branco não poderá mais ameaçar a dama preta de a3.
+
+[[fen:r4r2/pppq1p1k/3p1B1p/4p2b/1bB1P3/2PP1P2/PP3P1P/R2Q1R1K]]
+
+▶ 7... Bxc3 8. bxc3 h6 9. Bh4
+
+[[fen:r1bq1rk1/ppp2pp1/2np1n1p/1B2p3/4P2B/2PP1N2/P1P2PPP/R2Q1RK1@g5h4]]
+
+Se o bispo recua para c1 ou e3, as pretas podem adotar a defesa ...Ce7–g6. Então Ch4 seria inferior, pois as pretas podem simplesmente jogar ...g5. Neste caso o avanço dos peões se justifica, porque as pretas podem levar o cavalo a g6 e ter praticamente uma peça a mais na ala do rei, com boas perspectivas para o ataque que podem iniciar com ...Rh7, ...Tg8 e ...Cg6–f4.
+
+▶ 9... De7
+
+[[fen:r1b2rk1/ppp1qpp1/2np1n1p/1B2p3/4P2B/2PP1N2/P1P2PPP/R2Q1RK1@d8e7]]
+
+...g5 seria prematuro. As brancas venceriam logo com 9... g5 10. Cxg5 hxg5 11. Bxg5, pois podem atacar o cavalo de f6 uma segunda vez com f4 e fxe5 antes que as pretas consigam protegê-lo o suficiente ou desfazer a cravada.
+
+▶ 10. Dd2 Cd8 11. d4 Bg4 12. De3 Bxf3 13. Dxf3 Ce6
+
+[[fen:r4rk1/ppp1qpp1/3pnn1p/1B2p3/3PP2B/2P2Q2/P1P2PPP/R4RK1@d8e6]]
+
+Seria errado jogar para ganhar um peão com ...g5 e ...gxh4, por exemplo 13... g5 14. Bg3 exd4 15. Tfe1 dxc3 16. e5, etc.
+
+▶ 14. Bxf6
+
+[[fen:r4rk1/ppp1qpp1/3pnB1p/1B2p3/3PP3/2P2Q2/P1P2PPP/R4RK1@h4f6]]
+
+A ameaça preta era desenvolver um ataque semelhante ao descrito no 9º lance, com ...g5 e ...Cf4.
+
+▶ 14... Dxf6 15. Dxf6 gxf6 16. Bc4
+
+[[fen:r4rk1/ppp2p2/3pnp1p/4p3/2BPP3/2P5/P1P2PPP/R4RK1@b5c4]]
+
+16. Bc4, para trocar o cavalo, que no final costuma ser superior ao bispo, como já foi dito.
+
+▶ 16... exd4 17. Bxe6 fxe6 18. cxd4
+
+[[fen:r4rk1/ppp5/3ppp1p/8/3PP3/8/P1P2PPP/R4RK1]]
+
+No final assim obtido, as torres brancas têm mais liberdade, pois podem ser facilmente mobilizadas pela terceira fileira para agir em qualquer ala. Os peões pretos, porém, são mais fortes, pois o rei os protege com facilidade, enquanto os peões brancos fracos de a2 e c2 estão longe demais do rei. Por isso as brancas devem cuidar para que as pretas não abram colunas para as torres na ala da dama.
+
+▶ 18... Tac8 19. Tab1 b6 20. Tfd1 Tfd8 21. Tb3
+
+[[fen:2rr2k1/p1p5/1p1ppp1p/8/3PP3/1R6/P1P2PPP/3R2K1@b1b3]]
+
+As brancas agora precisam deixar as pretas ocuparem a coluna "c" ou a "d". Depois de 21. d5, as pretas simplesmente jogariam 21. d5 exd5 22. exd5 c6, com empate certo.
+
+▶ 21... d5 22. Tg3+
+
+[[fen:2rr2k1/p1p5/1p2pp1p/3p4/3PP3/6R1/P1P2PPP/3R2K1@b3g3]]
+
+22. f3 era o lance correto aqui, tendo em vista as ameaças de mate que surgem depois.
+
+▶ 22... Rf7 23. exd5 Txd5 24. Ta3 a5 25. f4
+
+[[fen:2r5/2p2k2/1p2pp1p/p2r4/3P1P2/R7/P1P3PP/3R2K1@f2f4]]
+
+25. f4? Um erro sob pressão do relógio, que custa um peão. O lance era Td3.
+
+▶ 25... c5 26. Tc3 Tcd8 27. Tb1 Txd4 28. Txb6 Txf4 29. h3 Td2
+
+[[fen:8/5k2/1R2pp1p/p1p5/5r2/2R4P/P1Pr2P1/6K1@d8d2]]
+
+▶ 30. Tb5
+
+[[fen:8/5k2/4pp1p/pRp5/5r2/2R4P/P1Pr2P1/6K1@b6b5]]
+
+Não 30. Txa5, por causa de ...Tc2, e o peão de g2 não pode ser salvo.
+
+A partida continuou: 30... Tff2 31. Tg3 f5 32. c4 f4 33. Tg4 h5 34. Tg5 Txa2 35. h4. Ameaçava-se mate em poucos lances, com as torres pretas descendo à primeira fileira.
+
+35... Tfb2. Com outro lance de torre, as brancas ganhariam o peão "f" ou dariam xeque perpétuo (xeque na sétima seguido de Tb8 e Tf8). Depois do lance do texto, as brancas ainda podem empatar, pois recuperam o peão.
+
+36. Txb2 Txb2 37. Txh5. Este lance descuidado agora perde a partida. As brancas deviam, claro, tomar o peão de c5. Se então ...a4, Ta5 seguraria o peão por trás, e o empate seria o resultado provável, pois o peão "c" branco logo se tornaria ameaçador.
+
+37... a4 38. Txc5 a3, e as brancas abandonam. Depois de 39. Ta5 seguem ...a2 e ...Tb1+; se as brancas jogam Rh2, então ...f3.

@@ -1,0 +1,27 @@
+# 27. O perigo de uma posição "segura"
+
+Exemplo 58 — Uma boa prova do que acabamos de dizer é este final entre Marshall e Kupchik, numa de suas duas partidas no mesmo torneio (Havana, 1913).
+
+[[fen:2R5/p4p1k/5p1p/6r1/5K2/4P2P/Pr4P1/7R]]
+
+Marshall (brancas) está claramente em dificuldade. Não só vai perder um peão, como sua posição é bem pobre. O máximo que podia esperar era um empate, a menos que acontecesse algo totalmente inesperado — e aconteceu. Não há outra explicação para a derrota das pretas senão que, certas de estar melhor com um peão a mais e o que julgavam uma posição segura, ficaram extremamente descuidadas e não consideraram o perigo real. Vejamos como foi.
+
+1. g4 Txa2
+
+Começam os erros; este é o primeiro. As pretas veem que podem tomar um peão sem perigo e não param para pensar se há algo melhor. O lance certo era 1... Tf2+: se 2. Rg3, 2... Txa2; se 2. Re4, 2... Te5+ seguido de ...Txa2.
+
+2. Td1 Ta4+
+
+Segundo erro, e desta vez tão grave que quase perde a partida. O correto era 2... f5, para desmontar os peões brancos e ao mesmo tempo dar espaço ao rei preto, que está realmente em perigo, como logo se verá.
+
+3. Td4 Taa5
+
+Terceiro erro, e agora fatal. O melhor era 3... Th5. Depois do lance do texto não há defesa: a partida preta está perdida. Isso mostra que mesmo um final aparentemente simples precisa ser jogado com cuidado. De uma posição praticamente ganha, as pretas chegam a uma partida perdida em apenas três lances.
+
+4. Tdd8 Tg7
+
+Se 4... f5 5. Th8+ Rg6 6. Tcg8+ Rf6 7. Txh6+ Tg6 8. g5+ Re7 9. Thxg6 fxg6 10. Tg7+ Re8 11. Txg6, e as brancas ganham facilmente.
+
+5. h4 h5 6. Th8+, e as pretas abandonam.
+
+O motivo é claro: se 6... Rg6 7. gxh5+ Txh5 8. Txh5 Rxh5 9. Th8+ Rg6 10. h5#.

@@ -1,0 +1,59 @@
+# 2. A promoção do peão
+
+Ganhar um peão é a menor vantagem material possível, e muitas vezes basta para vencer, mesmo quando esse peão é a única peça além dos reis. Como regra geral, é essencial que
+
+o rei fique à frente do seu peão, com pelo menos uma casa entre eles.
+
+Se o rei adversário estiver bem na frente do peão, a partida não pode ser ganha. Os exemplos explicam por quê.
+
+Exemplo 5.
+
+[[fen:8/8/8/8/4k3/8/3KP3/8]]
+
+A posição é empate. O método das pretas é manter o rei sempre bem à frente do peão; quando isso não for possível — como aqui, por causa do rei branco —, o rei preto deve ficar à frente do rei branco. O jogo seguiria assim: 1. e3 Re5 2. Rd3 Rd5. Lance muito importante: qualquer outro perderia, como veremos adiante. Como o rei preto não pode ficar colado ao peão, ele avança o máximo possível e, ao mesmo tempo, fica diante do rei branco.
+
+3. e4+ Re5 4. Re3 Re6 5. Rf4 Rf6. De novo o mesmo caso: quando o rei branco sobe, o rei preto se coloca à frente dele, já que não pode chegar ao peão.
+
+6. e5+ Re6 7. Re4 Re7 8. Rd5 Rd7 9. e6+ Re7 10. Re5 Re8 11. Rd6 Rd8. Se agora as brancas avançam o peão (12. e7+ Re8), o rei preto fica na frente dele e as brancas ou abandonam o peão ou jogam 13. Re6, que afoga o rei preto: empate. Se em vez de avançar o peão as brancas recuarem o rei, as pretas aproximam o rei do peão e, quando forem obrigadas a recuar, vão para a casa logo à frente do peão, prontas para voltar ou para se colocar outra vez diante do rei branco, caso ele avance.
+
+Esse procedimento é muito importante e o estudante deve dominá-lo em detalhe: envolve princípios que voltarão mais adiante, e muitos iniciantes já perderam posições idênticas por não conhecê-lo. Nesta altura do livro, não há como exagerar sua importância.
+
+Exemplo 6 — Aqui as brancas ganham, porque o rei está à frente do peão com uma casa entre eles.
+
+[[fen:8/8/5k2/8/5K2/8/4P3/8]]
+
+O método é
+
+avançar o rei tanto quanto a segurança do peão permitir, e nunca avançar o peão antes que a própria segurança dele o exija.
+
+Assim:
+
+1. Re4 Re6.
+
+As pretas não deixam o rei branco avançar; por isso as brancas são obrigadas a mover o peão, o que força o rei preto a ceder espaço e permite ao rei branco seguir em frente.
+
+2. e3 Rf6 3. Rd5 Re7.
+
+Se as pretas tivessem jogado 3... Rf5, as brancas teriam de avançar o peão para e4, pois mover o rei deixaria 4... Re5, ganhando o peão. Como isso não aconteceu, é melhor ainda não mexer no peão — a segurança dele não exige — e levar o rei mais à frente:
+
+4. Re5 Rd7 5. Rf6 Re8.
+
+Agora o peão branco ficou atrás demais, e deve ser trazido para perto do rei, sob sua proteção.
+
+6. e4 Rd7.
+
+Não serviria 7. Rf7, porque as pretas jogariam 7... Rd6 e o rei branco teria de voltar para proteger o peão. Por isso as brancas continuam:
+
+7. e5 Re8.
+
+Se o rei preto fosse para outra casa, as brancas jogariam Rf7 e depois avançariam o peão para e6, e7 e e8, todas casas protegidas pelo rei. Como as pretas impedem isso, as brancas precisam obrigá-las a sair, mantendo o rei sempre à frente do peão:
+
+8. Re6.
+
+8. e6 empataria: as pretas responderiam 8... Rf8 e teríamos uma posição igual à do Exemplo 5.
+
+8... Rf8 9. Rd7.
+
+O rei preto se move, o peão branco avança até e8, vira dama, e a partida acaba.
+
+Este final é parecido com o anterior e, pelos mesmos motivos, deve ser bem compreendido antes de seguir adiante.

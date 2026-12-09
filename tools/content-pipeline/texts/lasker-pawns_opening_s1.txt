@@ -1,0 +1,15 @@
+# Jogo de peões e centro na abertura (1/4)
+
+Antes de tratar dos diversos sistemas de abertura, direi algumas palavras sobre os princípios do JOGO DE PEÕES.
+
+Cada abertura se caracteriza por uma formação de peões bem definida e, junto com ela, por um certo método de desenvolver as peças. A estrutura de peões não é um fator independente: deve ser construída para facilitar o bom desenvolvimento das peças. Mas, ao comparar a disposição dos peões e a das peças, não podemos ignorar que a formação de peões deve ser a consideração dominante. Ela é mais permanente que a das peças, que têm mais mobilidade. Se fizermos um lance imprudente com uma peça, levados pelo ímpeto de atacar, ainda podemos corrigir a posição recuando a tempo. Um peão, uma vez movido, não volta atrás; por isso só depois de muita reflexão devemos mudar a estrutura de peões, para não perturbar o equilíbrio desse "elemento estático" do jogo. Veremos que a estrutura formada na abertura muitas vezes resiste às tempestades do meio-jogo e frequentemente conserva seu caráter até o final. Por isso tomarei a formação de peões como ponto de partida para mostrar o caminho no labirinto das aberturas com base em princípios estratégicos gerais.
+
+Para que a estrutura de peões favoreça a liberdade de todas as peças, não devemos montá-la pensando só no desenvolvimento das peças menores; desde o início é preciso considerar como ela vai permitir às torres entrar em ação. Podemos unir essas tendências fazendo do CENTRO DO TABULEIRO o principal campo de ação de todas as nossas forças. Isso significa, para os dois lados, as casas e4, d4, e5 e d5 e, em menor grau, c4, f4, c5 e f5. A vantagem posicional de dominar o centro ficará clara mais adiante, no meio-jogo. Por ora trato do assunto de modo geral e elementar, o suficiente para entender a estratégia de peões na abertura.
+
+Colocar as peças no centro é valioso porque ali elas têm mais mobilidade do que perto da borda, que limita seu raio de ação, e porque do centro, em geral, é mais rápido concentrar forças num ponto qualquer.
+
+Na maioria dos casos, duas casas centrais ficam logo inacessíveis quando o adversário coloca um peão no centro; por isso parece bom plano atrair esse peão para fora, o que se consegue com e4 ou c4 quando o adversário tem um peão em d5, e com d4 ou f4 quando ele tem um peão em e5. A seguir, consideraremos essas manobras — válidas para brancas e pretas — do ponto de vista das brancas, para quem a iniciativa é, como dissemos, uma espécie de direito de nascença. Naturalmente, se as brancas perderem um tempo, como em 1. e4 e5 2. Cf3 Cc6 3. a3, a situação se inverte e as pretas obtêm a iniciativa.
+
+Esses lances de peão também tendem a dar ação às torres. Uma torre atrás de um peão avançado pode apoiar seu avanço ou, se o peão for trocado, ganhar uma coluna aberta.
+
+O dano que queremos causar ao adversário devemos, é claro, evitar para nós. Assim, não devemos entregar facilmente um peão central, a menos que ganhemos outra vantagem com isso — por exemplo, abrir linhas de ataque para nossas peças ou instalar uma peça numa posição dominante no centro.

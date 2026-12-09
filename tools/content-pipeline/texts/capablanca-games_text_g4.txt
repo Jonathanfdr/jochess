@@ -1,0 +1,111 @@
+# J. R. Capablanca × E. A. Snosko-Borovski
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+São Petersburgo, 1913
+
+▶ 1. d4 e6 2. e4 d5 3. Cc3 Cf6 4. Bg5 Bb4
+
+[[fen:rnbqk2r/ppp2ppp/4pn2/3p2B1/1b1PP3/2N5/PPP2PPP/R2QKBNR@f8b4]]
+
+É a Variante McCutcheon. Seu objetivo é tirar a iniciativa das brancas: em vez de se defender, as pretas fazem uma contra-demonstração na ala da dama. Leva a partidas muito interessantes.
+
+▶ 5. exd5
+
+[[fen:rnbqk2r/ppp2ppp/4pn2/3P2B1/1b1P4/2N5/PPP2PPP/R2QKBNR@e4d5]]
+
+Na época desta partida estava na moda a variante 5. e5, mas eu considerava então, como considero hoje, o lance do texto mais forte.
+
+▶ 5... Dxd5
+
+[[fen:rnb1k2r/ppp2ppp/4pn2/3q2B1/1b1P4/2N5/PPP2PPP/R2QKBNR@d8d5]]
+
+Isto é considerado superior a 5... exd5. O objetivo, como disse, é tirar a iniciativa das brancas desmontando sua ala da dama. Mas as brancas têm compensação mais que suficiente ao desmontar o lado do rei preto. Pode-se estabelecer como princípio de abertura que desmontar o lado do rei é mais importante do que desmontar a ala da dama.
+
+▶ 6. Bxf6 Bxc3+ 7. bxc3 gxf6 8. Cf3 b6
+
+[[fen:rnb1k2r/p1p2p1p/1p2pp2/3q4/3P4/2P2N2/P1P2PPP/R2QKB1R@b7b6]]
+
+O plano das pretas nesta variante é colocar o bispo na grande diagonal para, mais tarde, junto com as torres na coluna "g" aberta, lançar um ataque violento contra o rei branco. Espera-se, claro, que as brancas roquem do lado do rei, por causa dos peões desmontados na ala da dama.
+
+▶ 9. Dd2 Bb7 10. Be2 Cd7 11. c4 Df5 12. O-O-O
+
+[[fen:r3k2r/pbpn1p1p/1p2pp2/5q2/2PP4/5N2/P1PQBPPP/2KR3R@e1c1]]
+
+Uma ideia original, creio, jogada pela primeira vez numa posição parecida contra Walter Penn Shipley, de Filadélfia. A ideia é que, como as pretas não têm mais o bispo de casas pretas e suas peças foram desenvolvidas pensando num ataque ao lado do rei, elas não conseguirão aproveitar a posição aparentemente desprotegida do rei branco. Há duas possibilidades. Primeira: se as pretas rocarem grande, como nesta partida, é evidente que não há perigo de ataque. Segunda: se rocarem pequeno, as brancas atacam primeiro, aproveitando a posição incômoda da dama preta. Além das possibilidades de ataque, com um só lance as brancas põem o rei em segurança e uma torre em jogo; ganham assim vários tempos, que servirão para executar o plano que quiserem.
+
+▶ 12... O-O-O 13. De3 Thg8 14. g3 Da5
+
+[[fen:2kr2r1/pbpn1p1p/1p2pp2/q7/2PP4/4QNP1/P1P1BP1P/2KR3R@f5a5]]
+
+Sem dúvida um erro, que não vê a bela resposta branca; mas um exame cuidadoso mostra que as brancas já têm a melhor posição.
+
+▶ 15. Td3 Rb8 16. Thd1 Df5 17. Ch4
+
+[[fen:1k1r2r1/pbpn1p1p/1p2pp2/5q2/2PP3N/3RQ1P1/P1P1BP1P/2KR4@f3h4]]
+
+Este lance foi criticado porque tira o cavalo do jogo por alguns lances. Mas, ao forçar ...Dg5, as brancas ganham um tempo importantíssimo com f4, que não só consolida a posição como expulsa a dama, deixando-a momentaneamente fora de jogo. A dama vale muito mais que o cavalo, sem falar do tempo ganho e da liberdade que isso dá às peças brancas mais importantes.
+
+▶ 17... Dg5 18. f4 Dg7 19. Bf3
+
+[[fen:1k1r2r1/pbpn1pqp/1p2pp2/8/2PP1P1N/3RQBP1/P1P4P/2KR4@e2f3]]
+
+Nessas posições geralmente é muito vantajoso eliminar o bispo preto que controla a6 e c6, casas que formam "buracos" para as peças brancas. Ali o bispo tem enorme valor defensivo; daí a vantagem de trocá-lo.
+
+▶ 19... Tge8 20. Bxb7 Rxb7 21. c5 c6
+
+[[fen:3rr3/pk1n1pqp/1pp1pp2/2P5/3P1P1N/3RQ1P1/P1P4P/2KR4@c7c6]]
+
+As brancas ameaçavam c6+.
+
+▶ 22. Cf3 Df8
+
+[[fen:3rrq2/pk1n1p1p/1pp1pp2/2P5/3P1P2/3RQNP1/P1P4P/2KR4@g7f8]]
+
+Para impedir que o cavalo chegue a d6 via d2 e e4, ou via c4. É evidente que as brancas têm grande vantagem posicional.
+
+▶ 23. Cd2
+
+[[fen:3rrq2/pk1n1p1p/1pp1pp2/2P5/3P1P2/3RQ1P1/P1PN3P/2KR4@f3d2]]
+
+Eu tinha considerado Tb3, que era o lance certo, mas desisti porque me pareceu lento demais; achei que numa posição dessas tinha de haver um caminho mais rápido para ganhar.
+
+▶ 23... bxc5 24. Cc4
+
+[[fen:3rrq2/pk1n1p1p/2p1pp2/2p5/2NP1P2/3RQ1P1/P1P4P/2KR4@d2c4]]
+
+24. Ce4 ou 24. Cb3 levariam a um final vantajoso para as brancas.
+
+▶ 24... Cb6 25. Ca5+ Ra8 26. dxc5 Cd5 27. Dd4 Tc8
+
+[[fen:k1r1rq2/p4p1p/2p1pp2/N1Pn4/3Q1P2/3R2P1/P1P4P/2KR4@d8c8]]
+
+Se 27... Tb8, 28. Cxc6 Tbc8 29. Cxa7 ganharia.
+
+▶ 28. c4
+
+[[fen:k1r1rq2/p4p1p/2p1pp2/N1Pn4/2PQ1P2/3R2P1/P6P/2KR4@c2c4]]
+
+28. Cc4 era o lance certo. Mas eu ainda procurava a "grande combinação" e achava que o peão que eu teria depois em d6 ganharia a partida. As pretas merecem muito crédito pela forma como conduziram essa defesa extremamente difícil. Poderiam ter errado muitas vezes, mas do 22º lance em diante sempre jogaram o melhor.
+
+▶ 28... e5 29. Dg1 e4 30. cxd5 exd3 31. d6 Te2 32. d7 Tc2+
+
+[[fen:k1r2q2/p2P1p1p/2p2p2/N1P5/5P2/3p2P1/P1r4P/2KR2Q1@e2c2]]
+
+▶ 33. Rb1 Tb8+ 34. Cb3 De7 35. Txd3
+
+[[fen:kr6/p2Pqp1p/2p2p2/2P5/5P2/1N1R2P1/P1r4P/1K4Q1@d1d3]]
+
+A posição é muito interessante. Acho que aqui perdi a última chance de ganhar; se for verdade, isso daria razão ao meu julgamento quando, no lance 28, joguei c4. O estudante pode descobrir o que aconteceria com 35. Dd4! imediatamente. Analisei estas variantes: 35. Dd4 Txh2 (se a torre tomar outro peão, d8=D ganha) 36. Dxd3! Td8 37. Da6 Rb8 (o melhor) 38. Dxc6, e as brancas têm pelo menos o empate.
+
+▶ 35... Te2 36. Dd4 Td8 37. Da4 De4 38. Da6 Rb8
+
+[[fen:1k1r4/p2P1p1p/Q1p2p2/2P5/4qP2/1N1R2P1/P3r2P/1K6@a8b8]]
+
+Nada há a fazer contra este lance simples: as brancas não podem jogar Cd4, por causa de ...Dh1+ e mate.
+
+▶ 39. Rc1 Txd7 40. Cd4 Te1+
+
+[[fen:1k6/p2r1p1p/Q1p2p2/2P5/3NqP2/3R2P1/P6P/2K1r3@e2e1]]
+
+Uma batalha muito interessante.

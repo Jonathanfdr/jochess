@@ -1,0 +1,55 @@
+# Desenvolvimento (2/3)
+
+Pelos princípios expostos acima, 2... Cc6 seria melhor, pois o lance do texto fecha o bispo do rei.
+
+3. d4
+
+Agora o peão de e5 é atacado duas vezes. Seria ruim defendê-lo com ...Cc6, pois as brancas trocariam os peões e depois as damas; as pretas perderiam o direito de rocar e muito tempo para pôr o rei em segurança e as torres em jogo. ...f6, claro, é impossível: não desenvolve nada e ainda bloqueia o desenvolvimento natural do cavalo do rei. Defender o peão com a dama também bloquearia outras peças, e ...Cd7 não pode ser bom, porque fecha o bispo da dama.
+
+Como parece impossível defender o peão de e5, a única alternativa seria trocá-lo (3... exd4); de fato, é o melhor caminho no conjunto, embora permita a uma peça branca ocupar uma posição dominante no centro. Querendo evitar isso, as pretas jogam
+
+3... Bg4
+
+e, cravando o cavalo adversário, defendem indiretamente o peão de e5. Mas a manobra é infeliz, porque as pretas serão obrigadas a trocar o bispo pelo cavalo: o bispo terá se movido duas vezes e o cavalo só uma, e as brancas ganham um tempo para o desenvolvimento.
+
+4. dxe5 Bxf3
+
+Se as pretas jogassem 4... dxe5 de imediato, as brancas trocariam as damas, desfariam a cravada e ganhariam o peão.
+
+5. Dxf3 dxe5 6. Bc4
+
+As brancas agora têm duas peças a mais em jogo que as pretas, em vez de uma só, e a mobilidade da dama branca — que as próprias pretas trouxeram para fora — começa a ameaçar o jogo preto.
+
+6... Cf6 7. Db3 De7
+
+As pretas não podem defender o peão de f7 com 7... Dd7, porque 8. Dxb7 ganha a torre; já depois do lance do texto, se 8. Dxb7, as pretas responderiam 8... Db4+, forçando a troca de damas. O lance do texto, que é forçado, bloqueia o bispo de f8 e ao mesmo tempo impede o desenvolvimento da torre do rei — tudo consequência direta da perda de um tempo.
+
+8. Cc3
+
+As brancas, com razão, desprezam o ganho do peão de b7 e, ao desenvolver uma peça, impedem a troca de damas. Assim provam a superioridade da posição de forma muito mais convincente. As pretas precisam perder mais um tempo para defender o peão de b7.
+
+8... c6 9. Bg5 b5
+
+As pretas precisam enfim tentar desenvolver o cavalo da dama. Não podem jogar ...Cbd7 de imediato, pois o peão de b7 ficaria de novo desprotegido; por isso jogam o lance do texto, provavelmente achando que agora as brancas também terão de perder um tempo recuando o bispo. Mas, como o jogo preto está todo por desenvolver e as pretas jogam praticamente com várias peças a menos, as brancas sacrificam o cavalo por dois peões: preveem a posição que surgirá poucos lances depois, com as pretas cercadas por todos os lados.
+
+10. Cxb5 cxb5 11. Bxb5+ Cbd7 12. O-O-O Td8
+
+É a única peça disponível para cobrir d7, pois o cavalo de f6 está cravado. As brancas ainda têm uma peça de reserva, a torre do rei, e contra ela as pretas não têm defesa.
+
+[[fen:3rkb1r/p2nqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR3R]]
+
+13. Txd7
+
+Compare com o Diagrama 12 (a peça defensora cravada).
+
+13... Txd7 14. Td1 De6
+
+Isto descrava o cavalo de f6. Agora as brancas poderiam ganhar com 15. Bxf6 e Bxd7+, mas preferem terminar com um sacrifício magnífico.
+
+15. Bxd7+ Cxd7 16. Db8+ Cxb8 17. Td8#
+
+A posição final mostra de forma impressionante como poucas peças bem desenvolvidas podem valer mais do que muitas sem desenvolver. A partida inteira é um exemplo das consequências fatais da perda de um tempo, que muitas vezes obriga a perder outros no decorrer do jogo.
+
+"Esta é a maldição de toda má ação: ela gera sempre novos males." (Schiller)
+
+A lógica dos lances desta partida, apontada nos comentários, é confirmada por uma curiosa coincidência: certa vez joguei uma partida com exatamente a mesma sequência de lances, contra um adversário que não conhecia a "brilhante" de Morphy.

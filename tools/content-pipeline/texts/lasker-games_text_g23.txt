@@ -1,0 +1,111 @@
+# Yates × Esser
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa Francesa.
+
+▶ 1. e4 e6 2. d4 d5 3. Cc3 Cf6 4. Bg5 dxe4
+
+[[fen:rnbqkb1r/ppp2ppp/4pn2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR@d5e4]]
+
+▶ 5. Bxf6 gxf6
+
+[[fen:rnbqkb1r/ppp2p1p/4pp2/8/3Pp3/2N5/PPP2PPP/R2QKBNR@g7f6]]
+
+Se a dama retoma, as brancas obtêm vantagem grande demais no desenvolvimento; por isso as pretas aceitam os peões dobrados. É duvidoso que isso seja um handicap, embora a ala do rei fique quebrada, pois as pretas conservam o par de bispos, uma arma poderosa, a não ser que as brancas consigam desenvolver rapidamente um ataque na ala do rei. A partida é instrutiva e mostra as chances que a troca em f6 oferece aos dois lados.
+
+▶ 6. Cxe4 f5
+
+[[fen:rnbqkb1r/ppp2p1p/4p3/5p2/3PN3/8/PPP2PPP/R2QKBNR@f6f5]]
+
+Como o bispo do rei ganha uma longa diagonal em g7, este avanço se justifica. Do contrário haveria fortes objeções, pois o peão tende a ser atacado e, além disso, abre mão do controle de e5.
+
+▶ 7. Cc3
+
+[[fen:rnbqkb1r/ppp2p1p/4p3/5p2/3P4/2N5/PPP2PPP/R2QKBNR@e4c3]]
+
+7. Cg3 parece mais natural: primeiro, porque as pretas têm fraquezas na ala do rei e as brancas vão precisar das peças para atacar ali; segundo, porque o peão de d4 deveria ser apoiado por c3, já que as pretas vão atacá-lo com ...Bg7.
+
+▶ 7... Bg7 8. Cf3 O-O 9. Bc4
+
+[[fen:rnbq1rk1/ppp2pbp/4p3/5p2/2BP4/2N2N2/PPP2PPP/R2QK2R@f1c4]]
+
+Se agora o cavalo estivesse em g3, as brancas poderiam jogar c3 e Bd3. Essa é a casa certa para o bispo, que poderia ganhar uma diagonal aberta depois de g4.
+
+▶ 9... Cc6 10. Ce2 Ca5 11. Bd3 c5 12. c3 c4
+
+[[fen:r1bq1rk1/pp3pbp/4p3/n4p2/2pP4/2PB1N2/PP2NPPP/R2QK2R@c5c4]]
+
+...b6 parece preferível, pois o lance do texto solta o controle sobre d4. O peão isolado resultante de 13. dxc5 não seria de temer, pois o bispo de g7 teria mais eficácia (...Tb8), e as brancas não estariam tão firmes no centro.
+
+▶ 13. Bc2 b5 14. Dd2
+
+[[fen:r1bq1rk1/p4pbp/4p3/np3p2/2pP4/2P2N2/PPBQNPPP/R3K2R@d1d2]]
+
+Começa agora uma luta interessante. As brancas montam um ataque com a dama, os dois cavalos e, por fim, o bispo (g4). Se as pretas conseguirem pôr o rei a salvo em h8 a tempo e depois ocupar a coluna "g" com as torres, ficarão melhor, pois suas peças têm um raio de ação muito maior.
+
+▶ 14... Bb7 15. Df4 Df6
+
+[[fen:r4rk1/pb3pbp/4pq2/np3p2/2pP1Q2/2P2N2/PPB1NPPP/R3K2R@d8f6]]
+
+Podiam ser considerados ...Rh8 e ...Tg8.
+
+▶ 16. Cg3 Bh6 17. Dc7 Dd8 18. De5
+
+[[fen:r2q1rk1/pb3p1p/4p2b/np2Qp2/2pP4/2P2NN1/PPB2PPP/R3K2R@c7e5]]
+
+As brancas ganham um tempo atacando o peão de b5. Pode parecer forçado observar agora que isso não teria acontecido se as pretas tivessem preferido desde o início a formação de peões b6 e c5 em vez de b5 e c4 — embora a partida inteira quase certamente tivesse seguido outro rumo. Ainda assim, ao avançar um peão para uma posição desprotegida, há sempre o risco de ele virar alvo de ataque num momento oportuno, e quando o plano de desenvolvimento não exige esses lances, é melhor evitá-los.
+
+▶ 18... Bd5 19. Ch5 Cc6 20. Dg3+
+
+[[fen:r2q1rk1/p4p1p/2n1p2b/1p1b1p1N/2pP4/2P2NQ1/PPB2PPP/R3K2R@e5g3]]
+
+19... Cc6? 20. Dg3+?? Os últimos lances decidiram a partida. Os dois jogadores não viram que 20. Df6 ganharia pelo menos um peão (20. Df6 Dxf6 21. Cxf6+, com Cxd5 e Bxf5). E a resposta 20... Bxf3 perderia logo: 20. Df6 Bxf3 21. Dxh6 Bxh5 22. Dxh5, seguido de g4!, com ataque esmagador. Em vez de 19... Cc6, as pretas deviam jogar ...f6, seguido de ...Rh8 e da ocupação da coluna "g" pelas torres. O último lance branco lhes permite fazê-lo com efeito ainda maior.
+
+▶ 20... Rh8 21. Dh3 Tg8
+
+[[fen:r2q2rk/p4p1p/2n1p2b/1p1b1p1N/2pP4/2P2N1Q/PPB2PPP/R3K2R@f8g8]]
+
+As pretas têm agora superioridade de material no campo de batalha, e pode-se concluir sem mais que as brancas, sem conseguir pôr as torres em jogo, vão perder.
+
+▶ 22. Cg3 Df6 23. Rf1
+
+[[fen:r5rk/p4p1p/2n1pq1b/1p1b1p2/2pP4/2P2NNQ/PPB2PPP/R4K1R@e1f1]]
+
+23. Re2 seria um pouco melhor, mas já não há defesa adequada.
+
+▶ 23... Tg4 24. Te1 Tag8 25. Ce5
+
+[[fen:6rk/p4p1p/2n1pq1b/1p1bNp2/2pP2r1/2P3NQ/PPB2PPP/4RK1R@f3e5]]
+
+As pretas ameaçavam ...Bxf3, seguido de ...Th4 e ...f4.
+
+▶ 25... Cxe5 26. dxe5 Dg5 27. Dh5 Bxg2+ 28. Rg1 Txg3
+
+[[fen:6rk/p4p1p/4p2b/1p2PpqQ/2p5/2P3r1/PPB2PbP/4R1KR@g4g3]]
+
+28... Txg3? 28... Dxh5 e ...Be4+ era simples e eficaz.
+
+▶ 29. hxg3 Bxh1 30. Dxg5 Bxg5 31. Rxh1 Td8 32. f4
+
+[[fen:3r3k/p4p1p/4p3/1p2Ppb1/2p2P2/2P3P1/PPB5/4R2K@f2f4]]
+
+32. Td1 seria muito mais promissor, embora custe um peão (...Txd1+ e ...Bc1, etc.). Com bispos de cores opostas, a partida não é fácil de ganhar, mesmo agora.
+
+▶ 32... Td2 33. fxg5 Txc2 34. Td1 Txb2 35. Td7 Rg7 36. Txa7 Tc2
+
+[[fen:8/R4pkp/4p3/1p2PpP1/2p5/2P3P1/P1r5/7K@b2c2]]
+
+As pretas podiam jogar ...b4 de imediato.
+
+▶ 37. Ta5 Tb2 38. a4
+
+[[fen:8/5pkp/4p3/Rp2PpP1/P1p5/2P3P1/1r6/7K@a2a4]]
+
+38. Ta3 só prolongaria um pouco a agonia.
+
+▶ 38... b4
+
+[[fen:8/5pkp/4p3/R3PpP1/Ppp5/2P3P1/1r6/7K@b5b4]]
+
+As brancas abandonam.

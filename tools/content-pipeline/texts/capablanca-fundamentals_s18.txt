@@ -1,0 +1,21 @@
+# 18. Atacando com os cavalos em destaque
+
+[[fen:4r2r/p1pb1ppk/2ppn2p/1q3N1N/4PPP1/1P2Q3/4R2P/2R3K1]]
+
+Exemplo 46 — As brancas têm dois peões a menos e precisam manter o ataque. A partida seguiu:
+
+1. Cfxg7 Cc5
+
+Evidentemente um erro, que facilitou a vitória: as brancas simplesmente tomaram a torre com 2. Cxe8 e continuaram o ataque. As pretas deveriam ter jogado 1... Cxg7; seguiria 2. Cf6+ Rg6 3. Cxd7 f6 (o melhor) 4. e5 Rf7 5. Cxf6 Te7 6. Ce4, e as pretas devem perder.
+
+[[fen:r1bq1rk1/pp2nppp/4p3/2n5/8/2NBPN2/PP3PPP/R2Q1RK1]]
+
+Exemplo 47 — Examine esta posição com cuidado: o sacrifício do bispo em situações parecidas é típico, e a chance aparece com frequência na prática. A partida seguiu:
+
+1. Bxh7+ Rxh7 2. Cg5+ Rg6
+
+O melhor. Se 2... Rh6, 3. Cxf7+ ganha a dama com um garfo de rei e dama; se 2... Rg8, 3. Dh5 com ataque irresistível.
+
+3. Dg4 f5 4. Dg3 Rh6
+
+As brancas acabaram ganhando.

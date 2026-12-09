@@ -1,0 +1,19 @@
+# Princípios gerais: equilíbrio e mobilidade (2/2)
+
+Exceto em certas posições, criadas por uma disposição particular das peças, a torre vale mais que o bispo, porque pode alcançar todas as casas do tabuleiro, enquanto o bispo fica preso à sua cor. Cavalo e bispo são considerados equivalentes: a vantagem do cavalo de atuar em casas das duas cores é compensada pela capacidade do bispo de varrer longas diagonais. Dois bispos, em geral, valem mais que dois cavalos, porque juntos também atuam em todas as casas e dominam longas diagonais. Mas toda essa avaliação cai por terra quando a mobilidade das peças é tolhida pelas particularidades de uma posição.
+
+Vejamos um exemplo de final e um de abertura.
+
+No Diagrama 13, as brancas não tiram proveito da qualidade a mais,
+
+[[fen:8/6k1/1p3p2/p1p1pPp1/P1PnP3/1P1R2PK/8/8]]
+
+pois a torre não tem nenhuma coluna para invadir o campo preto.
+
+No Diagrama 14, a igualdade numérica de forças não salva as pretas: o mau desenvolvimento reduz tanto a mobilidade de suas peças que elas não têm recursos para aparar o ataque iminente.
+
+[[fen:2kr1b1r/1b2qppp/pp1p2n1/2pPp3/2P1P3/1PN1BNP1/P2Q1PKP/R3R3]]
+
+As brancas vão atacar o rei preto pela ala da dama, e as pretas não conseguem concentrar forças a tempo de defender as trincheiras ameaçadas. Guardemos, portanto: a mobilidade das peças é o fator decisivo da sua eficiência, e é o critério principal para julgar o mérito (ou demérito) de suas operações.
+
+Vamos agora aplicar esse princípio às três fases da partida: abertura, meio-jogo e final.

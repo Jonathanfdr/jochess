@@ -1,0 +1,43 @@
+# Combinações elementares e cálculo (3/4)
+
+Diagrama 5.
+
+O xadrez seria fácil se todas as combinações pudessem ser verificadas pelo processo aritmético acima. Mas as complicações são muito variadas. Para dar uma ideia ao iniciante, cito alguns dos casos mais frequentes. O cálculo pode ser desfeito — e muitas vezes é — quando uma das peças envolvidas é trocada ou sacrificada.
+
+[[fen:2r2rk1/p4ppp/1pbR1n2/2p5/4P3/1BP2N2/1P3PPP/4R1K1]]
+
+Diagrama 6.
+
+Um exemplo está no Diagrama 6: ...Cxe4 falha por causa de Txc6, que deixa o cavalo de e4 desprotegido — depois de ...Txc6 e Bd5, as brancas ganham duas peças pela torre. O bispo também não pode tomar em e4, por causa de Txf6, que deixa o bispo desprotegido.
+
+[[fen:8/6pk/bp5p/2pPn3/2P5/4N1B1/P6P/K7]]
+
+Diagrama 7.
+
+Um segundo caso importante em que o cálculo simples não basta ocorre quando uma peça defensora é desviada por uma ameaça mais importante do que a captura da unidade que ela defende. No Diagrama 7, por exemplo, as pretas não podem jogar ...Cxc4, porque as brancas, com d6, obrigariam o bispo a ir para b7 ou c8 para impedir a promoção, e o cavalo de c4 se perderia. Outro exemplo do mesmo tipo está no Diagrama 8. Aqui uma ameaça de mate peculiar, que aparece com alguma frequência na prática, prende a dama preta à defesa da casa g8, e ela não pode proteger o bispo de c8.
+
+[[fen:2b1qr1k/4n1pp/pN6/2R1N3/2Q5/8/P5PP/6K1]]
+
+Diagrama 8.
+
+As brancas ganham assim:
+
+1. Cxc8 Cxc8 2. Txc8 Dxc8 3. Cf7+ Rg8 4. Ch6+ (xeque duplo) Rh8 5. Dg8+ Txg8 6. Cf7#. É o "mate sufocado".
+
+Vamos agora das combinações imediatas às que estão, por assim dizer, em preparação. Aqui também recomendo aos iniciantes (os jogadores experientes o fazem naturalmente) usar cálculos aritméticos simples; mas, em vez de contar as peças que atacam e defendem, contar as possibilidades de ataque e de defesa.
+
+Vejamos alguns exemplos típicos. No Diagrama 9, se as pretas jogarem ...d4, antes devem ter examinado a posição assim: o peão de d4 é atacado uma vez e defendido uma vez de início, e pode ser atacado por mais três unidades brancas em três lances (Td1, Tcd2 e Bf2). As pretas também podem mobilizar mais três unidades para a defesa no mesmo número de lances (...Cf5 ou ...Ce6, ...Bg7 e ...Td8). Portanto não há perigo imediato, nem por algum tempo, já que as brancas não têm outra peça para atacar o peão uma quinta vez.
+
+[[fen:4rbk1/pp1r2np/6p1/3p4/1P6/PN3PB1/2R3PP/2R3K1]]
+
+Diagrama 9.
+
+Seria claramente errado avançar o peão para d3 depois de Td1: as brancas poderiam pôr mais duas peças contra ele, a outra torre e o cavalo, enquanto as pretas só teriam mais uma peça para a defesa, a torre.
+
+Os exemplos a seguir mostram posições típicas em que o cálculo simples é complicado por questões secundárias.
+
+No Diagrama 10, o ponto de ataque — o cavalo preto de f6 — pode ser defendido por tantas unidades pretas quantas as brancas consigam trazer para o ataque, mas a eficiência defensiva de uma das peças pretas é ilusória, porque ela pode ser capturada. O plano seria este: as brancas atacam o cavalo pela terceira vez com 1. Ce4, e as pretas precisam responder 1... Cbd7, porque defender com ...Te6 custaria a qualidade, como mostra a comparação dos valores. Mas a qualidade se perde no lance seguinte: 2. Df3 ataca o cavalo mais uma vez e obriga a torre a defender em e6, onde ela entra na diagonal do bispo de b3, por enquanto mascarada pelo cavalo de d5. Seguiria 2... Te6 3. Cdxf6+ Txf6 (não 3... Bxf6, por causa de Bxe6, ganhando uma torre inteira) 4. Bxf6, e assim por diante. Um caso parecido está no Diagrama 11.
+
+[[fen:rnbqr1k1/1pp2pbp/p2p1np1/3Np1B1/3P4/1B2P1N1/PPP2PPP/R2Q1RK1]]
+
+[[fen:8/pkpn2pp/1p6/1N6/5B2/P1P2PP1/b6P/6K1]]

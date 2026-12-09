@@ -1,0 +1,43 @@
+# Finais de peões e mistos (4/8)
+
+2. Re3 ou 2. Rd3 seriam errados, pois as pretas conseguiriam tomar a oposição em e7 ou d7 e mantê-la; as brancas não conseguiriam contorná-la nem atacar os peões.
+
+[[fen:4k3/8/8/1p5p/1P5P/8/3K4/8]]
+
+Também nesta posição há muito material para estudar a oposição.
+
+Quando os peões ainda estão nas casas de origem, o rei mais avançado sempre leva vantagem, porque ameaça atacar os peões adversários assim que deixarem sua base. Se as brancas têm mais lances de peão à disposição, quase sempre conseguirão tomar a oposição. Por exemplo, no Diagrama 63, as brancas com a vez vencem porque seu rei chega primeiro ao centro:
+
+1. Re3 Rd7 2. Rf4 Re7 3. Rg5 Rf7 4. Rh6 Rg8 5. f4 Rh8 6. f5 gxf5 7. Rg5 Rg7 8. Rxf5 Rf7. As pretas agora têm a oposição, mas não conseguem mantê-la, pois não têm lances de peão. O rei branco ameaça capturar qualquer peão que se aventure a avançar.
+
+9. Re5 Re7 10. Rd5 Rd7 11. c4 c6+ 12. Re5 Re7 13. c5, e vencem, pois as pretas logo serão obrigadas a jogar ...Rd7, depois do que uma manobra já vista dá às brancas o peão de c6.
+
+13... h5 14. h4 a5 15. a4! Rd7 16. Rf6 Rd8 17. Re6, e assim por diante.
+
+Se no Diagrama 63 o rei preto estivesse em d7 em vez de c8, as pretas conseguiriam empatar por pouco. Como é fácil verificar, as brancas precisam de onze lances para capturar os peões pretos do lado do rei e promover um
+
+[[fen:2k5/2p4p/p5p1/8/8/7P/P1PK1P2/8]]
+
+dos seus. Em onze lances as pretas capturam o peão branco de c2 e promovem o seu. Vemos aqui como a posição do rei pode ser compensada pela fraqueza de um peão, levando ao empate. Se o peão "c" branco não estivesse isolado — por exemplo, se estivesse em b2 —, as pretas estariam perdidas, como o cálculo mostra facilmente.
+
+A força ou fraqueza de uma estrutura de peões, que, como vimos, teve influência decisiva neste final, é um dos fatores mais importantes no xadrez e deve ser levada em conta já no meio-jogo. Um peão isolado é naturalmente mais fraco do que um que está ou pode ser protegido por outro. Ele pode facilmente custar a partida, pois a mobilidade do rei ou de uma peça diminui por ter de protegê-lo.
+
+Pensa-se com frequência, e erradamente, que peões DOBRADOS são em si uma fraqueza. Peões dobrados são fracos quando ISOLADOS, pois não podem se apoiar. Mas, se puderem ser apoiados por um peão na coluna vizinha, não ficam necessariamente em desvantagem diante de três peões unidos do outro lado. Por exemplo, no Diagrama 64, se as pretas tivessem um peão em b6 em vez de a7, as brancas não teriam chances de vencer: não poderiam atacar os peões, nem forçar um peão passado com manobra alguma. Na posição do diagrama, porém, as brancas vencem com
+
+[[fen:8/p1pk4/2p5/8/3K4/3P4/1PP5/8]]
+
+1. Rc5: as pretas não conseguem segurar o peão de c6. 1... a6 2. b4.
+
+Neste caso a vitória é facilitada porque o rei branco pode atacar o peão preto de imediato. Mas, mesmo sem essa vantagem, a fraqueza
+
+[[fen:8/2p5/2pk4/p7/P3K3/1P6/2P5/8]]
+
+dos peões dobrados costuma custar a partida. O Diagrama 65 serve de exemplo:
+
+1. Rd4 c5+ 2. Rc4 Rc6 3. c3 Rb6 4. Rd5 c6+ 5. Rc4, e vencem.
+
+Peões dobrados são uma desvantagem, mesmo quando não isolados, se não houver como obter um peão passado trocando-os por um número menor de peões simples. É o que mostra o Diagrama 66, em que as pretas vencem porque seus três peões do lado do rei seguram os quatro peões brancos e o rei preto pode atacar os peões brancos pela retaguarda,
+
+[[fen:8/5ppp/8/5P1P/2k3P1/2p5/5P2/2K5]]
+
+enquanto o rei branco está preso à necessidade de capturar o peão de c3. A formação correta dos peões pretos seria f6, g7 e h6; então as brancas não conseguem forçar um peão com f4 e g5, pois as pretas podem simplesmente não trocar. As pretas não poderiam deixar os peões onde estão, porque, mesmo sem o peão branco de f2, as brancas ameaçariam vencer com g5 da seguinte forma:

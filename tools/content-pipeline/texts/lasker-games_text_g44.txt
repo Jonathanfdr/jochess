@@ -1,0 +1,59 @@
+# Dus Chotimirski × Vidmar
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Partida do Peão da Dama.
+
+▶ 1. d4 d5 2. Cf3 c5 3. c3 e6 4. Bf4
+
+[[fen:rnbqkbnr/pp3ppp/4p3/2pp4/3P1B2/2P2N2/PP2PPPP/RN1QKB1R@c1f4]]
+
+Vimos no capítulo de aberturas que as pretas dificilmente conseguem desenvolver o bispo da dama sem desvantagem. As brancas, porém, não têm dificuldade em fazê-lo, pois o peão "d" está protegido e, depois de ...Db6, só precisam cuidar do peão "b". Poderiam jogar Dc1, o que talvez pusesse a dama em ação eficaz na diagonal até h6.
+
+O objetivo do lance do texto é ocupar cedo a casa e5. Mas, como mostra esta partida, isso não se consegue. As pretas não devem perder tempo com ...Db6, e sim jogar ...Bd6 de imediato.
+
+▶ 4... Cc6 5. e3 Cf6 6. Cbd2 Bd6 7. Bg3 O-O 8. Ce5 Bxe5
+
+[[fen:r1bq1rk1/pp3ppp/2n1pn2/2ppb3/3P4/2P1P1B1/PP1N1PPP/R2QKB1R@d6e5]]
+
+8... Bxe5!
+
+▶ 9. dxe5 Cd7
+
+[[fen:r1bq1rk1/pp1n1ppp/2n1p3/2ppP3/8/2P1P1B1/PP1N1PPP/R2QKB1R]]
+
+Agora as brancas não têm como manter o centro. Quer apoiem o peão com Cf3, quer com f4, as pretas forçam a questão com ...f6.
+
+Como a ideia por trás da estratégia de abertura branca se mostrou impraticável, as brancas têm dificuldade em formular um plano. Fazendo o melhor de uma situação ruim, entregam o peão "e" em troca do peão "h" preto. Mas as pretas obtêm um poderoso centro de peões, uma vantagem decisiva.
+
+▶ 10. Bd3 Cdxe5 11. Bxe5 Cxe5 12. Bxh7+ Rxh7 13. Dh5+ Rg8
+
+[[fen:r1bq1rk1/pp3pp1/4p3/2ppn2Q/8/2P1P3/PP1N1PPP/R3K2R@h7g8]]
+
+▶ 14. Dxe5 f6 15. Dh5 Db6
+
+[[fen:r1b2rk1/pp4p1/1q2pp2/2pp3Q/8/2P1P3/PP1N1PPP/R3K2R@d8b6]]
+
+As pretas querem provocar o avanço dos peões "b" e "c" brancos para obter um peão passado (16. b3 e5 17. O-O Da5 18. c4 d4). Para evitar essa continuação, as brancas arriscam o roque grande, o que acaba favorecendo as pretas — na verdade, o resultado é previsível. No duplo assalto de peões que se segue, as pretas estão vários tempos à frente, pois os peões brancos que participam do ataque ainda estão em suas casas iniciais.
+
+▶ 16. O-O-O e5 17. g4 d4 18. c4 Bd7 19. g5 fxg5
+
+[[fen:r4rk1/pp1b2p1/1q6/2p1p1pQ/2Pp4/4P3/PP1N1P1P/2KR3R@f6g5]]
+
+▶ 20. Dxg5 Txf2 21. exd4 cxd4
+
+[[fen:r5k1/pp1b2p1/1q6/4p1Q1/2Pp4/8/PP1N1r1P/2KR3R@c5d4]]
+
+21... cxd4! Bem jogado. As pretas entregam o peão "e" para pôr a torre da dama em jogo com ganho de tempo.
+
+▶ 22. Dxe5 Te8 23. Dg3 Tee2 24. The1
+
+[[fen:6k1/pp1b2p1/1q6/8/2Pp4/6Q1/PP1Nrr1P/2KRR3@h1e1]]
+
+24. Thg1 também de nada serviria, por causa de 24. Thg1 Dh6 25. Dd3 Df6, ameaçando ...Bf5. O lance do texto põe fim à agonia.
+
+▶ 24... Txd2
+
+[[fen:6k1/pp1b2p1/1q6/8/2Pp4/6Q1/PP1r1r1P/2KRR3@e2d2]]
+
+24... Txd2!! As brancas abandonam, pois depois de 25. Txd2 Txd2 26. Rxd2 Dxb2+ 27. Rd3 Bf5+ 28. Te4 Dc3+ 29. Re2 Dxg3 as pretas ficam com uma peça a mais.

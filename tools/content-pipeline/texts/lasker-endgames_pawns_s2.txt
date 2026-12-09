@@ -1,0 +1,49 @@
+# Finais de peões e mistos (2/8)
+
+Se as brancas tiverem a vez, porém, vencem facilmente com 1. Rc4:
+
+1. Rc4 Rd6 2. Rb5 Rc7 3. Rc5 Rb7 4. Rd6 Rc8 5. Rc6
+
+e a oposição está na oitava fileira, enquanto o peão ainda não chegou à sexta.
+
+Se o rei estiver mais de uma fileira à frente do peão, como no Diagrama 54, o final sempre pode ser ganho: se as pretas
+
+[[fen:8/8/2k5/8/3K4/8/2P5/8]]
+
+tomarem a oposição com 1... Rd6, as brancas a retomam ganhando um tempo com 2. c3, e a posição fica semelhante à do Diagrama 53, com as brancas a jogar:
+
+1... Rd6 2. c3 Rc6 3. Rc4, e vencem.
+
+Isso resolve todos os finais típicos de rei e peão contra rei. Há, porém, uma exceção às regras: o PEÃO DE TORRE. Aqui o rei sozinho sempre empata se conseguir chegar ao canto onde o peão promove, pois não pode ser expulso de lá. O peão de torre dá ainda outra chance de empate ao lado mais fraco, como mostra o Diagrama 55; posições assim são frequentes na prática. As pretas empatam com 1... Rc4. Como ameaçam tomar o peão, as brancas precisam jogar 2. a4. Depois de 2... Rc5, as brancas ainda não conseguem isolar o rei preto do canto com Rb7, pois a perda do peão continua ameaçada por ...Rb4. E depois de 3. a5, as pretas chegam à posição típica deste final: a oposição contra o rei na coluna da torre. Ele não consegue sair sem abandonar o canto disputado, e a partida é empate: 3... Rc6 4. Ra7 Rc7 5. Ra8 Rc8 6. a6 Rc7 7. a7 Rc8, e as brancas estão afogadas.
+
+[[fen:8/8/K7/8/8/3k4/P7/8]]
+
+Finais com um peão a mais, quando os dois lados ainda têm peões, são muito mais simples de conduzir.
+
+Eles levam a posições como a do Diagrama 56,
+
+[[fen:8/8/2p2k2/2P5/6P1/4K3/8/8]]
+
+um exemplo típico. Aqui as brancas nem precisam promover o peão passado: a simples ameaça decide. O peão de g4 reduz a mobilidade do rei preto, que precisa estar sempre pronto para alcançar a casa de promoção a tempo, senão o peão promove sem ser molestado. Por isso o rei branco pode capturar com calma o peão de c6 e depois promover o seu.
+
+1. Re4 Re6 2. g5 Re7 3. Re5 Rf7 4. Rd6, etc.; ou 1... Rg5 2. Re5 Rxg4 3. Rd6 Rf5 4. Rxc6 Re6 5. Rb7, etc.
+
+Posições como a do Diagrama 56 também surgem quando há vários peões em cada ala. O lado mais forte troca peões na ala em que tem maioria até que o peão extra fique passado.
+
+O processo de vitória não é tão simples quando todos os peões estão na mesma ala, porque as trocas não servem de nada se o rei adversário conseguir tomar a oposição diante do último peão que restar (compare com o Diagrama 53).
+
+No Diagrama 57, por exemplo, as brancas não devem jogar c4. Só vencem ganhando o peão de b5,
+
+[[fen:8/8/3k4/1p6/1P1K4/8/2P5/8]]
+
+isto é, levando o rei a c5. Conseguem isso obrigando o rei preto a ceder a oposição com 1. c3:
+
+1. c3 Rc6 2. Re5 Rb7 3. Rd6 Rb6 4. Rd5 Rb7 5. Rc5 Ra6 6. Rc6, e vencem, pois as pretas precisam abandonar o peão.
+
+Esta posição é muito frequente e importantíssima; recomendo-a como estudo valioso do uso da oposição.
+
+Antes de tratar de posições mais complexas, em que a única forma de vencer é sacrificar o peão extra, vou tratar de finais em que vantagens posicionais garantem a vitória mesmo com peões iguais. Veremos casos simples, em que manobras de peões decidem, e outros mais intrincados, em que os lances de rei são decisivos.
+
+Dos primeiros, o tipo mais importante é o final com o "peão passado distante". Um exemplo típico é o Diagrama 58, em que as pretas vencem.
+
+[[fen:7k/7p/p7/1p6/1P6/P7/5P2/7K]]

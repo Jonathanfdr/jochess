@@ -1,0 +1,77 @@
+# Sistemas de abertura (5/10)
+
+I
+
+3. e5 c5 4. c3 Cc6 5. f4 cxd4 6. cxd4 Db6 7. Cf3 Ch6
+
+II
+
+3. e5 c5 4. c3 Cc6 5. Cf3 f6
+
+Nos dois casos a iniciativa passa às pretas: no primeiro, pelo ataque à casa d4, o pilar do centro branco; no segundo, pelo ataque ao peão de e5, o próprio centro branco. Devemos, portanto, considerar prematuro o avanço e5 no terceiro lance. Vejamos se é vantajoso fazê-lo mais tarde. Pode-se intercalar um lance de desenvolvimento, por exemplo 3. Cc3 Cf6. Se as brancas jogarem e5 agora, ganham tempo para o avanço f4, porque o cavalo preto precisa recuar. Por outro lado, já não conseguem manter o peão em d4, pois bloquearam o próprio peão "c" com o cavalo. Chegamos ao seguinte plano de desenvolvimento:
+
+3. Cc3 Cf6 4. e5 Cfd7 5. f4 c5 6. dxc5 Cc6
+
+Se as pretas jogassem logo 6... Bxc5, as brancas poderiam jogar Dg4, atacando o peão de g7. Esse é o objetivo do lance de espera preto. As brancas precisam jogar 7. Cf3, o que impede Dg4, ou 7. Bd3, depois do qual as pretas tomariam o peão de c5 com o cavalo, eliminando o bispo branco. 7. Dg4 de imediato seria respondido por ...f5.
+
+7. Cf3 Bxc5 8. Bd3 f5
+
+As pretas ainda não podem rocar, por causa da ameaça seguinte, que dou por inteiro porque aparece com frequência na prática: 8... O-O 9. Bxh7+ Rxh7 10. Cg5+ Rg8 11. Dh5 Te8 12. Dxf7+ Rh8 13. Dh5+ Rg8 14. Dh7+ Rf8 15. Dh8+ Re7 16. Dxg7#. (É o famoso "sacrifício grego" em h7.)
+
+[[fen:r1bqk2r/pp1n2pp/2n1p3/2bpPp2/5P2/2NB1N2/PPP3PP/R1BQK2R]]
+
+A posição do diagrama parece favorável às pretas, pois as brancas não poderão rocar por algum tempo (o bispo de c5 controla g1).
+
+Por isso ganhou destaque outra linha, em que as brancas trocam o bispo da dama, pouco ativo, pelo incômodo bispo do rei preto:
+
+3. Cc3 Cf6 4. Bg5 Be7 5. e5 Cfd7 6. Bxe7 Dxe7
+
+[[fen:rnb1k2r/pppnqppp/4p3/3pP3/3P4/2N5/PPP2PPP/R2QKBNR]]
+
+As brancas podem escolher agora entre duas linhas de desenvolvimento: preparar c3 para apoiar o peão de d4, ou desenvolver o lado do rei, mantendo apenas o peão de e5.
+
+I
+
+7. Cb5 Cb6 8. c3 a6 9. Ca3 c5 10. f4 Cc6 11. Cc2 O-O 12. Cf3 Bd7 13. Bd3 f5
+
+O sacrifício Bxh7+, mencionado acima, estava ameaçado.
+
+14. O-O Ca4 15. Tb1 b5
+
+Se as brancas não quiserem perder tantos tempos com o cavalo, podem proteger o peão de d4 assim:
+
+7. Dd2 a6
+
+não 7... c5 de imediato, por causa de Cb5.
+
+8. Cd1 c5 9. c3
+
+II
+
+7. f4 O-O 8. Cf3 c5 9. Bd3 f5 10. O-O Cc6
+
+e assim por diante.
+
+Nos dois casos as brancas têm um desenvolvimento fácil, enquanto as pretas não têm uma boa casa para o bispo da dama.
+
+Para evitar esse inconveniente, Rubinstein criou a seguinte variante, que cuida desde o início da liberdade do bispo da dama:
+
+3. Cc3 Cf6 4. Bg5 dxe4
+
+abrindo caminho para o bispo em b7, por exemplo:
+
+5. Cxe4 Cbd7 6. Cf3 Be7
+
+seguido de ...b6 e ...Bb7.
+
+Deixemos a Defesa Francesa e passemos à Caro-Kann, cuja posição inicial está no Diagrama 28. Aqui também há dois sistemas de desenvolvimento essencialmente diferentes, conforme as brancas joguem e5 ou deem às pretas a opção de trocar os peões com 3. Cc3. No primeiro caso, uma diferença muito notável em relação à Francesa é que as pretas podem desenvolver o bispo da dama. O desenvolvimento pode ser:
+
+3. e5 Bf5 4. Bd3 Bxd3
+
+Não 4... Bg6, porque as brancas poderiam jogar e6! e paralisar todo o jogo preto, impedindo o avanço do peão "e".
+
+5. Dxd3 e6 6. Ce2 (ou 6. Ch3)
+
+Assim o lance f4, que combina com essa estrutura de peões, fica de reserva.
+
+Enquanto o desenvolvimento branco é fácil e natural, as pretas têm dificuldade em encontrar boas casas para as peças do lado do rei. Em geral a partida pode seguir as linhas da Francesa. Só que as pretas dificilmente podem atacar o centro branco com ...f6, pois o peão de e6 ficaria fraco sem o bispo da dama. Por outro lado, as pretas estariam um tempo atrasadas num ataque na ala da dama, pois para chegar a c5 o peão "c" teria feito dois lances em vez de um, como na Francesa. Uma certa compensação está em que o perigoso bispo do rei branco foi trocado.

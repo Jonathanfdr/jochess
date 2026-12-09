@@ -1,0 +1,61 @@
+# Yates × Gunsberg
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Ruy López.
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Bb5 a6 4. Ba4 Cf6
+
+[[fen:r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R@g8f6]]
+
+▶ 5. O-O Cxe4 6. d4 b5 7. Bb3 d5 8. dxe5 Be6
+
+[[fen:r2qkb1r/2p2ppp/p1n1b3/1p1pP3/4n3/1B3N2/PPP2PPP/RNBQ1RK1@c8e6]]
+
+▶ 9. c3 Be7 10. Be3
+
+[[fen:r2qk2r/2p1bppp/p1n1b3/1p1pP3/4n3/1BP1BN2/PP3PPP/RN1Q1RK1@c1e3]]
+
+10. Be3, para trocar o cavalo preto caso ele vá a c5.
+
+▶ 10... O-O 11. Cbd2
+
+[[fen:r2q1rk1/2p1bppp/p1n1b3/1p1pP3/4n3/1BP1BN2/PP1N1PPP/R2Q1RK1@b1d2]]
+
+Se 11. Dd3, então ...Ca5 12. Cbd2 c5.
+
+▶ 11... Cxd2
+
+[[fen:r2q1rk1/2p1bppp/p1n1b3/1p1pP3/8/1BP1BN2/PP1n1PPP/R2Q1RK1@e4d2]]
+
+Isto favorece o desenvolvimento branco e só deveria ser jogado na falta de outro lance. Deviam ser considerados ...f5 e ...Bg4. Contra ...f5 pesa o fato de que as brancas podem tirar uma peça de proteção do fraco peão central preto (11... f5 12. exf6 Cxf6 13. Cg5), e a experiência mostra que as brancas ficam com o melhor jogo.
+
+▶ 12. Dxd2 Ca5 13. Bc2 Cc4
+
+[[fen:r2q1rk1/2p1bppp/p3b3/1p1pP3/2n5/2P1BN2/PPBQ1PPP/R4RK1@a5c4]]
+
+Uma manobra muito perigosa, pois as brancas podem evitar a troca do bispo, e o cavalo preto não volta a tempo para defender a ala do rei, onde o ataque branco fica virulento. As pretas deviam jogar ...c5 seguido de ...Cc6.
+
+▶ 14. Dd3 g6 15. Bh6 Cxb2 16. De2 Te8 17. Cd4
+
+[[fen:r2qr1k1/2p1bp1p/p3b1pB/1p1pP3/3N4/2P5/PnB1QPPP/R4RK1@f3d4]]
+
+As pretas provavelmente esperavam que as brancas se contentassem em recuperar o peão com Bxb5... ou tomando em f8, mas, com fina visão posicional, as brancas conservam o bispo para o assalto que vem e concentram rapidamente as forças na ala do rei; as pretas, que ganharam um peão à custa de vários lances, não conseguem mobilizar a tempo um número equivalente de peças para a defesa.
+
+▶ 17... Cc4 18. f4 Bd7
+
+[[fen:r2qr1k1/2pbbp1p/p5pB/1p1pP3/2nN1P2/2P5/P1B1Q1PP/R4RK1@e6d7]]
+
+As brancas ameaçavam 19. Cc6, 20. Cxe7+, 21. Bg5 e 22. Bf6. 18... Dd7 não basta, pois seguiria 19. f5. Também não se pode jogar 18... Bc5, por causa de 18... Bc5 19. Bg5 Dc8 20. Bf6. Melhor que o lance do texto parece 18... Bf8 (19. Bg5 Dc8 20. Bf6 Bg7), pois assim as peças pretas têm mais liberdade.
+
+▶ 19. Tae1 c5 20. e6
+
+[[fen:r2qr1k1/3bbp1p/p3P1pB/1ppp4/2nN1P2/2P5/P1B1Q1PP/4RRK1]]
+
+20. e6! Um sacrifício brilhante, para o qual não há resposta satisfatória. Por exemplo: 20... cxd4 21. Dg4 Ce3 22. Txe3 dxe3 23. f5 Bxe6 24. fxe6 fxe6 25. Bxg6, etc. Há muitas variantes, todas levando a um fim rápido.
+
+▶ 20... Bf6
+
+[[fen:r2qr1k1/3b1p1p/p3PbpB/1ppp4/2nN1P2/2P5/P1B1Q1PP/4RRK1@e7f6]]
+
+A partida terminou assim: 21. g4 cxd4 22. f5 d3 23. Bxd3. Se agora 23... fxe6 24. fxg6 Ce5, e o ataque branco decide. Jogou-se 23... Bxe6 24. fxe6 Db6+ 25. Rh1, e as pretas abandonam.

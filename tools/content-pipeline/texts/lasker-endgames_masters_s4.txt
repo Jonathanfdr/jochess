@@ -1,0 +1,21 @@
+# Finais de partidas de mestres (4/4)
+
+VI. DA PARTIDA CHAROUSEK × HEINRICHSEN (COLÔNIA, 1898)
+
+[[fen:2r3k1/pp1qrpp1/7p/2p2Q1P/3pR3/3P4/PPP2PP1/4R1K1]]
+
+A posição branca é superior: primeiro, porque a única coluna aberta do tabuleiro é sua; segundo, porque os peões pretos da ala da dama estão avançados e, portanto, fracos para um final de reis. Depois da troca das damas e de uma torre, o domínio da coluna "e" garante o avanço do rei a e4 e daí a d5. Então a fraqueza dos peões pretos decide.
+
+1. Dxd7 Txd7 2. Te8+ Txe8 3. Txe8+ Rh7 4. Rh2 g6 5. Rg3
+
+5... gxh5 não é ameaça, porque as brancas recuperam o peão logo com Te5; tomando, as pretas só desarticulariam os próprios peões.
+
+5... Rg7 6. Rf4 Rf6 7. Te5 b6 8. Re4 Td6 9. f4 Te6
+
+As pretas provavelmente esperam uma chance de contra-jogo com um peão passado distante na coluna "h". Mas subestimam a fraqueza dos peões da ala da dama, e as brancas venceriam mesmo sem a troca das torres, acertando primeiro o lado do rei e depois desmontando a ala da dama, como na partida: 10. g4 Te7 11. hxg6 fxg6 12. g5+ hxg5 13. fxg5+.
+
+10. hxg6 fxg6 11. Rd5 Txe5+ 12. fxe5+ Re7 13. b4, e as pretas abandonam.
+
+As pretas precisam tomar em b4, pois precisariam de sete lances para trocar o peão "g" e promover o peão "h", enquanto nesse tempo as brancas ganham o peão de d4 depois de bxc5 e ainda chegam a tempo com o rei para impedir a promoção.
+
+Já depois de 13... cxb4, segue 14. Rxd4. Então as brancas protegem o peão passado com d4 e seu rei, totalmente livre, captura todos os peões pretos.

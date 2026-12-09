@@ -1,0 +1,95 @@
+# 13. A oposição
+
+Quando só os reis podem se mover e um jogador consegue, à força, levar o seu rei a uma posição como a do diagrama abaixo — de modo que o adversário seja obrigado a jogar e lhe abrir caminho —, diz-se que esse jogador tem a oposição.
+
+[[fen:8/8/4k3/1p5p/1P2K2P/8/8/8]]
+
+Exemplo 26 — Suponha que aqui as brancas joguem
+
+1. Rd4
+
+Agora as pretas podem escolher: barrar a passagem do rei branco com 1... Rd6 ou, se preferirem, passar com o próprio rei com 1... Rf5. Repare que os reis estão frente a frente e o número de casas entre eles é ímpar — uma, neste caso.
+
+A oposição pode ter essa forma, que podemos chamar de oposição frontal próxima, ou esta:
+
+[[fen:8/8/2k5/8/4K3/8/8/8]]
+
+a oposição diagonal próxima, ou ainda esta:
+
+[[fen:8/8/8/8/2k1K3/8/8/8]]
+
+a oposição lateral próxima.
+
+Na prática, são todas a mesma coisa: os reis estão em casas da mesma cor, há uma só casa entre eles, e quem jogou por último "tem a oposição".
+
+Se o estudante afastar cada rei para trás, mantendo-os na mesma linha frontal, diagonal ou lateral dos diagramas, terá o que se chama oposição distante frontal, diagonal ou lateral.
+
+A oposição é um tema muito importante, que às vezes assume formas bem complicadas, todas solucionáveis matematicamente; por ora, basta considerar as formas simples. (Vários exemplos de finais de rei e peões já vistos mostram casos de oposição próxima.)
+
+Em todas as formas simples de oposição,
+
+quando os reis estão na mesma linha e o número de casas entre eles é par, quem tem a vez de jogar tem a oposição.
+
+[[fen:4k3/8/8/1p5p/1P5P/8/8/4K3]]
+
+Exemplo 27 — Esta posição mostra bem o enorme valor da oposição. Há pouquíssimo material e, para um iniciante, tudo parece igual. Não é: quem tem a vez ganha. Os reis estão frente a frente e o número de casas entre eles é par.
+
+A forma correta de começar é subir em linha reta:
+
+1. Re2 Re7 2. Re3 Re6 3. Re4 Rf6
+
+Agora as brancas podem passar com o rei por 4. Rd5 ou impedir a passagem do rei preto com 4. Rf4, mantendo a oposição. Uma contagem simples mostra que o primeiro caminho só empata; por isso as brancas jogam:
+
+4. Rf4 Rg6
+
+Se 4... Re6, 5. Rg5 ganha.
+
+5. Re5 Rg7
+
+Contando, vê-se que as brancas ganham capturando o peão de b5.
+
+Nessa variante foi relativamente simples, mas as pretas têm defesas mais difíceis de quebrar. Recomecemos:
+
+1. Re2 Rd8
+
+Agora, se 2. Rd3 Rd7, ou 2. Re3 Re7, as pretas ficam com a oposição nos dois casos. (Quando os reis estão frente a frente e o número de casas entre eles é ímpar, quem jogou por último tem a oposição.)
+
+Para ganhar, o rei branco precisa avançar. A única outra casa possível é f3, e é a correta. Ou seja: quando o adversário faz um lance de espera, você deve avançar deixando uma fileira ou coluna livre entre os reis. Assim:
+
+2. Rf3 Re7
+
+Agora seria ruim avançar, porque o rei preto se colocaria à frente do branco e ganharia a oposição. É a vez das brancas fazerem um lance parecido com o primeiro das pretas:
+
+3. Re3
+
+que nos leva de volta à primeira variante. O estudante deve se familiarizar com o manejo do rei em todos os exemplos de oposição: muitas vezes isso decide a partida.
+
+Exemplo 28 — Esta posição prova muito bem o valor da oposição como recurso de defesa.
+
+[[fen:8/8/8/4p1p1/8/5P2/6K1/3k4]]
+
+As brancas têm um peão a menos e parecem perdidas, mas conseguem empatar:
+
+1. Rh1
+
+A estrutura de peões não permite empatar com a oposição próxima; por isso as brancas tomam a oposição distante. De fato, se 1. Rf1 (oposição próxima), 1... Rd2 2. Rf2 Rd3, e as brancas não conseguem manter a oposição lateral de que precisam, por causa do próprio peão em f3. Depois do lance do texto, se
+
+1... Rd2 2. Rh2 Rd3 3. Rh3 Re2 4. Rg2 Re3 5. Rg3 Rd4 6. Rg4
+
+o rei branco ataca o peão de g5 e obriga as pretas a jogar 6... Re3, quando ele pode voltar com 7. Rg3, mantendo sempre a oposição.
+
+Voltando à posição inicial, se
+
+1. Rh1 g4
+
+as brancas não jogam 2. fxg4, porque 2... e4 ganha; jogam:
+
+2. Rg2 Rd2
+
+Se 2... gxf3+ 3. Rxf3, seguido de Re4, empata.
+
+3. fxg4 e4
+
+e uma simples contagem mostra que os dois lados promovem: empate.
+
+Se o estudante rever os exemplos de rei e peões deste livro, verá que em todos a oposição é decisiva — como, aliás, em quase todos os finais de rei e peões, exceto quando a própria estrutura de peões já garante a vitória.

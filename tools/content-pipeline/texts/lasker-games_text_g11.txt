@@ -1,0 +1,101 @@
+# Schlechter × Janowski
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Ruy López (compare com o capítulo de aberturas).
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Bb5 Cf6 4. O-O Cxe4
+
+[[fen:r1bqkb1r/pppp1ppp/2n5/1B2p3/4n3/5N2/PPPP1PPP/RNBQ1RK1@f6e4]]
+
+Uma continuação que ganhou adeptos ultimamente é 4... d6 e ...Be7.
+
+▶ 5. d4 Be7
+
+[[fen:r1bqk2r/ppppbppp/2n5/1B2p3/3Pn3/5N2/PPP2PPP/RNBQ1RK1@f8e7]]
+
+É claramente muito perigoso satisfazer o desejo branco de uma coluna aberta jogando ...exd4. O lance pode ser jogável no sistema de defesa chamado "variante de Riga" (veja a partida em que ela é tratada). Aqui seria vantajoso poder fechar a diagonal do bispo de b5. Quem pretende jogar a variante de Riga faz melhor em jogar ...a6 no terceiro lance.
+
+▶ 6. De2 Cd6 7. Bxc6 bxc6 8. dxe5 Cb7 9. Cc3 O-O
+
+[[fen:r1bq1rk1/pnppbppp/2p5/4P3/8/2N2N2/PPP1QPPP/R1B2RK1@e8g8]]
+
+▶ 10. Te1 Te8
+
+[[fen:r1bqr1k1/pnppbppp/2p5/4P3/8/2N2N2/PPP1QPPP/R1B1R1K1@f8e8]]
+
+A manobra ...Cc5–e6, que torna possível ...d5, é essencial para o desenvolvimento do bispo da dama. As pretas perdem esta partida porque as brancas conseguem manter o bispo fechado para sempre.
+
+▶ 11. Dc4 Cc5
+
+[[fen:r1bqr1k1/p1ppbppp/2p5/2n1P3/2Q5/2N2N2/PPP2PPP/R1B1R1K1@b7c5]]
+
+Para que o peão de c6 não fique "pendurado" quando o peão "d" avançar.
+
+▶ 12. Cg5 Bxg5 13. Bxg5 Dxg5 14. Dxc5 Te6
+
+[[fen:r1b3k1/p1pp1ppp/2p1r3/2Q1P1q1/8/2N5/PPP2PPP/R3R1K1]]
+
+Depois das trocas, a posição favorece claramente as brancas. Contra um bispo não desenvolvido, que ainda atrapalha uma torre, o cavalo branco é móvel. Os peões pretos da ala da dama são fracos e dão às brancas chances de vitória mesmo que as pretas consigam jogar ...d5 e pôr o bispo em jogo. O lance do texto, que cobre o peão de c6, prepara novamente ...d5.
+
+▶ 15. Dd4 Bb7
+
+[[fen:r5k1/pbpp1ppp/2p1r3/4P1q1/3Q4/2N5/PPP2PPP/R3R1K1@c8b7]]
+
+A única chance era o sacrifício de peão ...c5, depois do qual o bispo chega a b7 com ameaça de mate e a torre da dama fica livre.
+
+▶ 16. Db4 Bc8 17. Ce4
+
+[[fen:r1b3k1/p1pp1ppp/2p1r3/4P1q1/1Q2N3/8/PPP2PPP/R3R1K1@c3e4]]
+
+17. Ce4. Belo jogo. Se as pretas tomam o peão, as brancas obtêm um ataque combinado de dama, torre e cavalo, a que as pretas só podem opor a dama, e o resultado não deixa dúvida. Por exemplo: 17... Dxe5 18. Cc5 Dd6 19. Dc4 Txe1+ 20. Txe1 h6 21. Te8+ Rh7 22. De4+ g6 (se 22... Dg6, 23. Dxg6+, seguido de Cxd7), e as brancas seguem com Te7, com ataque decisivo.
+
+▶ 17... De7 18. Cc5 Tg6 19. Te3 a5 20. Dd4 Tb8 21. c4
+
+[[fen:1rb3k1/2ppqppp/2p3r1/p1N1P3/2PQ4/4R3/PP3PPP/R5K1@c2c4]]
+
+21. c4 impede ...Tb4.
+
+▶ 21... h6 22. b3 Rh7 23. Td1 Dg5 24. Tg3 Df5 25. Txg6 fxg6
+
+[[fen:1rb5/2pp2pk/2p3pp/p1N1Pq2/2PQ4/1P6/P4PPP/3R2K1@f7g6]]
+
+As pretas construíram um muro de peões em volta do rei, mas isso não basta contra as forças superiores que as brancas podem concentrar. O plano branco é claro: avançar os peões e quebrar os que cercam o rei preto, cuidando sempre para que as pretas não liberem enquanto isso a ala da dama. As peças brancas então entrarão facilmente, e as pretas terão de assistir passivamente.
+
+▶ 26. h3 Ta8 27. a4
+
+[[fen:r1b5/2pp2pk/2p3pp/p1N1Pq2/P1PQ4/1P5P/5PP1/3R2K1@a2a4]]
+
+27. a4 impede o sacrifício de peão ...a4, que poria a torre preta em jogo.
+
+▶ 27... Tb8 28. Td3 Dg5 29. Rh2 De7 30. f4 Df7 31. e6
+
+[[fen:1rb5/2pp1qpk/2p1P1pp/p1N5/P1PQ1P2/1P1R3P/6PK/8]]
+
+31. e6!! Um lance belíssimo, que tira das pretas a última chance de liberar a ala da dama, o que elas talvez conseguissem com o sacrifício de peão ...d6.
+
+▶ 31... dxe6 32. De5 De7 33. g4 Tb4 34. Rg3 Tb6 35. h4 Df8
+
+[[fen:2b2q2/2p3pk/1rp1p1pp/p1N1Q3/P1P2PPP/1P1R2K1/8/8@e7f8]]
+
+▶ 36. h5 gxh5 37. Dxh5 Tb8 38. De5 Tb6 39. g5 h5
+
+[[fen:2b2q2/2p3pk/1rp1p3/p1N1Q1Pp/P1P2P2/1P1R2K1/8/8@h6h5]]
+
+▶ 40. g6+
+
+[[fen:2b2q2/2p3pk/1rp1p1P1/p1N1Q2p/P1P2P2/1P1R2K1/8/8@g5g6]]
+
+O fim está próximo. As pretas são obrigadas a tomar, pois, do contrário, o mate viria rapidamente.
+
+▶ 40... Rxg6 41. Dg5+ Rh7 42. Dxh5+ Rg8 43. Dg5
+
+[[fen:2b2qk1/2p3p1/1rp1p3/p1N3Q1/P1P2P2/1P1R2K1/8/8@h5g5]]
+
+43. Dg5 ameaça Td8.
+
+▶ 43... Rf7 44. Td8 De7 45. Dh5+
+
+[[fen:2bR4/2p1qkp1/1rp1p3/p1N4Q/P1P2P2/1P4K1/8/8@g5h5]]
+
+As pretas abandonam. A perda da dama e o mate em poucos lances são inevitáveis. As pretas jogaram a partida inteira praticamente com duas peças a menos, e o mate era só questão de tempo.

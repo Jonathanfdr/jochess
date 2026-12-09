@@ -1,0 +1,71 @@
+# 23. Cedendo a iniciativa
+
+No terceiro caso, uma vez obtida a vantagem material, não há o que fazer senão suportar por algum tempo o ataque adversário e, rechaçado o ataque, agir depressa com todas as forças para vencer pelo material. Um bom exemplo é a partida a seguir.
+
+Exemplo 53 — Torneio Internacional de Havana, 1913. Ruy Lopez. Brancas: J. R. Capablanca. Pretas: D. Janowski.
+
+1. e4 e5 2. Cf3 Cc6 3. Bb5 Cf6 4. O-O d6 5. Bxc6+ bxc6 6. d4 Be7 7. Cc3
+
+7. dxe5 talvez fosse melhor, mas na época eu não conhecia essa variante e joguei o que sabia ser bom.
+
+7... Cd7 8. dxe5 dxe5 9. De2 O-O 10. Td1 Bd6 11. Bg5 De8 12. Ch4 g6
+
+As pretas oferecem a qualidade para ganhar tempo e obter ataque. Sem discutir se isso se justificava, para as brancas só havia uma coisa a fazer: ganhar a qualidade e se preparar para aguentar a tempestade; passada ela, agir rápido com todas as forças para tirar proveito da superioridade numérica.
+
+13. Bh6 Cc5 14. Td2 Tb8 15. Cd1 Tb4
+
+Para obrigar as brancas a jogar c4 e assim criar um buraco em d4 para o cavalo preto. Essa tática de alto nível mostra a mão de um mestre.
+
+16. c4 Ce6 17. Bxf8 Dxf8 18. Ce3
+
+18. Cf3 era melhor.
+
+18... Cd4 19. Dd1 c5
+
+Para impedir Txd4, que devolveria a qualidade mas ganharia um peão e aliviaria a posição.
+
+20. b3 Tb8
+
+Para poder jogar ...Bb7 sem bloquear a torre.
+
+As manobras das pretas em busca de vantagem posicional são admiráveis durante toda a partida; se perdem, é só porque o sacrifício da qualidade, sem sequer um peão de compensação, não podia dar certo contra uma defesa correta.
+
+[[fen:1rb2qk1/p1p2p1p/3b2p1/2p1p3/2PnP2N/1P2N3/P2R1PPP/R2Q2K1]]
+
+21. Cf3 f5 22. exf5 gxf5
+
+[[fen:1rb2qk1/p1p4p/3b4/2p1pp2/2Pn4/1P2NN2/P2R1PPP/R2Q2K1]]
+
+A posição começa a parecer realmente perigosa para as brancas. Na verdade, o ataque preto está chegando ao máximo; logo atingirá o auge, e então as brancas, bem preparadas, começarão o contra-ataque e, graças ao material a mais, obterão vantagem indiscutível.
+
+23. Cf1 f4 24. Cxd4 cxd4 25. Dh5 Bb7 26. Te1 c5
+
+As pretas não podiam jogar 26... Te8 por causa de Txd4. Além disso, querem estar prontas para ...e4. Por ora as brancas não podem jogar Txe5 com segurança, mas logo vão preparar o caminho. Então, entregando uma torre por bispo e peão, desmontarão o ataque preto e ficarão com um peão a mais. Toda a manobra defensiva das brancas se baseia nisso.
+
+27. f3 Te8 28. Tde2 Te6
+
+[[fen:5qk1/pb5p/3br3/2p1p2Q/2Pp1p2/1P3P2/P3R1PP/4RNK1]]
+
+Agora a torre preta entra no jogo, mas as brancas estão preparadas. É hora de devolver a qualidade.
+
+29. Txe5 Bxe5 30. Txe5 Th6 31. De8 Dxe8 32. Txe8+ Rf7 33. Te5 Tc6 34. Cd2
+
+34. Tf5 talvez fosse melhor; o lance do texto não se mostrou tão forte quanto o esperado.
+
+34... Rf6 35. Td5 Te6 36. Ce4+ Re7
+
+36... Txe4 perderia facilmente.
+
+37. Txc5 d3
+
+Muito bom. As brancas não podem jogar 38. Tc7+, por causa de 38... Rd8 39. Txb7 Txe4, ganhando.
+
+38. Rf2 Bxe4 39. fxe4 Txe4 40. Td5 Te3
+
+O final é muito difícil de ganhar. Aqui as brancas fizeram o último lance antes do adiamento da partida.
+
+[[fen:8/p3k2p/8/3R4/2P2p2/1P1pr3/P4KPP/8]]
+
+41. b4 Te4 42. Txd3 Txc4 43. Th3 Txb4 44. Txh7+ Rf6 45. Txa7 Rf5 46. Rf3 Tb2 47. Ta5+ Rf6 48. Ta4 Rg5 49. Txf4 Txa2 50. h4+ Rh5 51. Tf5+ Rh6 52. g4, e as pretas abandonam.
+
+Passei pela partida de leve por ser difícil e porque, por ora, interessam mais a abertura e o meio-jogo do que os finais, que serão tratados à parte.

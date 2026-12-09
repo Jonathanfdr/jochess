@@ -1,0 +1,25 @@
+# Fraquezas na posição de peões (2/3)
+
+A posição preta do Diagrama 95 é muito apreciada pelos jogadores "naturais". Aqui o avanço
+
+[[fen:r2q1rk1/pbppnpbp/1pn1p1p1/4P3/3P4/2NBBN2/PPP2PPP/R2Q1RK1]]
+
+do peão "h" não seria um bom plano de ataque para as brancas, pois a torre já não está na coluna "h" e não poderia voltar a tempo. Neste caso as brancas devem explorar as fraquezas das casas f6 e h6, causadas por ...g6. O procedimento é: Dd2 seguido de Bh6, forçando a troca do valioso bispo de g7. Depois a dama, junto com um dos cavalos, tenta entrar em f6 ou h6, como na partida seguinte, que vi certa vez e anotei por ser muito instrutiva.
+
+1. Dd2 d6 2. Bh6 dxe5 3. Bxg7 Rxg7 4. dxe5 Dd7 5. Ce4 Cd5 6. Bc4 Tad8 7. Bxd5 exd5 8. Cf6 De6 9. Dg5 Bc8 (para impedir Cg4) 10. Tae1 Df5 11. Dh4 h6 12. Cd4 Cxd4 13. Dxd4 c5 14. Dd2 d4 15. f4 c4 16. g4 De6 17. f5 Dc6 18. Te4 Bb7 19. Tf3 Dc5 20. Dxh6+! Rxh6 21. Th3+, seguido de Th7 ou Ch7, com mate.
+
+Um caso um pouco mais difícil está no Diagrama 96.
+
+[[fen:rn2nrk1/1bq2p1p/p2p1bp1/1ppPp3/4P1P1/2P1BN1P/PPB2P2/R2QRNK1]]
+
+Aqui o avanço dos peões do lado do rei branco criou sem dúvida fraquezas no esqueleto de peões, que seriam fatais se as peças pretas tivessem tanta mobilidade quanto as brancas. Mas o congestionamento das peças pretas na ala da dama torna a defesa pesada, e as brancas reúnem sem dificuldade suas forças no lado do rei para o assalto final. A perspectiva é que as brancas consigam concluir o ataque antes que as pretas forcem trocas e cheguem ao final, que, pela fraqueza dos peões brancos, provavelmente lhes seria favorável. A partida (match E. Cohn × Ed. Lasker, Berlim, 1909) é instrutiva e mostra como conduzir o ataque nessas posições. 1. Cg3 Bg7 2. Rh2 f6 3. Tg1 Cd7 4. Ch4 Rf7. A concentração das peças brancas ficou alarmante e ameaça continuar com Dd2, Tg2, Tag1 e Cf5. Por isso o rei preto decide fugir, mas também não encontra paz na ala da dama, porque ali os peões avançados logo permitem às brancas abrir uma brecha.
+
+5. Cg2 Re7 6. De2 Cb6 7. Tgf1 Bc8. A intenção preta é jogar ...f5 assim que possível e tentar uma contra-ofensiva no lado do rei. 8. f4 Rd8 (as pretas deviam manter a intenção original e jogar ...f5) 9. fxe5 dxe5 10. Df2 Cd7 11. a4 Bb7 12. axb5 axb5 13. Txa8+ Bxa8. As brancas conseguiram o que queriam: abriram linhas de ataque na ala da dama e estão prontas para explorar a fraqueza do peão de c5 jogando b4; as pretas terão de abrir a coluna para a torre branca ou a diagonal para o bispo da dama branco. Em qualquer caso as brancas trazem forças muito superiores contra o rei preto, e as pretas deveriam perder. Nesta partida, as pretas só escaparam por um erro do adversário.
+
+Nas posições anteriores vimos como são fatais as fraquezas criadas pelo avanço prematuro dos peões à frente do rei, sobre o qual as peças adversárias podem forçar o ataque. Quando os peões em questão estão na ala oposta à do rei, as desvantagens de um avanço prematuro se fazem sentir de outra forma: a fraqueza diz respeito aos próprios peões, e não às forças atrás deles, e tende a custar o final, sobretudo os finais de torre. Comparemos os Diagramas 97
+
+[[fen:r1bq1rk1/ppp1np1p/3p1p2/1B2p3/1b2P3/2NP1N2/PPP2PPP/R2Q1RK1]]
+
+e 98. Num caso, a corrente de peões pretos está quebrada pela falta do peão "g"; no outro, pela falta do peão "b". A falta do peão "g" pode ter consequências sérias no meio-jogo, por causa da fraqueza de f6 e h6 (compare com o Diagrama 90); mas dificilmente incomodará no final, pois os peões das colunas "f" e "h" estão ao alcance da proteção do próprio rei.
+
+[[fen:r2q1rk1/p1pbbppp/2pp1n2/8/3NP3/2NQ4/PPP2PPP/R1B2RK1]]

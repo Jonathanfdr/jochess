@@ -1,0 +1,89 @@
+# Mason × Gunsberg
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Giuoco Piano.
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Bc4 Bc5 4. d3 d6
+
+[[fen:r1bqk1nr/ppp2ppp/2np4/2b1p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R@d7d6]]
+
+▶ 5. Be3 Bb6 6. c3 Cf6 7. Cbd2 De7 8. a4
+
+[[fen:r1b1k2r/ppp1qppp/1bnp1n2/4p3/P1B1P3/2PPBN2/1P1N1PPP/R2QK2R@a2a4]]
+
+8. a4 é um lance perdido. A continuação lógica é Cf1–g3 e o roque.
+
+▶ 8... Be6 9. Bb5 Bxe3
+
+[[fen:r3k2r/ppp1qppp/2npbn2/1B2p3/P3P3/2PPbN2/1P1N1PPP/R2QK2R@b6e3]]
+
+Em geral, trocas assim são duvidosas. Neste caso, porém, embora abra a coluna "f" para as brancas, elas não podem impedir as pretas de obter a mesma vantagem.
+
+▶ 10. fxe3 a6
+
+[[fen:r3k2r/1pp1qppp/p1npbn2/1B2p3/P3P3/2PPPN2/1P1N2PP/R2QK2R@a7a6]]
+
+As pretas devolvem o tempo ganho. Não há justificativa para isso, pois nada as impede de continuar logo o desenvolvimento com 10... O-O.
+
+▶ 11. Bxc6+ bxc6 12. b4
+
+[[fen:r3k2r/2p1qppp/p1ppbn2/4p3/PP2P3/2PPPN2/3N2PP/R2QK2R@b2b4]]
+
+As brancas temem que seu peão "b" fique "atrasado" depois de ...a5 e ...c5. Esse é um dos inconvenientes do avanço prematuro do peão "a".
+
+▶ 12... O-O 13. O-O Cg4 14. De2 f5 15. exf5 Bxf5 16. e4 Bd7
+
+[[fen:r4rk1/2pbq1pp/p1pp4/4p3/PP2P1n1/2PP1N2/3NQ1PP/R4RK1@f5d7]]
+
+▶ 17. Cc4 Cf6 18. Ce3 g6 19. c4
+
+[[fen:r4rk1/2pbq2p/p1pp1np1/4p3/PPP1P3/3PNN2/4Q1PP/R4RK1@c3c4]]
+
+19. c4 cria uma fraqueza em d4. Por menos importante que pareça, é a causa da derrota, pois o cavalo adversário acaba entrando ali. Dobrar as torres na coluna "f" parece o melhor plano.
+
+▶ 19... Ch5 20. g3
+
+[[fen:r4rk1/2pbq2p/p1pp2p1/4p2n/PPP1P3/3PNNP1/4Q2P/R4RK1@g2g3]]
+
+As fraquezas brancas em f3 e h3 são mais prejudiciais que as correspondentes no campo preto, pois as pretas ainda têm o bispo da cor das casas enfraquecidas. Mas agora o lance é obrigatório: se as brancas deixassem o cavalo preto chegar a f4 e depois o expulsassem com g3, ele iria a h3 e impediria a dobra das torres brancas.
+
+▶ 20... Bh3 21. Tf2 Cg7 22. Db2
+
+[[fen:r4rk1/2p1q1np/p1pp2p1/4p3/PPP1P3/3PNNPb/1Q3R1P/R5K1@e2b2]]
+
+As brancas começam a operar no centro e na ala da dama, pois sua posição na ala do rei fica duvidosa. A intenção é jogar d4, a que as pretas se opõem imediatamente.
+
+▶ 22... Ce6
+
+[[fen:r4rk1/2p1q2p/p1ppn1p1/4p3/PPP1P3/3PNNPb/1Q3R1P/R5K1]]
+
+Se agora as brancas jogarem d4, perdem uma peça: 23. d4 exd4 24. Cxd4 Txf2 25. Rxf2 Df6+, e com o xeque a dama ataca também o cavalo de d4, que cai.
+
+▶ 23. Te1
+
+[[fen:r4rk1/2p1q2p/p1ppn1p1/4p3/PPP1P3/3PNNPb/1Q3R1P/4R1K1@a1e1]]
+
+A torre não tem futuro aqui; Td1, para jogar d4, é mais lógico. Mas como as pretas obviamente ameaçam dobrar as torres na coluna "f", seria aconselhável buscar a troca de torres com Cg2, Taf1 e Ce1.
+
+▶ 23... Tf7 24. Tee2 Taf8 25. Ce1 Cd4 26. Td2 Dg5 27. C3g2 Bxg2
+
+[[fen:5rk1/2p2r1p/p1pp2p1/4p1q1/PPPnP3/3P2P1/1Q1R1RbP/4N1K1@h3g2]]
+
+28. Cxg2 é frustrado por ...Cf3+.
+
+▶ 28. Rxg2
+
+[[fen:5rk1/2p2r1p/p1pp2p1/4p1q1/PPPnP3/3P2P1/1Q1R1RKP/4N3@g1g2]]
+
+▶ 28... De3
+
+[[fen:5rk1/2p2r1p/p1pp2p1/4p3/PPPnP3/3Pq1P1/1Q1R1RKP/4N3@g5e3]]
+
+Todas as forças pretas estão em ação, e as brancas não têm defesa, pois suas peças mal conseguem se mover.
+
+▶ 29. Rf1 Cb3
+
+[[fen:5rk1/2p2r1p/p1pp2p1/4p3/PPP1P3/1n1Pq1P1/1Q1R1R1P/4NK2@d4b3]]
+
+As brancas abandonam. Se a torre de d2 sai, por exemplo 30. Te2 Txf2+ 31. Txf2 Cd2+ 32. Dxd2 Dxd2, as pretas ganham a dama.

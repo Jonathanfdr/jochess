@@ -1,0 +1,19 @@
+# Colunas abertas e diagonais (1/2)
+
+DA PARTIDA FR. LAZARD × ED. LASKER (PARIS, 1914)
+
+[[fen:r1b2rk1/p1p2ppp/2p5/8/8/5B2/P1P2PPP/R4RK1]]
+
+Aqui as estruturas de peões dos dois lados estão quebradas, e quem ocupar primeiro as colunas abertas obtém vantagem decisiva. É a vez das pretas. Podemos concluir logo que as brancas jogaram mal a abertura: devem ter perdido dois tempos, pois ainda precisam capturar o peão de c6 e, sendo brancas, deveria ser a vez delas. Essa desvantagem, por menor que pareça, basta para causar-lhes as maiores dificuldades. As pretas, claro, não defendem o peão com ...Bb7 ou ...Bd7, pois isso praticamente reduziria o bispo a um peão, e além disso as brancas, com Tb1 ou Td1, atacariam o bispo e ganhariam uma coluna aberta. Em vez disso, as pretas usam os dois tempos que receberam de presente numa posição de resto igual para levar as duas torres à coluna "b". Assim podem ocupar a sétima ou a oitava fileira à vontade e atacar os peões brancos pelo flanco ou pela retaguarda, conforme o caso. Essa ameaça limita o raio de ação das peças brancas, que precisam estar sempre prontas para defender os peões ameaçados, e dá às pretas um jogo muito superior.
+
+A partida seguiu assim: 1... Tb8 2. Bxc6 Tb2 3. Be4 Be6 4. a3 Tfb8. A coluna "b" está definitivamente em mãos pretas. As brancas poderiam ocupar a coluna "d", mas o bispo preto de e6, que impede a entrada das torres em d7, torna a operação sem sentido. As brancas estão condenadas à inatividade. Já o plano preto é claro: a entrada na sétima fileira só rende algo se o peão de c2 perder seu apoio. Para isso basta às pretas jogar ...c5–c4 e ...f5. Isso, claro, enfraquece a casa e6 do bispo, e as torres brancas poderiam entrar pela coluna "e". Por isso as pretas trocarão a tempo uma das torres, e depois o rei sozinho segurará a coluna "e". Essas considerações explicam os lances seguintes: 5. Tfe1 c5 6. h3 — mais uma necessidade incômoda nesse tipo de posição: antes de a torre poder sair, é preciso abrir uma "janela" para o rei.
+
+6... c4 7. Te3 Tb1+ 8. Txb1 Txb1+ 9. Rh2 f5 10. Bf3 Rf7 11. Be2 (ameaçando Tc3) 11... Tb7 12. Tc3 Rf6 (agora Bxc4 não é possível, por causa de ...Tc7, cravando o bispo) 13. f4. As brancas querem impedir o rei preto de chegar a d4, mas não conseguem para sempre. As pretas, porém, podem ocupar a coluna "d" com a torre e confinar o rei branco à sua ala: 13... Td7 14. Rg3 Td4 15. Rf3 Re7 16. Te3 Rd6 17. Rg3 Td2 18. c3 Bf7 (18... Ta2 seria um erro, por causa de Txe6+, mas o peão de a3 não escapa) 19. a4 g6 20. Bf3 Ta2 21. Bd1 Bd5 22. Te2 Ta1 23. Td2 Ta3 24. Tc2 Txa4. Finalmente as pretas obtêm ganho material, possível graças ao domínio da coluna "b" aberta. Transformá-lo em vitória, promovendo o peão extra, é só questão de tempo.
+
+Vimos como a posse das colunas abertas age sobre a mobilidade das forças adversárias, aumentando cada vez mais suas dificuldades até que a vantagem posicional se transforma em ganho material. Mais adiante veremos casos em que a maior mobilidade das peças menores tem o mesmo resultado, e encontraremos cada vez mais provas dos princípios gerais apresentados no início.
+
+Recapitulemos os pontos principais:
+
+1. Em geral, os ataques só devem ser dirigidos contra alvos que não possam se afastar.
+
+2. Se, em casos particulares, o ataque visa expulsar uma peça adversária de uma posição especialmente favorável, ele é imprudente quando enfraquece a estrutura de peões ou obriga as próprias peças a ocupar posições piores.

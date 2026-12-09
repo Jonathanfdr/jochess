@@ -1,0 +1,55 @@
+# 6. Estratégia geral da abertura
+
+O principal é desenvolver as peças rapidamente. Coloque-as em jogo o mais depressa possível.
+
+Já no primeiro lance, 1. e4 ou 1. d4 abrem linhas para a dama e para um bispo. Por isso, na teoria, um desses dois lances deve ser o melhor: nenhum outro primeiro lance faz tanto.
+
+Exemplo 17 — Suponha o começo:
+
+1. e4 e5 2. Cf3
+
+Lance de ataque e de desenvolvimento ao mesmo tempo. As pretas podem responder com o lance simétrico ou jogar
+
+2... Cc6
+
+que desenvolve e, ao mesmo tempo, defende o peão de e5.
+
+3. Cc3 Cf6
+
+Lances puramente de desenvolvimento.
+
+4. Bb5
+
+Em geral, convém não tirar este bispo antes de pelo menos um cavalo, de preferência o do lado do rei. O bispo também poderia ir a c4, mas sempre que possível é bom unir desenvolvimento e ataque.
+
+4... Bb4
+
+As pretas respondem da mesma forma, ameaçando trocar o bispo pelo cavalo e depois tomar em e4 com 5... Bxc3 e 6... Cxe4.
+
+5. O-O
+
+Uma forma indireta de evitar 5... Bxc3, que a experiência e o estudo mostram ser ruim para as pretas. Ao mesmo tempo a torre entra em jogo no centro, ponto muito importante.
+
+5... O-O
+
+As pretas seguem o mesmo raciocínio.
+
+6. d3 d6
+
+Esses lances têm dois objetivos: proteger o peão de "e" e abrir a diagonal para desenvolver o bispo da dama.
+
+7. Bg5
+
+[[fen:r1bq1rk1/ppp2ppp/2np1n2/1B2p1B1/1b2P3/2NP1N2/PPP2PPP/R2Q1RK1]]
+
+Lance muito forte, que já nos leva ao meio-jogo: há em vista uma combinação para ganhar rápido com Cd5. Essa ameaça impede as pretas de continuar copiando (há uma longa análise mostrando que elas perderiam se também jogassem 7... Bg4). A experiência mostra que elas são obrigadas a jogar 7... Bxc3, o que nos chama a atenção para três coisas.
+
+Primeiro: o desenvolvimento completo levou apenas sete lances. (Em casos excepcionais pode levar dez ou doze; como regra, oito bastam.) Segundo: as pretas tiveram de trocar um bispo por um cavalo; em compensação isolaram o peão da torre da dama branca e dobraram um peão. (Tão cedo na partida, isso é até vantagem para as brancas, porque o peão dobra em direção ao centro.) Terceiro: com a troca as brancas trazem um peão para controlar a casa d4, deixam as pretas na defensiva e conservam a iniciativa — uma vantagem indiscutível.
+
+Os princípios estratégicos acima valem para todas as aberturas; só muda sua aplicação tática conforme as circunstâncias.
+
+Antes de prosseguir, quero insistir num ponto que o estudante deve guardar:
+
+Antes de completar o desenvolvimento, nenhuma peça deve ser movida mais de uma vez, a menos que isso seja essencial para obter vantagem material ou garantir liberdade de ação.
+
+O iniciante faria bem em lembrar disso e do que já foi dito: desenvolva os cavalos antes dos bispos.

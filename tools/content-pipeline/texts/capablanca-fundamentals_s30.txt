@@ -1,0 +1,57 @@
+# 30. Torre, bispo e peões contra torre, cavalo e peões
+
+Vejamos agora um final de torre, bispo e peões contra torre, cavalo e peões, em que a torre às vezes é usada como nos finais anteriores.
+
+Exemplo 62 — Da primeira partida do match Lasker–Marshall pelo título mundial, 1907.
+
+[[fen:r1b3k1/p1p3pp/2p5/8/3pP3/6P1/PPP4P/RN3K2]]
+
+É a vez das pretas. Para um iniciante a posição pode parecer empatada, mas o jogador experiente percebe logo que as pretas têm grandes chances de ganhar, não só por terem a iniciativa, mas porque a ala da dama branca não está desenvolvida e um bispo, numa posição assim, é melhor que um cavalo (veja a seção 14). As brancas vão levar algum tempo para pôr torre e cavalo em jogo, e as pretas podem aproveitar isso. Há dois caminhos. O mais evidente, que a maioria escolheria, é avançar logo o peão para c5 e c4, junto com o xeque do bispo em a6 e os lances de torre necessários. O outro, mais sutil, foi o escolhido: usar a torre como nos finais anteriores, obrigando as brancas a defender algo o tempo todo, restringindo cavalo e torre brancos e mantendo a liberdade de ação da própria torre e do bispo.
+
+1... Tb8
+
+Isto obriga b3, que tira essa casa do cavalo branco.
+
+2. b3 Tb5
+
+levando a torre a atacar os peões do lado do rei, para obrigar o rei branco a ir defendê-los e, indiretamente, deixar mais seguros os peões pretos da ala da dama.
+
+3. c4 Th5 4. Rg1 c5
+
+Repare como a esfera de ação do cavalo branco é limitada e como, depois de Cd2, os próprios peões brancos o atrapalham.
+
+5. Cd2 Rf7 6. Tf1+
+
+Este xeque não faz nada: só empurra o rei preto para onde ele quer ir. Portanto, é um lance muito ruim. 6. a3 imediatamente era o melhor.
+
+6... Re7 7. a3 Th6
+
+Preparando-se para transferir o ataque para a ala da dama, onde as pretas têm vantagem material e posicional.
+
+8. h4 Ta6
+
+Repare como as manobras desta torre lembram as dos finais anteriores.
+
+9. Ta1 Bg4
+
+Paralisando o cavalo e fixando todo o lado do rei.
+
+10. Rf2 Re6
+
+As brancas não podem responder 11. Cf3, porque 11... Bxf3 seguido de ...Re5 ganha um peão, por causa do xeque em f6, que não pode ser evitado.
+
+11. a4 Re5 12. Rg2 Tf6 13. Te1 d3 14. Tf1 Rd4
+
+Agora o rei preto ataca os peões brancos e logo tudo estará acabado.
+
+15. Txf6 gxf6 16. Rf2 c6
+
+Só para gastar um tempo: isso acabará obrigando as brancas a mover o rei ou o cavalo.
+
+17. a5 a6 18. Cf1 Rxe4 19. Re1 Be2 20. Cd2+ Re3 21. Cb1 f5 22. Cd2 h5 23. Cb1 Rf3 24. Cc3 Rxg3 25. Ca4 f4 26. Cxc5 f3 27. Ce4+ Rf4
+
+O caminho mais rápido para ganhar. As brancas deveriam abandonar.
+
+28. Cd6 c5 29. b4 cxb4 30. c5 b3 31. Cc4 Rg3 32. Ce3 b2, e as brancas abandonam.
+
+Um ótimo exemplo, por parte das pretas, de como conduzir um final assim.

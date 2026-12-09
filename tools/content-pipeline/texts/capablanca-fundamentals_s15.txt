@@ -1,0 +1,29 @@
+# 15. Mate com cavalo e bispo
+
+Antes de voltar ao meio-jogo e às aberturas, vejamos como dar mate com cavalo e bispo e, depois, como ganhar com dama contra torre.
+
+Com cavalo e bispo, o mate só pode ser dado nos cantos da mesma cor do bispo.
+
+[[fen:4k3/8/8/8/8/8/8/2B1K1N1]]
+
+Exemplo 39 — Aqui o mate tem de ser em a1 ou h8 (casas pretas, a cor do bispo). O final se divide em duas partes. A primeira é levar o rei preto à última fileira. Começamos, como em todos esses casos, centralizando o rei:
+
+1. Re2 Rd7
+
+Para dificultar, as pretas vão para o canto de casas brancas:
+
+2. Rd3 Rc6 3. Bf4 Rd5 4. Ce2 Rc5 5. Cc3 Rb4 6. Rd4 Ra5 7. Rc5 Ra6 8. Rc6 Ra7 9. Cd5 Ra8
+
+Fim da primeira parte: o rei preto está no canto branco.
+
+[[fen:k7/8/2K5/3N4/5B2/8/8/8]]
+
+A segunda parte é levar o rei preto de a8 até a1 ou h8 para dar o mate. Nesta posição, a1 é o caminho mais rápido.
+
+10. Cb6+ Ra7 11. Bc7 Ra6 12. Bb8 Ra5 13. Cd5 Ra4
+
+As pretas tentam fugir para h1. As brancas têm duas formas de impedir: 14. Be5 Rb3 15. Ce3, ou a do texto, que considero melhor para aprender, por ser mais metódica e mais fiel ao espírito desses finais: usar o rei o máximo possível.
+
+14. Rc5 Rb3 15. Cb4 Rc3 16. Bf4 Rb3 17. Be5 Ra4 18. Rc4 Ra5 19. Bc7+ Ra4 20. Cd3 Ra3 21. Bb6 Ra4 22. Cb2+ Ra3 23. Rc3 Ra2 24. Rc2 Ra3 25. Bc5+ Ra2 26. Cd3 Ra1 27. Bb4 Ra2 28. Cc1+ Ra1 29. Bc3#
+
+O final é trabalhoso. Dois pontos se destacam: o rei branco sempre acompanha de perto, e cavalo e rei juntos controlam as casas da cor oposta à do bispo. Vale treinar este final com método: ele dá uma ótima ideia da força real das peças e exige previsão para dar mate dentro dos cinquenta lances permitidos pelas regras.

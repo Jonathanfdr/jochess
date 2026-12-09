@@ -27,4 +27,3 @@ PdfBox-Android (Tom Roush) e Apache PDFBox — Apache 2.0.
 Google ML Kit Text Recognition — termos do ML Kit (reconhecimento no próprio aparelho).
 Anthropic Java SDK — MIT. Jackson — Apache 2.0. OkHttp — Apache 2.0.
 
-Google ML Kit Translate (com.google.mlkit:translate): tradução no aparelho do inglês para o português, sujeita aos termos do ML Kit (https://developers.google.com/ml-kit/terms). Os modelos são baixados sob demanda.

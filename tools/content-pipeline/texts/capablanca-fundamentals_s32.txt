@@ -1,0 +1,45 @@
+# 32. Alguns desdobramentos possíveis de uma Ruy Lopez
+
+Que algumas variantes de abertura e manobras do meio-jogo se baseiam nos princípios elementares que acabamos de expor é fácil de ver no caso a seguir.
+
+Exemplo 65.
+
+1. e4 e5 2. Cf3 Cc6 3. Bb5 a6 4. Ba4 Cf6 5. O-O Cxe4 6. d4 b5 7. Bb3 d5 8. dxe5 Be6 9. c3 Be7 10. Te1 Cc5 11. Bc2 Bg4 12. Cbd2 O-O 13. Cb3 Ce6
+
+Até aqui, uma variante muito conhecida da Ruy Lopez; são, na verdade, os lances da partida Janowski–Lasker, Paris, 1912.
+
+14. Dd3 g6
+
+Suponha que a partida continuasse e que as brancas, levando no momento certo um dos cavalos a d4, forçassem a troca dos dois cavalos e depois dos dois bispos, chegando a uma posição como a do diagrama. (Obtive uma posição assim, de forma muito parecida, em Lodz, na Polônia, jogando de brancas contra uma equipe em consulta liderada por Salwe.)
+
+[[fen:r3r1k1/2pq1p1p/p5p1/1p1pP3/3P4/3Q4/PP3PPP/2R1R1K1]]
+
+Aqui temos o caso do peão "c" atrasado, que de forma alguma conseguirá avançar até c5. Pode-se dizer que a posição está teoricamente perdida e, na prática, um mestre de primeira linha invariavelmente a ganharia contra as pretas. (Se me permitem a referência, ganhei a partida mencionada.)
+
+Alguns lances depois, a posição poderia facilmente ser esta:
+
+[[fen:2r3k1/1q3p1p/p1p1r1p1/1pRpP3/3P4/Q7/PP3PPP/2R3K1]]
+
+As peças pretas estão, por assim dizer, fixadas. Se as brancas jogam Dc3, as pretas têm de responder ...Dd7, senão perdem um peão; e se a dama branca volta a a3, as pretas têm de voltar com a dama a b7 ou perder um peão. Assim, as pretas só podem se mover conforme as brancas mandam, e nessas condições as brancas avançam facilmente os peões para f4 e g4, até que as pretas, para impedir f5, sejam obrigadas a jogar ...f5. Poderíamos chegar finalmente a uma posição como esta:
+
+Exemplo 66.
+
+[[fen:2r3k1/1q5p/p1p1r1p1/1pRpPp2/3P1PP1/Q6P/PP6/2R4K]]
+
+Aqui a partida poderia seguir assim:
+
+1. gxf5 gxf5 2. Df3 Dd7
+
+As brancas ameaçavam ganhar um peão com Dxd5, e as pretas não podiam jogar 2... Tf8 porque 3. Txc6 também ganharia pelo menos um peão.
+
+3. T5c2 Tg6 4. Tg2 Rh8 5. Tcg1 Tcg8 6. Dh5 Txg2 7. Txg2 Txg2 8. Rxg2 Dg7+ 9. Rh2 Dg6 10. Dxg6 hxg6 11. b4, e as brancas ganham.
+
+Agora suponha que, na posição do diagrama anterior, fosse a vez das pretas e elas jogassem ...Tf8. As brancas simplesmente defenderiam o peão de f4 com algo como Df3, ameaçando Txc6, depois levariam o rei a g3 e, no momento certo, romperiam como no caso anterior. Poderiam até obter esta posição:
+
+[[fen:5r1k/3q3p/p1p1r1p1/1pRpPp2/1P1P1PP1/2R3KP/P7/2Q5]]
+
+As pretas seriam obrigadas a jogar ...Tc8, e as brancas poderiam jogar Dc2 e depois Rf3, obrigando as pretas a jogar ...fxg4, o que daria às brancas uma vantagem ainda maior.
+
+Um exame cuidadoso dessas posições mostra que, além da liberdade de manobra das brancas, a força do peão de e5 é enorme: sua posição dominante e o fato de estar livre para avançar, uma vez trocadas as peças, são o eixo de todas as manobras brancas.
+
+Dei de propósito posições sem os lances que levam a elas, para que o estudante se acostume a construir na mente as posições que podem surgir de uma situação. Assim aprenderá a fazer planos estratégicos e estará a caminho da categoria de mestre. Esse tipo de exercício traz enorme proveito.

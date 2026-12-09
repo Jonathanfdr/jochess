@@ -1,0 +1,25 @@
+# Sistemas de abertura (9/10)
+
+Outra sutileza possível na ordem de desenvolvimento preta seria adiar o avanço do peão "e" até as brancas jogarem b3, e então levar o bispo da dama a g4. Como já observei, a objeção ao desenvolvimento precoce do bispo da dama preto é a ameaça branca de atacar o peão de b7 com Db3 — possibilidade que desaparece depois de b3.
+
+Antes de encerrar a discussão da abertura do peão da dama, observo que nos torneios se tornou usual as brancas não jogarem c4 de imediato, mas antes Cf3, para evitar as complicações do Contragambito Albin: 2. c4 e5.
+
+Se as brancas jogarem 3. dxe5, as pretas respondem 3... d4, e o lance óbvio 4. e3 falha por causa da bela combinação: 4... Bb4+ 5. Bd2 dxe3 6. Bxb4 exf2+ 7. Re2 fxg1=C+!! (promovendo a cavalo, com xeque) 8. Txg1 Bg4+, ganhando a dama.
+
+Em vez de 4. e3, as brancas devem jogar g3 e desenvolver o bispo do rei em g2. As pretas podem então tentar recuperar o peão com ...Cge7–g6, mas também podem sacrificar um peão com ...f6, visando um desenvolvimento rápido.
+
+Resta saber se as pretas têm outra resposta a 1. d4 que exija análise cuidadosa das brancas.
+
+Devemos mencionar 1... Cf6, 1... c5 e 1... f5. O primeiro prepara ...d6 seguido de ...e5. Nesta abertura não há motivo para as brancas jogarem c4, pois não há perspectiva de abrir a coluna "c" para as torres. Além disso, as pretas renunciaram à casa d5 e fizeram de e5 a base de operações. É mais aconselhável impedir ...e5, na medida em que isso combine com um desenvolvimento lógico, por exemplo: 1. d4 Cf6 2. Cf3. Não 2. Cc3, porque as pretas poderiam entrar no Gambito da Dama com ...d5 e ...c5, e as brancas ficariam sem poder abrir a coluna "c". 2... d6 3. Bf4 Cbd7 4. e3. Agora as pretas só conseguem forçar ...e5 depois de ...c6 e ...Dc7. Enquanto isso as brancas mobilizam todas as peças, o bispo da dama preto continua bloqueado e o cavalo precisa ficar em d7 para defender o peão de e5. Se, por outro lado, as pretas trocarem os peões para liberar o cavalo, já não terão centro.
+
+Quanto à segunda resposta irregular, 1... c5, as brancas têm dois caminhos. Um é transformar a abertura num Gambito da Dama comum jogando e3, ao que as pretas podem jogar ...d5. O outro é 2. d5. As pretas então desenvolvem o lado do rei com ...g6 e ...Bg7. O bispo fica bem colocado ali e muitas vezes pode ocupar uma posição de ataque em e5 ou d4.
+
+Se as brancas jogarem 2. dxc5, depois de 2... e6 temos um Gambito da Dama Aceito com as cores trocadas, linha que, como já vimos, não é recomendável.
+
+A última das três respostas irregulares, 1... f5 (Defesa Holandesa), leva a dois planos totalmente diferentes, conforme o segundo lance branco.
+
+As brancas podem se limitar a um desenvolvimento simples, como Cf3, Bg5, e3 e Cbd2 (Cc3 só seria bom precedido de c4, porque as pretas de novo entrariam no Gambito da Dama com ...d5 e ...c5). A outra possibilidade: como 1... f5 não contribui em nada para o desenvolvimento, as brancas podem iniciar um ataque violento entregando o peão do rei (2. e4, o Gambito Staunton) e acelerando assim o próprio desenvolvimento. O jogo poderia seguir: 2. e4 fxe4 3. Cc3 Cf6 4. Bg5 c6 (4... d5? 5. Bxf6 seguido de Dh5+) 5. f3. Se as pretas tomarem o peão, expõem-se a um ataque difícil de conter. Parece melhor 5... e3, que obriga o bispo branco a recuar para tomar e deixa o peão "f" branco atrapalhando o desenvolvimento do cavalo do rei.
+
+ABERTURAS IRREGULARES
+
+Muitas aberturas em que o primeiro lance não é e4 nem d4 chegam a posições conhecidas por simples inversão de lances. Por exemplo, um Gambito da Dama pode começar assim: 1. c4 Cf6 2. Cf3 e6 3. Cc3 c5 4. e3 d5 5. d4; ou uma Defesa Francesa assim: 1. Cc3 d5 2. d4 Cf6 3. Bg5 e6 4. e4.

@@ -294,7 +294,7 @@ fun LineItem(context: ItemContext, exercise: Exercise) {
                 if (text.isEmpty()) null else "no ${ply / 2 + 1}º lance: ${text.joinToString(", ")}"
             }
             if (alternatives.isNotEmpty()) Muted("Também aceitos ${alternatives.joinToString("; ")}")
-            if (exercise.explanation.isNotBlank()) Translatable(exercise.explanation) { Text(it) }
+            if (exercise.explanation.isNotBlank()) Text(exercise.explanation)
             val library = context.services.library
             ConceptChips(exercise.concepts, library)
             Muted("Origem: " + exercise.source.ifBlank { library.books[exercise.bookId]?.title.orEmpty() })

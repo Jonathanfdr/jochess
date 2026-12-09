@@ -1,0 +1,17 @@
+# 5. O valor relativo das peças
+
+Antes dos princípios gerais das aberturas, convém dar ao estudante uma ideia do valor relativo das peças. Não existe uma tabela completa e exata; o que se pode fazer é compará-las duas a duas.
+
+Na teoria, bispo e cavalo valem o mesmo, embora, na minha opinião, o bispo se mostre mais valioso na maioria dos casos. E é sabido que dois bispos quase sempre são melhores que dois cavalos.
+
+O bispo é mais forte que o cavalo contra peões e, junto com peões, também resiste melhor contra a torre.
+
+Bispo e torre são mais fortes que cavalo e torre, mas dama e cavalo podem ser mais fortes que dama e bispo.
+
+Um bispo muitas vezes vale mais que três peões; um cavalo, raramente — às vezes nem isso.
+
+Uma torre vale um cavalo e dois peões, ou um bispo e dois peões; mas, como dito, o bispo luta melhor contra a torre.
+
+Duas torres são um pouco mais fortes que a dama. São um pouco mais fracas que dois cavalos e um bispo, e um pouco mais ainda que dois bispos e um cavalo. A força do cavalo diminui conforme as peças são trocadas; a da torre, ao contrário, aumenta.
+
+O rei, peça puramente defensiva durante o meio-jogo, torna-se uma peça de ataque quando as outras peças saem do tabuleiro — às vezes até com uma ou duas peças menores ainda em jogo. Chegando ao final, o manejo do rei passa a ser decisivo.

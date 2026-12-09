@@ -1,0 +1,25 @@
+# Sistemas de abertura (6/10)
+
+Na prática, porém, ficou demonstrado que o ataque branco tem mais chance de sucesso. Por isso tentou-se várias vezes uma variante introduzida por Nimzowitsch, que busca a troca de damas para enfraquecer e retardar o ataque branco e ganhar tempo para operações na ala da dama:
+
+6... Db6 7. O-O Da6 (ou 7... Db5)
+
+Mas depois de 8. Cf4 Dxd3 9. Cxd3, as brancas estão tão adiantadas no desenvolvimento que a chance preta de igualar parece duvidosa.
+
+Se as brancas jogarem 6. Ch3, frustram desde já a tentativa preta de forçar a troca de damas, pois poderiam responder com Dg3.
+
+No conjunto, concluímos que na Caro-Kann as brancas obtêm bom jogo com 3. e5.
+
+Uma linha que já esteve na moda — 3. Cc3 dxe4 4. Cxe4 Cf6 5. Cxf6+ exf6 (ou 5... gxf6) — dá às pretas chances iguais: embora percam o peão central, conseguem bom desenvolvimento e, mais tarde, oportunidades de pressionar o peão de d4 pela coluna "d" aberta.
+
+Fora a Francesa e a Caro-Kann, nenhuma resposta irregular a 1. e4 exige considerações especiais no desenvolvimento das peças ou na estrutura de peões. Em todos esses casos basta manter o centro de peões e ocupar com as peças casas de onde não possam ser expulsas com perda de tempo. Um exemplo: se as pretas jogam 1... c5 (Defesa Siciliana), as brancas não levarão o bispo do rei a c4, porque as pretas responderiam ...e6 e ganhariam um tempo com ...d5.
+
+B. Vejamos agora as aberturas em que ambos os lados começam com o peão da dama: 1. d4 d5. Aqui o centro não pode ser aberto tão cedo quanto depois de 1. e4 e5. O avanço de um segundo peão central, que lá levava à abertura do centro, não é viável neste caso: as brancas não dominam a casa e4 e por algum tempo não poderão avançar o peão "e" além de e3. Por isso a coluna "e" não parece promissora para as torres, e é preciso encontrar outra. As conclusões a que chegamos para as pretas na Francesa valem aqui para os dois lados: a coluna "c" é a mais vantajosa para as torres. O avanço do peão "c" golpeia o centro adversário e, como isso é da maior importância, o cavalo da dama não deve ir para c3 (ou c6) antes de o peão "c" avançar. Outra possibilidade para as torres seria a coluna "f", ou ainda as colunas "g" e "h", onde, como veremos, pode surgir a ocasião de atacar o rei adversário com peões. Mas também nesse caso, mesmo que não pareça necessário mover o peão "c", é aconselhável desenvolver o cavalo por d2 (ou d7), pois há sempre a ameaça de o adversário forçar depois a abertura da coluna "c".
+
+Começaremos pelas partidas em que os peões "c" avançam nos primeiros lances, de modo que a estrutura do Diagrama 35 serve de base ao desenvolvimento. A ordem dos lances é importante, porque o avanço do peão "e", forçado ou não, decide se os bispos da dama poderão sair. O desenvolvimento mais simples a partir do Diagrama 35 é o seguinte, em que os dois lados fecham o bispo da dama:
+
+[[fen:rnbqkbnr/pp3ppp/4p3/2pp4/2PP4/4P3/PP3PPP/RNBQKBNR]]
+
+1. d4 d5 2. e3 e6 3. Cf3 Cf6 4. c4 c5 5. Cc3 Cc6 6. Bd3 Bd6 7. O-O O-O
+
+A única casa útil para os bispos da dama dos dois lados é agora b2 (ou b7), e indicam-se 8. b3 b6. Jogar b3 antes de rocar é muito perigoso, porque as pretas podem jogar ...cxd4 e cravar o cavalo de c3 com ...Bb4, obrigando a Bd2 quando a intenção era Bb2. Por exemplo: 6. b3 cxd4 7. exd4 Bb4 8. Bb2 Ce4 9. Dc2 Da5 10. Tc1 Dxa2.

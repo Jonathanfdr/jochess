@@ -1,0 +1,101 @@
+# Niemzowitsch × Tarrasch
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Gambito da Dama Recusado.
+
+▶ 1. d4 d5 2. Cf3 c5 3. c4 e6 4. e3 Cf6
+
+[[fen:rnbqkb1r/pp3ppp/4pn2/2pp4/2PP4/4PN2/PP3PPP/RNBQKB1R@g8f6]]
+
+▶ 5. Bd3 Cc6 6. O-O Bd6 7. b3 O-O 8. Bb2 b6
+
+[[fen:r1bq1rk1/p4ppp/1pnbpn2/2pp4/2PP4/1P1BPN2/PB3PPP/RN1Q1RK1@b7b6]]
+
+▶ 9. Cbd2 Bb7 10. Tc1 De7 11. cxd5
+
+[[fen:r4rk1/pb2qppp/1pnbpn2/2pP4/3P4/1P1BPN2/PB1N1PPP/2RQ1RK1@c4d5]]
+
+O lance mais natural, a que levaria o desenvolvimento do cavalo da dama em d2 em vez de c3, é Ce5 seguido de f4. Depois de 11. Ce5, as pretas ainda não poderiam tentar 11. Ce5 cxd4 12. exd4 Ba3, enfraquecendo o peão "d", por causa de 11. Ce5 cxd4 12. exd4 Ba3 13. Bxa3 Dxa3 14. cxd5 Cxe5 15. dxe5 Cxd5 16. Cc4 e Cd6.
+
+▶ 11... exd5 12. Ch4
+
+[[fen:r4rk1/pb2qppp/1pnb1n2/2pp4/3P3N/1P1BP3/PB1N1PPP/2RQ1RK1@f3h4]]
+
+Para provocar o lance enfraquecedor ...g6, que poderia dar às brancas chances de ataque na grande diagonal a1–h8, as brancas entregam dois tempos inteiros. As pretas conseguem adiantar-se bastante no desenvolvimento, com grande prejuízo para as brancas.
+
+▶ 12... g6 13. Chf3 Tad8
+
+[[fen:3r1rk1/pb2qp1p/1pnb1np1/2pp4/3P4/1P1BPN2/PB1N1PPP/2RQ1RK1@a8d8]]
+
+Ainda não ...Ce4, por causa de 13... Ce4 14. dxc5 bxc5 15. Bxe4 dxe4 16. Cxe4.
+
+▶ 14. dxc5
+
+[[fen:3r1rk1/pb2qp1p/1pnb1np1/2Pp4/8/1P1BPN2/PB1N1PPP/2RQ1RK1@d4c5]]
+
+A posição branca é desconfortável, e é difícil achar uma continuação satisfatória. Talvez a resistência passiva fosse o melhor plano: De2, Tfd1, Cf1–g3. O lance do texto prepara operações na ala da dama, mas dá às pretas espaço demais no centro.
+
+▶ 14... bxc5 15. Bb5
+
+[[fen:3r1rk1/pb2qp1p/2nb1np1/1Bpp4/8/1P2PN2/PB1N1PPP/2RQ1RK1@d3b5]]
+
+As brancas querem se livrar do cavalo preto que apoia o avanço ...d4.
+
+▶ 15... Ce4 16. Bxc6 Bxc6 17. Dc2
+
+[[fen:3r1rk1/p3qp1p/2bb2p1/2pp4/4n3/1P2PN2/PBQN1PPP/2R2RK1@d1c2]]
+
+As brancas não fazem ideia do desastre que as ameaça; do contrário teriam jogado g3. Mesmo então, porém, as pretas têm o melhor jogo, com o par de bispos e dama e cavalo mais bem colocados.
+
+▶ 17... Cxd2
+
+[[fen:3r1rk1/p3qp1p/2bb2p1/2pp4/8/1P2PN2/PBQn1PPP/2R2RK1@e4d2]]
+
+O início de uma brilhante combinação de mate.
+
+▶ 18. Cxd2 d4
+
+[[fen:3r1rk1/p3qp1p/2bb2p1/2p5/3p4/1P2P3/PBQN1PPP/2R2RK1@d5d4]]
+
+18... d4! As pretas teriam jogado o mesmo lance se as brancas tivessem retomado com a dama.
+
+▶ 19. exd4
+
+[[fen:3r1rk1/p3qp1p/2bb2p1/2p5/3P4/1P6/PBQN1PPP/2R2RK1]]
+
+19. e4 era relativamente o melhor, embora o ataque preto ficasse avassalador depois de ...f5, por exemplo 19. e4 f5 20. f3 Bf4, etc.
+
+▶ 19... Bxh2+ 20. Rxh2 Dh4+ 21. Rg1 Bxg2
+
+[[fen:3r1rk1/p4p1p/6p1/2p5/3P3q/1P6/PBQN1Pb1/2R2RK1@c6g2]]
+
+19... Bxh2+!! 20. Rxh2 Dh4+ 21. Rg1 Bxg2! Emanuel Lasker venceu uma partida célebre contra Bauer (Amsterdã, 1889) com um sacrifício semelhante dos dois bispos, e muito provavelmente por isso esta bela partida de Tarrasch só lhe rendeu o segundo prêmio de beleza em Petrogrado (1914). A partida Lasker × Bauer: 1. f4 d5 2. e3 Cf6 3. b3 e6 4. Bb2 Be7 5. Bd3 b6 6. Cc3 Bb7 7. Cf3 Cbd7 8. O-O O-O 9. Ce2 c5 10. Cg3 Dc7 11. Ce5 Cxe5 12. Bxe5 Dc6 13. De2 a6 14. Ch5 Cxh5 15. Bxh7+!! Rxh7 16. Dxh5+ Rg8 17. Bxg7!! Rxg7 18. Dg4+ Rh7 19. Tf3 e5 20. Th3+ Dh6 21. Txh6+ Rxh6 22. Dd7, e as brancas venceram.
+
+▶ 22. f3
+
+[[fen:3r1rk1/p4p1p/6p1/2p5/3P3q/1P3P2/PBQN2b1/2R2RK1@f2f3]]
+
+Se 22. Rxg2, então 22. Rxg2 Dg4+ 23. Rh1 Td5 24. Dxc5 Th5+ 25. Dxh5 Dxh5+ 26. Rg2 Dg5+ e ...Dxd2.
+
+▶ 22... Tfe8
+
+[[fen:3rr1k1/p4p1p/6p1/2p5/3P3q/1P3P2/PBQN2b1/2R2RK1@f8e8]]
+
+Não ...Dg3, por causa de Ce4.
+
+▶ 23. Ce4 Dh1+ 24. Rf2 Bxf1 25. d5 f5 26. Dc3 Dg2+
+
+[[fen:3rr1k1/p6p/6p1/2pP1p2/4N3/1PQ2P2/PB3Kq1/2R2b2@h1g2]]
+
+▶ 27. Re3 Txe4+ 28. fxe4 f4+
+
+[[fen:3r2k1/p6p/6p1/2pP4/4Pp2/1PQ1K3/PB4q1/2R2b2@f5f4]]
+
+27... Txe4+! 28. fxe4 f4+. Com 28... Dg3+ as pretas dariam mate dois lances antes.
+
+▶ 29. Rxf4 Tf8+ 30. Re5 Dh2+ 31. Re6 Te8+
+
+[[fen:4r1k1/p6p/4K1p1/2pP4/4P3/1PQ5/PB5q/2R2b2@f8e8]]
+
+As brancas abandonam. Se 32. Rd7, ...Bb5#; se 32. Rf6, ...Dh4#.

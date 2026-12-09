@@ -1,0 +1,17 @@
+# A transformação do esqueleto de peões
+
+Fiz do esqueleto de peões, com o agrupamento de peças que o acompanha, o ponto central do estudo da abertura; agora, ao investigar os problemas do meio-jogo, parto da TRANSFORMAÇÃO que esse esqueleto sofre no decorrer das operações. Na minha opinião, este é o melhor ponto de partida para escolher manobras eficazes das diversas peças.
+
+Antes de traçar um plano prático, precisamos considerar uma questão importante: como saber se um ataque tem chance de sucesso? Em outras palavras: em que ponto devo concentrar o ataque? Deveria ser claro para todos que não adianta nada atacar algo que pode simplesmente sair do lugar. Mesmo assim os iniciantes violam com frequência essa regra óbvia, e já vi muitas vezes manobras como estas (Diagrama 90):
+
+[[fen:r1bq1rk1/ppp2ppp/2np1n2/2b1p3/2B1P3/2NP1N2/PPP2PPP/R1BQ1RK1]]
+
+1. a3, 2. b4 e, depois que o bispo recuou para b6, ainda 3. Tb1, 4. a4 e 5. a5. Enquanto isso as pretas terão jogado ...a6, abrindo uma casa de retirada para o bispo em a7, e qual é o resultado? O bispo preto é tão eficaz em a7 quanto em c5, mas as brancas avançaram os peões e os enfraqueceram, pois agora estão mais expostos a ataques. Além disso, as brancas gastaram cinco lances para atingir seu objetivo, e as pretas apenas três (...Bb6, ...a6 e ...Ba7). As pretas ganharam, portanto, dois tempos, que podem usar para desenvolver as peças.
+
+O Diagrama 91 ilustra outro erro frequente na escolha do alvo, capaz de estragar a partida inteira já no início. É a vez das pretas,
+
+[[fen:r1bqkbnr/pppp1ppp/8/8/3QP3/8/PPP2PPP/RNB1KB1R]]
+
+e o jogo delas está um tanto travado pela posição dominante da dama branca, que impede o bispo de ocupar a boa casa c5 e torna impossível o lance libertador ...d5. Por isso parece desejável expulsar a dama — mas só se isso não trouxer outra desvantagem.
+
+O jogador médio não é muito exigente nos métodos. A dama o incomoda, portanto precisa ser expulsa de um jeito ou de outro. Ele provavelmente tentaria ...c5. O resultado é que a dama escolhe outra boa casa, por exemplo e3 ou a4, e as pretas não melhoraram nada, pois continuam sem poder jogar ...Bc5 ou ...d5. Por outro lado, um dano irreparável foi feito: o peão "d" preto ficou "atrasado". O ataque à dama com ...c5 deve, portanto, ser rejeitado. Investidas assim, ataques de curta duração de peões contra peças, têm sempre valor duvidoso, e devem ser evitadas sem hesitação quando desmontam o esqueleto de peões formado na abertura e restringem a mobilidade das peças.

@@ -1,0 +1,53 @@
+# 1. Alguns mates simples
+
+Exemplo 1 — Rei e torre contra rei.
+
+O princípio é empurrar o rei adversário até a última fileira (ou coluna) de qualquer lado do tabuleiro.
+
+[[fen:7k/8/8/8/8/8/8/R6K]]
+
+Aqui a força da torre aparece já no primeiro lance: Ta7 prende o rei preto na última fileira. O mate vem logo: 1. Ta7 Rg8 2. Rg2.
+
+Rei e torre precisam trabalhar juntos para forçar o mate. A regra para o iniciante é:
+
+manter o seu rei, sempre que possível, na mesma fileira (ou, como aqui, na mesma coluna) do rei adversário.
+
+Quando o rei branco chega à sexta fileira, é melhor colocá-lo não na mesma coluna do rei preto, mas na coluna vizinha, do lado do centro.
+
+2... Rf8 3. Rf3 Re8 4. Re4 Rd8 5. Rd5 Rc8 6. Rd6.
+
+Não 6. Rc6, porque o rei preto voltaria para d8 e o mate demoraria muito mais. Se agora o rei preto voltar para d8, Ta8 é mate imediato.
+
+6... Rb8 7. Tc7 Ra8 8. Rc6 Rb8 9. Rb6 Ra8 10. Tc8#.
+
+Foram exatamente dez lances até o mate. No 5º lance as pretas poderiam ter jogado 5... Re8; seguindo o mesmo princípio, as brancas continuariam 6. Rd6 Rf8 (o rei preto acabará obrigado a ficar diante do rei branco e levará mate com Ta8); 7. Re6 Rg8 8. Rf6 Rh8 9. Rg6 Rg8 10. Ta8#.
+
+Exemplo 2.
+
+[[fen:8/8/8/4k3/8/8/8/4K2R]]
+
+Com o rei preto no centro, o melhor é avançar o próprio rei: 1. Re2 Rd5 2. Re3. Como a torre ainda não entrou em jogo, o rei branco vai direto para o centro, não à frente do rei preto, mas ao lado dele. Se o rei preto for para e5, a torre o empurra de volta com Th5+. Se em vez disso 2... Rc4, também 3. Th5. Se agora 3... Rb4, segue 4. Rd3; e se 3... Rc3, então 4. Th4, mantendo o rei preto preso no menor número possível de casas.
+
+O final pode continuar: 4... Rc2 5. Tc4+ Rb3 6. Rd3 Rb2 7. Tb4+ Ra3 8. Rc3 Ra2. Repare quantas vezes o rei branco se coloca ao lado da torre: para defendê-la e para tirar casas do rei adversário. Agora as brancas dão mate em três: 9. Ta4+ Rb1 10. a torre vai para qualquer casa da coluna "a" (por exemplo Ta8), obrigando o rei preto a ficar diante do branco: 10... Rc1 11. Ta1#. Foram onze lances; em qualquer posição, deve-se conseguir em menos de vinte. Pode parecer monótono, mas vale a pena o iniciante praticar esses finais: eles ensinam a usar as peças corretamente.
+
+Exemplo 3 — Rei e dois bispos contra rei.
+
+[[fen:7k/8/8/8/8/8/8/2B1KB2]]
+
+Com o rei preto no canto, as brancas podem jogar 1. Bd3 Rg7 2. Bg5 Rf7 3. Bf5, e o rei preto já está confinado a poucas casas. Se ele estivesse no centro ou longe da última fileira, as brancas deveriam primeiro avançar o rei e, com a ajuda dos bispos, reduzir ao máximo as casas do rei preto.
+
+Continuando: 3... Rg7 4. Rf2. Neste final não basta levar o rei preto à borda: é preciso encurralá-lo num canto. E antes do mate o rei branco tem de chegar à sexta fileira e, ao mesmo tempo, a uma das duas últimas colunas — aqui, h6, g6, f7 ou f8. Como h6 e g6 são as mais próximas, é para uma delas que o rei deve ir. 4... Rf7 5. Rg3 Rg7 6. Rh4 Rf7 7. Rh5 Rg7 8. Bg6 Rg8 9. Rh6 Rf8. Agora as brancas precisam "passar a vez" com um dos bispos para obrigar o rei preto a voltar: 10. Bh5 Rg8 11. Be7 Rh8. Em seguida o bispo de casas brancas se coloca de onde possa dar xeque pela diagonal branca quando o rei voltar para g8: 12. Bg4 Rg8 13. Be6+ Rh8 14. Bf6#.
+
+Foram catorze lances; em qualquer posição deve-se conseguir em menos de trinta.
+
+Em todos os finais desse tipo, cuidado para não afogar o rei adversário.
+
+Lembre-se: neste final o rei precisa ser levado à borda e, depois, a um canto. Nos outros finais básicos não importa se ele é empurrado para a última fileira ou para uma coluna lateral (h5 ou a4, e1 ou d8, por exemplo).
+
+Exemplo 4 — Rei e dama contra rei. Como a dama soma a força da torre e do bispo, é o mate mais fácil de todos e deve sair em menos de dez lances.
+
+[[fen:8/8/8/4k3/8/8/8/4K2Q]]
+
+Uma boa forma de começar é mover primeiro a dama, tirando o máximo de casas do rei preto: 1. Dc6 Rd4 2. Rd2. O rei preto já tem uma única casa: 2... Re5 3. Re3 Rf5 4. Dd6 Rg5 (se 4... Rg4, então 5. Dg6+); 5. De6 Rh4 (se 5... Rh5, 6. Rf4 e mate no lance seguinte); 6. Dg6 Rh3 7. Rf3, o rei preto se move, e 8. a dama dá mate.
+
+Como com a torre, o rei preto precisa ser levado à borda; só que a dama é tão mais forte que o processo fica bem mais curto. Esses são os três finais elementares, e em todos o princípio é o mesmo: o rei tem de colaborar. Para dar mate sem a ajuda do rei são necessárias pelo menos duas torres.

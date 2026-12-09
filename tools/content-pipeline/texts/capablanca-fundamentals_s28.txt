@@ -1,0 +1,73 @@
+# 28. Finais de uma torre e peões
+
+O leitor já deve ter percebido que os finais de duas torres e peões são muito difíceis, e o mesmo vale para os de uma torre e peões. Os de duas torres não são muito comuns na prática, mas os de uma torre e peões estão entre os finais mais frequentes do xadrez. Apesar disso, poucos os dominam a fundo: muitas vezes são difíceis e, às vezes, parecendo simples, são na verdade extremamente complicados. Eis um exemplo da partida Marshall–Rosenthal, campeonato do Manhattan Chess Club, 1909–1910.
+
+Exemplo 59.
+
+[[fen:8/7R/8/2k2P2/1p6/3r4/5PKP/8]]
+
+Aqui Marshall ganhava facilmente com 1. Tc7+, mas jogou 1. f6 e deu às pretas uma chance de empatar. Para sorte dele, as pretas não viram o lance que empatava, jogaram mal e perderam. Se estivessem à altura, teriam empatado com 1... Td6.
+
+1. f6 Td6!
+
+Agora as brancas têm duas continuações: (a) 2. f7 ou (b) 2. Tc7+.
+
+(a) 2. f7 Td8! 3. Th5+ Rc4
+
+e as brancas acabarão tendo de entregar a torre pelo peão preto. Ou:
+
+(b) 2. Tc7+ Rd4! 3. f7 Tg6+!
+
+Lance muito importante, pois contra 3... Tf6, 4. Te7 ganha.
+
+4. Rf1 Tf6 5. Tb7 Rc3
+
+e as brancas terão de entregar a torre pelo peão ou empatar por xeque perpétuo.
+
+Se o final fosse só isso, não teria grande valor, mas há outros aspectos muito interessantes. Suponha que, depois de 1. f6 Td6 2. f7, as pretas não percebessem que 2... Td8 era o único lance para empatar. Teríamos esta posição:
+
+[[fen:8/5P1R/3r4/2k5/1p6/8/5PKP/8]]
+
+Haveria duas outras tentativas: (a) 2... Tg6+ ou (b) 2... Tf6. Vejamos.
+
+(a) 2... Tg6+ 3. Rf3 Tf6+ 4. Re3 Te6+
+
+Se 4... b3, 5. Th5+ ganha: se o rei recua, vem Th6; se avança, Th4+ seguido de Tf4 ganha.
+
+5. Rd3 Tf6
+
+Se 5... Td6+, 6. Re4 ganha.
+
+6. Th5+, o rei se move, e 7. Th6 ganha.
+
+(b) 2... Tf6 3. Tg7 Rc4
+
+Se 3... b3, 4. Tg3, e as brancas tomam o peão ou vão para f3, chegando a um final ganho.
+
+4. h4 b3 5. Tg4+, o rei se move, 6. Tg3
+
+e as brancas tomam o peão ou jogam Tf3, conforme o caso, chegando a um final ganho.
+
+Agora, voltando à posição inicial, suponha que depois de 1. f6 Td6 2. Tc7+ as pretas não percebessem que 2... Rd4 era o único lance para empatar e jogassem 2... Rb6. Teríamos esta posição:
+
+[[fen:8/2R5/1k1r1P2/8/1p6/8/5PKP/8]]
+
+A melhor continuação seria:
+
+3. f7 Tg6+ (o melhor) 4. Rf1 Tf6 5. Te7! Rc5 (o melhor)
+
+As brancas ameaçavam dar xeque com a torre em e6.
+
+6. Re2 b3
+
+O melhor. Se 6... Rc4, tanto h4 quanto Re3 ganham — este último com facilidade.
+
+7. Te3 b2 (o melhor) 8. Tb3 Txf7 9. Txb2 Th7 10. Td2 Txh2 11. Re3
+
+[[fen:8/8/8/2k5/8/4K3/3R1P1r/8]]
+
+Esta posição é ganha para as brancas, porque há duas colunas entre o rei preto e o peão, e a torre branca isola o rei; além disso, o peão pode chegar à quarta fileira antes que a torre adversária comece a dar xeques pela coluna. Essa última condição é muito importante: se, em vez da posição do diagrama, a torre preta estivesse em h1 e fosse a vez das pretas, elas empatariam impedindo o avanço do peão, com xeques constantes ou jogando ...Tf1 no momento certo.
+
+Explicadas as razões por que a posição é ganha, deixamos ao estudante a tarefa de achar a solução correta.
+
+O fato de que, de um único final aparentemente simples, conseguimos tirar vários finais incomuns e difíceis deve convencer o estudante da necessidade de conhecer bem todo tipo de final, especialmente os de torre e peões.

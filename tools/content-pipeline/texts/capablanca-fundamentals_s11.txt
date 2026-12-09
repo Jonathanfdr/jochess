@@ -1,0 +1,23 @@
+# 11. Como obter um peão passado
+
+Quando três ou mais peões se enfrentam numa posição como a do Exemplo 24, sempre há chance de um dos lados obter um peão passado.
+
+[[fen:8/ppp4k/8/PPP5/8/8/8/7K]]
+
+Exemplo 24 — Aqui a forma de obter um peão passado é avançar o peão do meio.
+
+1. b6 axb6
+
+Se 1... cxb6, 2. a6 bxa6 3. c6.
+
+2. c6 bxc6 3. a6
+
+Como o peão branco está mais perto de promover que qualquer peão preto, as brancas ganham. Se fosse a vez das pretas, elas poderiam jogar
+
+1... b6 2. axb6 axb6
+
+e não conviria às brancas buscar um peão passado, porque os peões pretos ficariam mais perto da promoção que o único peão branco.
+
+3. cxb6 cxb6
+
+Com jogo correto, a partida é empate. O estudante deve verificar isso sozinho.

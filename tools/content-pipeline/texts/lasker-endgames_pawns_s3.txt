@@ -1,0 +1,33 @@
+# Finais de peões e mistos (3/8)
+
+Os lances de rei são ditados pela necessidade de capturar o peão passado adversário; depois disso o rei preto está duas colunas mais perto do campo de batalha (a ala da dama), e os peões brancos caem.
+
+1. Rg2 Rg7 2. Rg3 Rf6 3. Rg4 Re5 4. f4+ Rf6 5. Rg3 h5 6. Rh4 Rf5 7. Rxh5 Rxf4 8. Rg6 Re5, e assim por diante.
+
+Por razões parecidas, a posição do Diagrama 59 está perdida para as pretas. As brancas obtêm um peão passado na ala oposta à do rei preto, obrigam-no a abandonar os peões do lado do rei, e estes se perdem. Dou os lances por inteiro porque este é mais um exemplo importante da necessidade constante de aplicar nossa regra aritmética. Contando os lances que cada lado precisa para promover — SEPARADAMENTE para brancas e pretas —, vemos o resultado das manobras pretendidas, por mais longe que o cálculo precise ir.
+
+1. a4 Re6 2. a5 bxa5 3. bxa5 Rd6
+
+Os cálculos seguintes mostram que as pretas estão perdidas. As brancas precisam de dez lances para promover no lado do rei: cinco para capturar os peões pretos dessa ala (Re4, Rf5, Rg6, Rxh6, Rxg5), um para liberar o caminho do peão e quatro lances com o peão. Depois de dez lances, as pretas
+
+[[fen:8/8/1pp2k1p/6p1/1PP3P1/P4K2/8/8]]
+
+só levam o peão até a terceira fileira (c3). Precisam de seis lances para capturar os peões brancos da ala da dama, um para abrir caminho ao peão de c6 e, em três lances, o peão chega apenas a c3. As brancas vencem então com uma série de xeques, obrigando o rei preto a se colocar na frente do próprio peão e ganhando tempo para aproximar o rei. Como veremos depois, se o peão já estivesse na sétima fileira (c2) protegido pelo rei, a partida seria empate.
+
+É preciso adotar como regra examinar as posições em que cada lado tem um peão passado contando os lances da forma mostrada. É justamente porque os finais podem ser calculados com exatidão, sem lances de consequências imprevisíveis, que se nota no jogo dos mestres atuais a tendência a simplificar o meio-jogo trocando peças assim que surge uma vantagem mínima na estrutura de peões.
+
+Passemos às posições em que os peões se opõem em igual número em cada ala e nenhum peão passado pode ser forçado. Tudo depende da posição relativa dos reis. O fator decisivo é se ainda há lances de peão possíveis ou se eles estão total ou quase esgotados, de modo que só restam manobras de rei. Os exemplos seguintes esclarecem o assunto; veremos que conquistar a oposição é de importância capital. O Diagrama 60 mostra um caso simples, sem
+
+[[fen:8/8/4k3/2p3p1/2P3P1/4K3/8/8]]
+
+mais lances de peão. Quem tiver a vez vence tomando a oposição: o rei adversário terá de dar passagem para um dos lados, e um peão cai.
+
+A situação do Diagrama 61 é parecida. Com a vez, as brancas tomam a oposição e abrem caminho até d5, depois do que o peão preto de c5 se perde:
+
+1. Re4 Rd6 2. Rf5 Rd7 3. Re5 Rc6 4. Re6 Rc7 5. Rd5 Rb6 6. Rd6, e assim por diante (compare com o Diagrama 57). Se as pretas tiverem a vez, só empatam, porque o peão branco de c4 está protegido, mesmo que o rei preto chegue a d4:
+
+1... Re5 2. Rd3 Rf4 3. Rd2!!, e seja qual for o lance preto as brancas ganham a oposição e barram a entrada do rei preto. Já 3. Re2? perde, por causa de 3... Re4 4. Rd2 Rd4 5. Rc2 Re3 6. Rc1 Rd3 7. Rb2 Rd2 8. Rb1 Rc3 9. Ra2 Rc2, e as pretas vencem.
+
+[[fen:8/8/4k3/2p5/1pP5/1P2K3/8/8]]
+
+Aproveito para explicar a chamada "oposição a distância". No Diagrama 62, as brancas com a vez vencem com 1. Re2, tomando a "oposição a distância" (reis na mesma coluna, com um número ímpar de casas entre eles). Se as pretas avançarem para a segunda fileira, as brancas tomam imediatamente a oposição na terceira, por exemplo 1... Rd7 2. Rd3, e a mantêm com 3. Re3 se as pretas fizerem um lance de espera como 2... Re7. Agora as pretas não têm mais lances de espera, pois as brancas ameaçam capturar um dos peões. Avançar para a terceira fileira não adianta, porque as brancas tomam a oposição direta e vencem como no Diagrama 60. As pretas terão de dar passagem ao rei branco por um lado ou pelo outro. Também não podiam ter ficado na primeira fileira desde o início: depois de 1... Rd8, as brancas avançam por uma casa em que as pretas não podem tomar a oposição, 2. Rf3. Se as pretas quiserem responder à ameaça Rf4–g5 e jogarem 2... Re7, as brancas respondem 3. Re3, como antes.

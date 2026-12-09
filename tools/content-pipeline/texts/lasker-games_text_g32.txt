@@ -1,0 +1,63 @@
+# Ed. Lasker × Mieses
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa Escandinava.
+
+▶ 1. e4 d5 2. exd5 Cf6
+
+[[fen:rnbqkb1r/ppp1pppp/5n2/3P4/8/8/PPPP1PPP/RNBQKBNR@g8f6]]
+
+Isto é para tentar as brancas a jogar c4, um lance fraco (veja o capítulo de aberturas). Com ...c6, as pretas obteriam de longe o melhor jogo em troca do peão.
+
+▶ 3. d4 Dxd5
+
+[[fen:rnb1kb1r/ppp1pppp/5n2/3q4/3P4/8/PPP2PPP/RNBQKBNR@d8d5]]
+
+Também se pode jogar ...Cxd5. Nos dois casos as brancas ganham um tempo expulsando a peça preta com Cc3 ou c4. Além disso, as brancas têm um peão no centro. O plano preto, ao retomar com a dama, pode ser rocar cedo na ala da dama e atacar o peão central branco com ...e5, e as brancas devem estar atentas a isso, embora não seja fácil para as pretas executá-lo, por causa da posição exposta da dama. Depois de 4. Cc3, ...Da5 é o único lance que dá à dama uma segurança momentânea, e mesmo assim as pretas precisam preparar uma retirada, pois depois de Bd2 haveria a ameaça de um "descoberto" vantajoso do cavalo. ...c6 dá essa retirada, mas tira do cavalo da dama seu desenvolvimento natural em c6, de onde pressionaria d4. O bispo da dama também é difícil de pôr em jogo e vira facilmente alvo de ataque, como nesta partida.
+
+▶ 4. Cc3 Da5 5. Cf3 Bf5
+
+[[fen:rn2kb1r/ppp1pppp/5n2/q4b2/3P4/2N2N2/PPP2PPP/R1BQKB1R]]
+
+...Bg4 só ajudaria as intenções brancas de atacar na ala do rei na ausência da dama preta, por exemplo 5... Bg4 6. h3 Bh5 7. g4 Bg6 8. Ce5 c6 9. h4 Cbd7 10. Cc4 Dc7 11. h5 Be4 12. Cxe4 Cxe4 13. Df3 e Bc4, com o melhor jogo.
+
+▶ 6. Ce5 Ce4
+
+[[fen:rn2kb1r/ppp1pppp/8/q3Nb2/3Pn3/2N5/PPP2PPP/R1BQKB1R@f6e4]]
+
+6. Ce5! Aqui ...c6 era urgente, para se precaver contra Cc4 e Df3. Agora a partida está praticamente perdida. As brancas obtêm um ataque violento com forças superiores e o concluem antes que as pretas tenham tempo de completar o desenvolvimento.
+
+▶ 7. Df3 Cd6
+
+[[fen:rn2kb1r/ppp1pppp/3n4/q3Nb2/3P4/2N2Q2/PPP2PPP/R1B1KB1R@e4d6]]
+
+Se ...Cxc3, Bd2.
+
+▶ 8. Bd2 e6 9. g4 Bg6
+
+[[fen:rn2kb1r/ppp2ppp/3np1b1/q3N3/3P2P1/2N2Q2/PPPB1P1P/R3KB1R@f5g6]]
+
+As pretas precisavam proteger f7, por causa de Cb5, Cxd6+ e Dxf7+.
+
+▶ 10. h4 Db6 11. O-O-O f6
+
+[[fen:rn2kb1r/ppp3pp/1q1nppb1/4N3/3P2PP/2N2Q2/PPPB1P2/2KR1B1R@f7f6]]
+
+Obrigatório. ...Cc6 é refutado por 11... Cc6 12. Cxc6 Dxc6 13. Dxc6+ bxc6 14. Bg2 e h5. Por outro lado, a resposta a 11... Dxd4 seria: 11... Dxd4 12. Bf4 Dc5 13. h5 f6 14. hxg6 fxe5 15. Bg5, seguido de Txd6 e Td8# ou Df7#.
+
+▶ 12. Cxg6 hxg6 13. Bd3 Dxd4
+
+[[fen:rn2kb1r/ppp3p1/3nppp1/8/3q2PP/2NB1Q2/PPPB1P2/2KR3R@b6d4]]
+
+...Rf7 ou ...f5 também não adiantavam, por causa do péssimo desenvolvimento preto.
+
+▶ 14. Bxg6+ Rd7 15. Be3 Db4 16. a3 Dc4 17. Dxb7 Dc6
+
+[[fen:rn3b1r/pQpk2p1/2qnppB1/8/6PP/P1N1B3/1PP2P2/2KR3R@c4c6]]
+
+▶ 18. Be4
+
+[[fen:rn3b1r/pQpk2p1/2qnpp2/8/4B1PP/P1N1B3/1PP2P2/2KR3R@g6e4]]
+
+As pretas abandonam.

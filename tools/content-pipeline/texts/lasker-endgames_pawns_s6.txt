@@ -1,0 +1,41 @@
+# Finais de peões e mistos (6/8)
+
+5... Bg8 6. Be2 Bf7 7. Bf3, e vencem; ou 5... Bg6 6. Bg2 Bf7 7. Bf3, e vencem.
+
+Um caso correspondente de CAVALO CONTRA BISPO é o final Blackburne × Schlechter, visto mais adiante.
+
+É difícil avaliar o valor relativo de bispo e cavalo no final. O cavalo tem a vantagem de alcançar todas as casas; o bispo, em compensação, luta a longa distância e permite ganhar tempos em certas posições de zugzwang ("lance forçado").
+
+Como já foi dito, dois bispos são superiores a dois cavalos, porque desaparece a limitação da cor das casas. Uma torre geralmente vence contra bispo ou cavalo, às vezes até contra um ou dois peões a mais, desde que ainda haja peões do lado da torre e sua troca não possa ser forçada. A posição seguinte (Diagrama 71), da partida Moll × Post, mostra como proceder nesses casos.
+
+Aqui as brancas forçam a vitória assim: 1. Txa5 b3 2. Ta6 bxa2 3. Txa2 Rf7 4. Tc2 Bb4 5. Tc4 Ba5 6. f4! A estrutura de peões preta precisa primeiro ser desmontada para ser atacada com sucesso.
+
+Agora a derrota preta é inevitável, tome o peão ou não. Seguiria 6... gxf4 7. Txf4, e a torre vai atacar o peão de h4, que cairá; ou 6... Rg6 7. fxg5 fxg5 8. Tc6+ Rg7 9. Tc5, e o peão de g5 se perde, a menos que as pretas entreguem o peão passado de d2. Também nesse caso as pretas perdem: 9... Bd8 10. Rxd2 Rg6 11. Rd3 Bf6 12. Tc6 Rg7 13. Re4 Rg6 14. Ta6 Rf7 15. Rf5 Bd8 16. Tg6, seguido de Txg5, etc.
+
+A dama contra uma peça menor vence com tanta facilidade que nem é preciso exemplo. Resta tratar dos finais
+
+[[fen:8/R7/5pk1/p5p1/1p4Pp/2b2P1P/P2pK3/8]]
+
+de DAMA CONTRA DAMA, TORRE CONTRA TORRE e PEÇA MENOR CONTRA PEÇA MENOR, em que um jogador tem maioria de peões, ou número igual de peões com um deles passado. Em regra, o peão extra
+
+[[fen:8/8/1b5p/7P/8/1N1K1pk1/8/8]]
+
+leva à vitória. Há, porém, exceções frequentes na prática que preciso mencionar.
+
+O Diagrama 72 mostra um final com peão de torre e bispo "da cor errada" (que não controla a casa de promoção).
+
+As brancas empatam com 1. Cd2 f2 2. Ce4+ Rg2 3. Cxf2: para capturar o peão branco de h5 depois de ...Rxf2, as pretas teriam de deixar o rei branco chegar ao canto (h1), de onde ele não poderia ser expulso a não ser por um bispo de casas claras.
+
+No Diagrama 73, as brancas não vencem — embora o bispo seja da "cor certa" — com 1. c7 Cxc7+ 2. Bxc7, porque não conseguem ganhar o peão de h7: só poderiam atacá-lo de g7 ou g8, casas inacessíveis porque o rei preto chega a g8. É uma posição de afogamento. Se o peão branco
+
+[[fen:8/4k2p/2P1n2P/3KB3/8/8/8/8]]
+
+ainda estivesse em h5, o rei branco poderia atacar o peão a partir de h6 e garantir a vitória.
+
+Na posição dada, as brancas só vencem conservando o peão passado, e de fato é possível vencer ganhando um tempo com o bispo. No diagrama, é a vez das brancas. Se fosse a vez das pretas, elas não poderiam jogar ...Rf7, porque viria Rd6; e o cavalo teria de se mover, deixando o peão promover. Portanto as brancas precisam recriar a mesma posição com as pretas a jogar. Podem fazê-lo assim:
+
+1. Bg3 Rf7 (agora 2. Rd6 seria ruim, por causa de 2... Cd4 3. c7 Cb5+ e ...Cxc7) 2. Bh2 Re7 3. Be5. O plano funcionou: a mesma posição se repetiu, com as pretas a jogar. Como dissemos, o rei não pode se mover, e os lances de cavalo não adiantam. Se 3... Cg5, 4. Bf6+ e o cavalo se perde, ou então o peão promove. Contra 3... Cf8, 4. Bd6+ decide, e contra 3... Cd8 seguiria 4. Bf6+ Re8 5. Bxd8.
+
+Aproveito para observar que é impossível ganhar um tempo com o cavalo: uma casa que ele alcança em número ímpar de lances não pode ser alcançada em número par. Um exemplo simples é o Diagrama 74.
+
+[[fen:8/5k1K/2n4P/8/8/8/8/8]]

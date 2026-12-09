@@ -1,0 +1,35 @@
+# Sistemas de abertura (2/10)
+
+O Diagrama 22 mostra uma posição típica desta defesa. A continuação mais usual para as brancas é 4. Ba4 Cf6
+
+[[fen:r1bqk2r/2p1bppp/p1np1n2/1p2p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1]]
+
+Diagrama 22.
+
+5. O-O — as brancas não se preocupam em proteger o peão de e4, pois sua captura daria à torre uma coluna aberta contra o rei adversário — 5... Be7. Agora as pretas já poderiam tomar o peão de e4 sem muito risco, pois o bispo está na coluna "e". 6. Te1: as brancas protegem o peão e com isso ameaçam ganhar um peão com Bxc6 e Cxe5. Por isso as pretas não devem demorar a jogar 6... b5.
+
+Depois de 7. Bb3 d6 (Diagrama 22), as brancas ainda não podem executar a manobra que é a essência da Ruy Lopez — 8. d4, mantendo a pressão no centro —, porque depois de 8... Cxd4 9. Cxd4 exd4 10. Dxd4? as brancas perdem uma peça com 10... c5 e 11... c4, prendendo o bispo de b3. Por isso é preciso jogar antes c3. As brancas também poderiam se desenvolver rapidamente com Cc3, d3, Be3 ou Bg5, mas esse esquema não é popular, porque as pretas podem jogar ...Ca5 e trocar o valioso bispo do rei. O peão em c3 apoia o avanço no centro e dá ao bispo uma casa de retirada. O cavalo da dama pode ser desenvolvido assim: Cd2–f1–g3 ou e3. As pretas, por sua vez, devem tentar completar a estrutura de peões da ala da dama trazendo o peão "c" para a linha. Os peões pretos de e5 e c5 passam então a pressionar a casa d4, pressão que ameaça ser reforçada por ...Bg4. Daí parece natural este desenvolvimento: 8. c3 Ca5 9. Bc2 c5 10. d4 Dc7 (para apoiar o peão de e5), que leva à posição do Diagrama 23.
+
+[[fen:r1b1k2r/2q1bppp/p2p1n2/npp1p3/3PP3/2P2N2/PPB2PPP/RNBQR1K1]]
+
+Diagrama 23.
+
+11. h3
+
+Um dos poucos casos em que este lance de peão se justifica: tira do bispo da dama preto sua única boa casa (g4) e preserva o cavalo de f3, cuja cooperação é urgentemente necessária no centro.
+
+Este sistema será tratado com mais detalhe na parte sobre o meio-jogo.
+
+Na segunda linha principal de defesa, que trato agora, as pretas desistem de manter o peão de e5 e procuram compensação atacando o peão de e4. A coluna "e", aberta pelo desaparecimento do peão preto, oferece oportunidades para isso. Depois dos primeiros lances chegamos à posição seguinte,
+
+[[fen:r2q1rk1/pppbbppp/2np1n2/1B6/3NP3/2N5/PPP2PPP/R1BQR1K1]]
+
+Diagrama 24.
+
+que pode surgir assim: 3. Bb5 d6 4. d4 Bd7 5. Cc3 Cf6 6. O-O Be7 7. Te1 exd4 8. Cxd4 O-O. A troca no sétimo lance é obrigatória, pois, com o peão de e4 apoiado pela torre, Bxc6 seguido de dxe5 ameaça de fato ganhar um peão.
+
+A intenção preta de pressionar o peão de e4 é difícil de executar, porque as peças pretas estão muito apertadas e se atrapalham num espaço restrito. O bispo do rei, em especial, só entra em ação com grande dificuldade, por exemplo com ...Te8, ...Bf8, ...g6 e ...Bg7. Por isso é aconselhável às brancas desenvolver o bispo da dama em b2 em vez de g5, para não dar às pretas a chance de trocar seu bispo incômodo. (Na partida Bernstein × Emanuel Lasker, Moscou 1914, houve 9. Bxc6 bxc6 10. Bg5 h6 11. Bh4 Ch7 12. Bxe7 Dxe7, com bom jogo para as pretas.)
+
+A defesa toma outro rumo se as pretas entregam o próprio peão de e5 mas tomam logo o peão de e4. Já observei que as brancas não se importam em perder o peão de e4, por causa do ataque na coluna "e" aberta. Vejamos como esse ataque pode ser planejado. Há duas linhas essencialmente diferentes, conforme as pretas intercalem ou não ...a6.
+
+Depois de 3. Bb5 Cf6 4. O-O Cxe4 5. Te1, as pretas saem confortavelmente com ...Cd6, ...Be7 e roque, e as brancas não conseguem impedir para sempre que o avanço do peão "d" liberte o jogo preto. Por isso 5. d4 é mais forte. As pretas não podem trocar os peões, pois deixariam a coluna "e" totalmente exposta, e têm de aceitar que as brancas joguem dxe5, mantendo o peão em e5 e impedindo ...d5 por algum tempo.

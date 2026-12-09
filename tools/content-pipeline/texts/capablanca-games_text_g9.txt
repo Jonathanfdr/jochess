@@ -1,0 +1,119 @@
+# J. R. Capablanca × R. Teichmann
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Berlim, 1913
+
+▶ 1. d4 d5 2. Cf3 Cf6 3. c4 e6 4. Bg5 Be7
+
+[[fen:rnbqk2r/ppp1bppp/4pn2/3p2B1/2PP4/5N2/PP2PPPP/RN1QKB1R@f8e7]]
+
+▶ 5. Cc3 Cbd7 6. e3 O-O 7. Tc1 b6 8. cxd5 exd5
+
+[[fen:r1bq1rk1/p1pnbppp/1p3n2/3p2B1/3P4/2N1PN2/PP3PPP/2RQKB1R@e6d5]]
+
+▶ 9. Bb5
+
+[[fen:r1bq1rk1/p1pnbppp/1p3n2/1B1p2B1/3P4/2N1PN2/PP3PPP/2RQK2R@f1b5]]
+
+Uma invenção minha, creio. Joguei-o de improviso, só para mudar o rumo normal da partida. Em geral o bispo vai a d3, ou a a6 depois de Da4. O lance do texto é um simples lance de desenvolvimento e, como não viola nenhum princípio, não pode ser ruim.
+
+▶ 9... Bb7 10. O-O a6 11. Ba4 Tc8 12. De2 c5 13. dxc5 Cxc5
+
+[[fen:2rq1rk1/1b2bppp/pp3n2/2np2B1/B7/2N1PN2/PP2QPPP/2R2RK1@d7c5]]
+
+Se 13... bxc5, 14. Tfd1, e as brancas tentariam ganhar um dos peões centrais pretos. O defeito do lance do texto é deixar isolado o peão de d5, que fica fraco e sujeito a ataque.
+
+▶ 14. Tfd1 Cxa4
+
+[[fen:2rq1rk1/1b2bppp/pp3n2/3p2B1/n7/2N1PN2/PP2QPPP/2RR2K1@c5a4]]
+
+A alternativa seria 14... b5 15. Bc2 b4 16. Ca4 Cce4.
+
+▶ 15. Cxa4 b5 16. Txc8 Dxc8 17. Cc3 Dc4
+
+[[fen:5rk1/1b2bppp/p4n2/1p1p2B1/2q5/2N1PN2/PP2QPPP/3R2K1@c8c4]]
+
+As pretas buscam a troca de damas para ficar com o par de bispos no final, mas nesta posição é um erro: o bispo de b7 está inativo e não tem como entrar em jogo, a menos que as pretas entreguem o peão isolado de d5, que ele precisa defender.
+
+▶ 18. Cd4
+
+[[fen:5rk1/1b2bppp/p4n2/1p1p2B1/2qN4/2N1P3/PP2QPPP/3R2K1@f3d4]]
+
+Claro que não 18. Td4, por causa de 18... Dxe2 19. Cxe2 Tc8, e não haveria boa forma de impedir ...Tc2.
+
+▶ 18... Dxe2 19. Ccxe2
+
+[[fen:5rk1/1b2bppp/p4n2/1p1p2B1/3N4/4P3/PP2NPPP/3R2K1@c3e2]]
+
+Repare na coordenação dos cavalos: eles se movem em cadeia, por assim dizer, para manter um deles em d4 ou pronto para ir para lá. Agora as brancas ameaçam tomar a coluna aberta, o que força o próximo lance preto.
+
+▶ 19... Tc8
+
+[[fen:2r3k1/1b2bppp/p4n2/1p1p2B1/3N4/4P3/PP2NPPP/3R2K1@f8c8]]
+
+O estudante deve examinar esta posição com cuidado. Parece não haver perigo especial, mas, como as brancas vão demonstrar, pode-se dizer que as pretas estão perdidas. Se não estiverem de todo, a defesa é no mínimo dificílima; confesso que não vejo defesa adequada contra o próximo lance branco.
+
+▶ 20. Cf5 Rf8
+
+[[fen:2r2k2/1b2bppp/p4n2/1p1p1NB1/8/4P3/PP2NPPP/3R2K1@g8f8]]
+
+Se 20... Bd8 21. Cd6 Tc7 22. Cxb7 Txb7 23. Bxf6 Bxf6 24. Txd5 Tc7 25. Td2, e as brancas têm um peão a mais. Se o bispo for para qualquer outra casa, Bxf6 dobra o peão "f" e isola todos os peões pretos do lado do rei.
+
+▶ 21. Cxe7 Rxe7 22. Cd4 g6
+
+[[fen:2r5/1b2kp1p/p4np1/1p1p2B1/3N4/4P3/PP3PPP/3R2K1@g7g6]]
+
+Praticamente forçado, pois as brancas ameaçavam Cf5+. Repare que o cavalo preto está cravado de tal forma que não há alívio possível, a não ser entregando o peão de h7 ou abandonando a coluna aberta com a torre — o que seria desastroso, pois as brancas a tomariam imediatamente.
+
+▶ 23. f3 h6
+
+[[fen:2r5/1b2kp2/p4npp/1p1p2B1/3N4/4PP2/PP4PP/3R2K1@h7h6]]
+
+As pretas não podiam fazer nada além de marcar passo com a torre na coluna aberta, porque assim que saíssem as brancas a tomariam. Já as brancas ameaçam marchar com o rei até e5 via f2, g3 e f4, depois de preparar o caminho. Por isso a melhor chance das pretas era entregar um peão, como no texto, para libertar o cavalo.
+
+▶ 24. Bxh6 Cd7 25. h4 Cc5 26. Bf4 Ce6
+
+[[fen:2r5/1b2kp2/p3n1p1/1p1p4/3N1B1P/4PP2/PP4P1/3R2K1@c5e6]]
+
+As pretas trocam os cavalos para ficar com bispos de cores opostas, sua melhor chance de empate.
+
+▶ 27. Cxe6 Rxe6
+
+[[fen:2r5/1b3p2/p3k1p1/1p1p4/5B1P/4PP2/PP4P1/3R2K1@e7e6]]
+
+27... fxe6 seria pior, pois as brancas poderiam instalar o bispo em e5.
+
+▶ 28. Td2 Th8
+
+[[fen:7r/1b3p2/p3k1p1/1p1p4/5B1P/4PP2/PP1R2P1/6K1@c8h8]]
+
+As pretas querem forçar Bg3. 29. g3 seria ruim para as brancas, por causa de ...d4, que poria o bispo preto em jogo, mesmo que as brancas respondessem e4. O lance do texto, porém, é fraco, como logo se verá. A melhor chance das pretas era jogar ...b4, seguido de ...a5 e ...Ba6. Enquanto isso as brancas poderiam jogar g4 e h5, obtendo um peão passado que, com jogo correto, deve ganhar.
+
+▶ 29. Tc2 Tc8 30. Txc8 Bxc8
+
+[[fen:2b5/5p2/p3k1p1/1p1p4/5B1P/4PP2/PP4P1/6K1@b7c8]]
+
+Agora há bispos de cores opostas, mas mesmo assim as brancas têm uma partida facilmente ganha.
+
+▶ 31. Rf2 d4
+
+[[fen:2b5/5p2/p3k1p1/1p6/3p1B1P/4PP2/PP3KP1/8@d5d4]]
+
+Praticamente forçado. Senão o rei branco marcharia até d4 e depois c5, ganhando os peões pretos da ala da dama. Se as pretas tentassem impedir isso colocando o rei em c6, o rei branco entraria por e5 no lado do rei preto e ganharia com a mesma facilidade.
+
+▶ 32. exd4 Rd5 33. Re3 Be6 34. Rd3 Rc6 35. a3 Bc4+
+
+[[fen:8/5p2/p1k3p1/1p6/2bP1B1P/P2K1P2/1P4P1/8@e6c4]]
+
+▶ 36. Re3 Be6 37. Bh6
+
+[[fen:8/5p2/p1k1b1pB/1p6/3P3P/P3KP2/1P4P1/8@f4h6]]
+
+É melhor não apressar g4, por causa de ...f5; as brancas ganhariam de qualquer jeito, mas levaria mais tempo. Agora o rei branco ameaça entrar por f4, depois de instalar o bispo em g7, onde ele protege o peão de d4 e, indiretamente, também o de b2.
+
+▶ 37... Rd5 38. Bg7
+
+[[fen:8/5pB1/p3b1p1/1p1k4/3P3P/P3KP2/1P4P1/8@h6g7]]
+
+A esta altura o estudante já deve ter percebido a enorme importância de jogar bem todo tipo de final. Também nesta partida, praticamente desde a abertura, as brancas só visaram isolar o peão "d" preto. Conseguido isso, buscaram — e por sorte obtiveram — outra vantagem posicional em outro ponto, que se traduziu na vantagem material de um peão. Depois, com jogo preciso no final, foram impondo a vantagem. Este final tem o mérito de ter sido jogado contra um dos melhores jogadores do mundo.

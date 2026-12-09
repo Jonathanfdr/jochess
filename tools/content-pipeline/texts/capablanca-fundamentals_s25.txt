@@ -1,0 +1,109 @@
+# 25. Os motivos de um jogador, criticados numa partida
+
+Depois de algumas partidas minhas com notas próprias, ofereço para estudo atento uma partida muito bonita de Sir George Thomas, um dos principais jogadores da Inglaterra, contra F. F. L. Alexander, no campeonato do City of London Chess Club, no inverno de 1919–1920. Ela tem um atrativo especial para o estudante: a meu pedido, Sir George Thomas escreveu as notas da partida, ficando combinado que eu as comentaria como achasse melhor. As notas de Sir George Thomas estão entre parênteses, para se distinguirem dos meus comentários.
+
+Exemplo 55 — Gambito da Dama Recusado. Brancas: F. F. L. Alexander. Pretas: Sir George Thomas.
+
+1. d4 d5 2. Cf3 Cf6 3. c4 e6 4. Cc3 Cbd7 5. Bg5 c6 6. e3 Da5
+
+[[fen:r1b1kb1r/pp1n1ppp/2p1pn2/q2p2B1/2PP4/2N1PN2/PP3PPP/R2QKB1R]]
+
+(Um dos objetivos deste sistema de defesa é atacar duas vezes o cavalo de c3 com ...Ce4 seguido de ...dxc4. Mas 7. Cd2 provavelmente é uma boa forma de enfrentar essa ameaça.) Há ainda duas boas razões para esta defesa: não é tão jogada quanto outras e, por isso, é menos conhecida; e deixa as pretas com o par de bispos contra bispo e cavalo, o que em geral é uma vantagem.
+
+7. Bxf6 Cxf6 8. a3 Ce4 9. Db3 Be7
+
+Esta não é a casa lógica do bispo, que deveria ir para d6. Na abertura o tempo é muito importante; o jogador deve ter extremo cuidado com o desenvolvimento e colocar as peças nas casas certas.
+
+10. Bd3 Cxc3 11. bxc3 dxc4 12. Bxc4 Bf6
+
+(Eu não queria que o cavalo branco chegasse a e5, de onde não poderia expulsá-lo com ...f6 sem enfraquecer meu peão de e6.) O mesmo resultado se obteria com ...Bd6 — o que, aliás, confirma que o bispo deveria ter ido a d6 desde o início.
+
+13. O-O
+
+A alternativa era e4, seguido de e5 e depois O-O. As brancas assumiriam a iniciativa, mas enfraqueceriam bastante os peões e talvez tivessem de apostar tudo num ataque violento contra o rei. É um momento decisivo da partida, e é nessas posições que o temperamento e o estilo do jogador decidem o rumo do jogo.
+
+13... O-O 14. e4 e5
+
+[[fen:r1b2rk1/pp3ppp/2p2b2/q3p3/2BPP3/PQP2N2/5PPP/R4RK1]]
+
+15. d5
+
+(As brancas poderiam jogar 15. Tfd1, guardando a opção de desfazer o centro mais tarde. Eu queria que elas avançassem este peão, pois agora há uma ótima casa para meu bispo em c5.) Com este lance as brancas mostram que não entendem o verdadeiro valor de sua posição. Sua única vantagem era o bispo da dama preto ainda sem desenvolver. Deveriam, portanto, planejar impedir que ele saísse ou, não sendo possível, obrigar as pretas a enfraquecer os peões para tirá-lo. Havia três lances a considerar: primeiro, a4, para manter o bispo branco na posição dominante em que está — as pretas responderiam ...Dc7; segundo, uma das torres para d1, ameaçando 16. dxe5 Bxe5 17. Cxe5 Dxe5 18. Bxf7+ — as pretas responderiam ...Bg4; e terceiro, h3, para impedir ...Bg4, seguido de uma torre para d1 com a mesma ameaça, obrigando as pretas a jogar ...b5, o que enfraqueceria os peões da ala da dama. Assim, com h3 as brancas teriam alcançado o objetivo. O lance do texto bloqueia o bispo branco e facilita o desenvolvimento preto. Daqui em diante as brancas ficam na defensiva, e o interesse do resto da partida está no jogo das pretas e na forma como conduzem o ataque.
+
+15... Dc7 16. Bd3
+
+(Parece errado, pois facilita o desenvolvimento da ala da dama preta. Por enquanto as pretas não podem jogar ...b6, por causa de dxc6 seguido de Bd5.)
+
+16... b6 17. c4 Bb7 18. Tfc1
+
+(Com a ideia de Tab1 e c5. Mas isso só obriga as pretas a levar o bispo a c5, o que fariam de qualquer forma.)
+
+18... Be7 19. Tc2 Bc5 20. Db2 f6
+
+(Provavelmente seria melhor 20... Tfe8, com a ideia de ...f5 em seguida.) O jogo das pretas por aqui é fraco: falta força e não parece haver um plano de ataque bem definido. É verdade que essas são as posições mais difíceis de conduzir. Nelas o jogador precisa conceber um plano amplo, com chances de sucesso e que possa ser executado com os meios disponíveis. Pela posição, a melhor chance das pretas seria concentrar forças contra o centro branco e depois atacar diretamente o rei. Deveriam, portanto, jogar ...Tae8, ameaçando ...f5. Se as brancas impedissem esse plano, as pretas, tendo fixado algumas peças brancas no lado do rei, deveriam transferir rapidamente o ataque para o lado da dama e abrir uma linha para as torres, que, entrando em ação, dariam vantagem graças à grande força do par de bispos.
+
+21. Tb1 Tad8 22. a4 Ba6 23. Td1
+
+(As brancas claramente perderam tempo com os lances de torre.)
+
+23... Tfe8 24. Db3
+
+(Para trazer a dama depois de Ch4 e Be2.)
+
+24... Td6 25. Ch4 g6 26. Be2
+
+[[fen:4r1k1/p1q4p/bppr1pp1/2bPp3/P1P1P2N/1Q6/2R1BPPP/3R2K1]]
+
+26... cxd5
+
+(Achei esta troca necessária, pois as brancas ameaçam levar o bispo via g4 até e6. Se retomassem com o peão "c", eu pretendia trocar os bispos e confiar nos dois peões contra um na ala da dama. Não esperava que retomassem com o peão "e", o que parecia expô-las a um ataque violento no lado do rei.) Acho que o julgamento das pretas aqui foi falho. Se as brancas retomassem com o peão "c", como elas esperavam, as pretas ficariam com a pior estrutura de peões, pois as brancas teriam um peão passado bem apoiado na ala da dama. A única vantagem preta seria ter um bispo muito bem colocado contra um cavalo mal colocado — e, nessas posições, o bispo é invariavelmente mais forte que o cavalo. As pretas podiam e deviam ter evitado tudo isso jogando ...Bc8; se as brancas respondessem Dg3, viria ...cxd5, e as brancas não poderiam retomar com o peão "c" por causa de ...Bxf2+, ganhando a qualidade.
+
+27. exd5 e4 28. g3 e3
+
+Não gosto deste lance. Seria melhor guardá-lo de reserva e jogar ...f5, seguido no momento certo de ...g5 e ...f4, depois de colocar a dama em d7, f7 ou outra casa conforme a necessidade. O lance do texto bloqueia a ação do poderoso bispo de c5 e torna a posição branca mais segura do que deveria. Em si, é um lance de ataque muito forte, mas isolado, sem continuação eficaz. Avanços assim, como regra, só devem ser feitos quando podem ser seguidos de uma ação conjunta das peças.
+
+29. f4 Bc8 30. Cf3 Bf5 31. Tb2 Te4 32. Rg2 Dc8 33. Cg1 g5
+
+(Se agora 34. Bf3 gxf4 35. Bxe4 Bxe4+, com ataque vencedor.)
+
+34. fxg5 fxg5 35. Tf1 g4
+
+35... Th6 era a alternativa; o único lance branco seria Th1. A posição agora está claramente ganha para as pretas; é só questão de achar o caminho certo. O ataque final é conduzido por Sir George Thomas de forma irrepreensível.
+
+36. Bd3 Tf6 37. Ce2 Df8
+
+[[fen:5qk1/p6p/1p3r2/2bP1b2/P1P1r1p1/1Q1Bp1P1/1R2N1KP/5R2]]
+
+(De novo impedindo Bxe4, pelo ataque mascarado à torre branca de f1. Por isso as brancas protegem a torre.) Se 38. Cf4, 38... e2! 39. Cxe2 Txe2+ 40. Txe2 Be4+!! 41. Bxe4 (o melhor) Txf1, e as brancas estão perdidas. Se, porém, contra 38. Cf4 as pretas jogarem 38... Dh6 e as brancas 39. Dc2, tenho o prazer de oferecer a posição aos leitores como uma vitória belíssima e extraordinária das pretas, começando com 39... Dh3+!!! Deixo as variantes para o estudante trabalhar.
+
+38. Tbb1 Dh6 39. Dc2
+
+(Atacando duas vezes a torre — que ainda não pode ser tomada — e preparando a defesa do peão de h2.) Se a torre ou o bispo forem tomados, as brancas levam mate em poucos lances.
+
+39... Dh3+ 40. Rh1 Txc4!!
+
+[[fen:6k1/p6p/1p3r2/2bP1b2/P1r3p1/3Bp1Pq/2Q1N2P/1R3R1K]]
+
+(Se 40... Th6 41. Cg1 Dxg3 42. Dg2. Por isso as pretas tentam desviar a dama da defesa.) Um lance belíssimo, e a melhor forma de continuar o ataque.
+
+41. Dxc4
+
+(A melhor defesa era 41. Txf5, mas as pretas sairiam com dama contra torre e cavalo.)
+
+41... Bxd3
+
+(De novo, não 41... Th6, por causa de d6.)
+
+42. Txf6
+
+(Se 42. Dxd3, então finalmente 42... Th6 ganha.)
+
+42... Bxc4 43. Cf4 e2!
+
+[[fen:6k1/p6p/1p3R2/2bP4/P1b2Np1/6Pq/4p2P/1R5K]]
+
+(A dama não tem como escapar, mas as brancas não têm tempo de tomá-la.)
+
+44. Tg1 Df1
+
+As brancas abandonam. Um final muito bonito.

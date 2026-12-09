@@ -1,0 +1,57 @@
+# John × Janowski
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa Siciliana.
+
+▶ 1. e4 c5 2. Cf3 Cc6 3. d4 cxd4 4. Cxd4 Cf6
+
+[[fen:r1bqkb1r/pp1ppppp/2n2n2/8/3NP3/8/PPP2PPP/RNBQKB1R@g8f6]]
+
+O objetivo deste lance é provocar Cc3 e, de passagem, impedir c4. Este último daria às brancas o controle de d5, impedindo não só ...d5 como também imobilizando o peão "e" preto, a menos que o peão "d" fique "atrasado".
+
+▶ 5. Cc3 g6
+
+[[fen:r1bqkb1r/pp1ppp1p/2n2np1/8/3NP3/2N5/PPP2PPP/R1BQKB1R@g7g6]]
+
+Como mostrado no capítulo de aberturas, ...d6 deve ser jogado primeiro. Em todo caso, as pretas devem ter cuidado com ...g6. Se, por exemplo, depois de ...d6 as brancas jogam 6. Bc4 e as pretas respondem ...g6, segue 5... d6 6. Bc4 g6 7. Cxc6 bxc6 8. e5 Cg4 9. e6 f5 (se 8... dxe5?, 9. Bxf7+), com vantagem para as brancas (veja a partida do match Schlechter × Lasker).
+
+▶ 6. Cxc6 bxc6 7. e5 Cg8 8. Bc4 d5 9. exd6 exd6
+
+[[fen:r1bqkbnr/p4p1p/2pp2p1/8/2B5/2N5/PPP2PPP/R1BQK2R@e7d6]]
+
+▶ 10. Df3
+
+[[fen:r1bqkbnr/p4p1p/2pp2p1/8/2B5/2N2Q2/PPP2PPP/R1B1K2R]]
+
+As brancas têm agora três peças em ação, e as pretas nenhuma. O jogo preto já está perdido; f7 não pode ser coberto com ...Dd7, por causa de 10... Dd7 11. Bxf7+ Dxf7 12. Dxc6+; e depois de ...De7+ segue 10... De7+ 11. Be3 Bg7 12. O-O-O e 13. The1, com ataque esmagador.
+
+▶ 10... Dd7 11. Cd5
+
+[[fen:r1b1kbnr/p2q1p1p/2pp2p1/3N4/2B5/5Q2/PPP2PPP/R1B1K2R@c3d5]]
+
+Diante do fato de seu jogo estar muito mais desenvolvido e de o rei adversário dificilmente conseguir escapar do centro, as brancas decidem sacrificar um cavalo para abrir as colunas centrais para as torres, em vez de seguir a linha simples indicada na nota anterior.
+
+▶ 11... cxd5 12. Bxd5 De7+ 13. Be3 Tb8 14. O-O
+
+[[fen:1rb1kbnr/p3qp1p/3p2p1/3B4/8/4BQ2/PPP2PPP/R4RK1@e1g1]]
+
+O roque grande seria ainda mais forte, pois a torre da dama entraria logo em ação.
+
+▶ 14... Bg7 15. Bf4 Tb6 16. Bc6+ Txc6
+
+[[fen:2b1k1nr/p3qpbp/2rp2p1/8/5B2/5Q2/PPP2PPP/R4RK1@b6c6]]
+
+Se ...Bd7, a continuação poderia ser 16... Bd7 17. Bxd7+ Dxd7 18. Tad1 Db7 19. Tfe1+ Ce7 20. Txe7+ Rxe7 21. Bxd6+, etc.; ou 18... Dc8 19. Bxd6, etc. Depois do lance do texto, o jogo preto desmorona rapidamente diante do assalto concentrado das forças brancas.
+
+▶ 17. Dxc6+ Dd7 18. Tae1+ Ce7 19. Txe7+ Rxe7 20. Te1+ Rf8
+
+[[fen:2b2k1r/p2q1pbp/2Qp2p1/8/5B2/8/PPP2PPP/4R1K1@e7f8]]
+
+19. Txe7+! decide.
+
+▶ 21. Bxd6+ Rg8 22. Te8+ Bf8 23. Txf8+ Rg7 24. Dc3+
+
+[[fen:2b2R1r/p2q1pkp/3B2p1/8/8/2Q5/PPP2PPP/6K1@c6c3]]
+
+As pretas abandonam.

@@ -1,0 +1,15 @@
+# Jogo de peões e centro na abertura (4/4)
+
+1. e4 e5 2. f4 exf4 3. Cf3 Cf6 4. Cc3 d5 — com isso as pretas abrem mão do peão do gambito.
+
+Por princípio, e quando tiver escolha, o iniciante deve preferir na abertura um desenvolvimento simples e claro ao ganho de um peão que exija jogo difícil e intrincado. Esse princípio também deve nos guiar em outras aberturas.
+
+Um bom exemplo é o chamado "Gambito Dinamarquês" (os nomes das aberturas, que cito por completude, em geral vêm das cidades ou países onde foram jogadas e analisadas primeiro), que nos leva de volta às aberturas em que as brancas jogam d4 no segundo lance. Depois de 2. d4 exd4, as brancas podem sacrificar dois peões para obter um desenvolvimento muito rápido: 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2. Talvez as pretas consigam escapar das muitas ameaças que as brancas criam com suas peças lindamente colocadas, devolvendo um ou os dois peões. Mas essa questão só nos interessaria se não houvesse uma linha simples de desenvolvimento logo de saída — e ela existe. Basta às pretas avançar o peão da dama o quanto antes, liberando o próprio bispo da dama:
+
+2. d4 exd4 3. c3 d5
+
+[[fen:rnbqkbnr/ppp2ppp/8/3p4/3pP3/2P5/PP3PPP/RNBQKBNR]]
+
+Diagrama 19.
+
+Depois de 4. exd5 Dxd5, a posição preta é pelo menos tão fácil de desenvolver quanto a branca. Na posição do Diagrama 19, as brancas não podem jogar e5, porque as pretas ganham um peão com ...dxc3 sem atrapalhar em nada o próprio desenvolvimento. O poder igualador de ...d5, em todas as aberturas de peão do rei em que as brancas jogaram d4, aparece em muitas variantes. Darei agora alguns exemplos típicos, que mostram a linha de jogo adotável em muitos casos parecidos e que muitas vezes se transformam uns nos outros pela troca da ordem dos lances.

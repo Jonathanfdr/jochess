@@ -1,0 +1,37 @@
+# 10. Um final clássico
+
+[[fen:8/6p1/7p/8/4k3/8/6KP/8]]
+
+Exemplo 23 — Aqui a melhor defesa das brancas é manter o peão em h2: assim que ele avança, fica mais fácil para as pretas. O plano das pretas (supondo que o peão branco fique parado) tem três partes. A primeira é levar o rei até h3 mantendo os peões intactos. (Isso é essencial: no fim, para ganhar, as pretas precisam poder avançar o peão de trás uma ou duas casas, conforme a posição do rei branco.)
+
+1. Rg3 Re3 2. Rg2
+
+Se 2. Rg4 Rf2 3. h4 g6, e as pretas ganham.
+
+2... Rf4 3. Rf2 Rg4 4. Rg2 Rh4 5. Rg1 Rh3
+
+A primeira parte está completa.
+
+[[fen:8/6p1/7p/8/8/7k/7P/6K1]]
+
+A segunda parte é curta: avançar o peão "h" até h4.
+
+6. Rh1 h5 7. Rg1 h4
+
+Fim da segunda parte.
+
+[[fen:8/6p1/8/8/7p/7k/7P/6K1]]
+
+A terceira parte consiste em calcular o avanço do peão "g" para chegar a g3 justamente quando o rei branco estiver em h1. Agora fica claro por que é preciso poder avançar esse peão uma ou duas casas conforme a posição do rei branco. Aqui, como é a vez das brancas, o rei branco irá para o canto e o peão avança duas casas; se fosse a vez das pretas, com o rei branco em g1, o peão deveria avançar só uma.
+
+8. Rh1 g5 9. Rg1 g4 10. Rh1 g3 11. hxg3
+
+Se 11. Rg1, 11... g2.
+
+11... hxg3 12. Rg1 g2 13. Rf2 Rh2
+
+e as pretas ganham.
+
+É assim, de forma analítica, que o estudante deve aprender: treinando a mente para seguir uma sequência lógica ao estudar qualquer posição. Este exemplo é um ótimo treino, porque se divide facilmente em três etapas, cada uma com uma ideia principal.
+
+O próximo assunto é a oposição simples, mas antes quero chamar a atenção para duas coisas.

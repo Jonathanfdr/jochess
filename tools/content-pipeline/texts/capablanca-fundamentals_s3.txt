@@ -1,0 +1,73 @@
+# 3. Finais de peões
+
+Vejamos alguns finais simples de dois peões contra um, ou três contra dois, para entender como se ganham. As explicações serão mais curtas: cabe ao estudante trabalhar os detalhes. Ninguém aprende a jogar bem só lendo um livro; ele serve de guia, e o resto vem do professor ou, na falta dele, da experiência — muitas vezes amarga — de aplicar na prática o que o livro explica.
+
+Exemplo 7.
+
+[[fen:5k2/6p1/4K1P1/5P2/8/8/8/8]]
+
+Aqui as brancas não ganham com 1. f6, porque as pretas não respondem 1... gxf6 (que perderia), e sim 1... Rg8. Se então 2. fxg7 Rxg7, é empate, como vimos antes. Se 2. f7+ Rf8, e as brancas nunca conseguirão promover sem perder o peão. Se 2. Re7 gxf6 3. Rxf6 Rf8, também empate. Mas as brancas ganham assim:
+
+1. Rd7 Rg8 2. Re7 Rh8 3. f6 gxf6. (Se 3... Rg8 4. f7+ Rh8 5. f8=D#.)
+
+4. Rf7 f5 5. g7+ Rh7 6. g8=D+ Rh6 7. Dg6#.
+
+[[fen:8/6p1/3k4/8/3K1PP1/8/8/8]]
+
+Exemplo 8 — Aqui as brancas não ganham com 1. f5: a melhor resposta, 1... g6, empata (o estudante deve verificar). Também não ganham com 1. g5, porque 1... g6 empata. Isso se deve ao princípio da "oposição", que governa este final e todos os finais de peões já vistos, e que será explicado em detalhe mais adiante.
+
+As brancas ganham assim: 1. Re4 Re6. (Se 1... g6 2. Rd4 Re6 3. Rc5 Rf6 4. Rd6 Rf7 5. g5 Rg7 6. Re7 Rg8 7. Rf6 Rh7 8. Rf7, e as brancas ganham o peão.)
+
+2. f5+ Rf6 3. Rf4 g6. (Se o peão ficar em g7, chegamos ao final do Exemplo 7.) 4. g5+ Rf7 5. f6 Re6 6. Re4 Rf7 7. Re5 Rf8. As brancas não conseguem forçar a promoção do peão "f" (descubra por quê), mas, entregando esse peão, ganham o outro e a partida:
+
+8. f7 Rxf7 9. Rd6 Rf8 10. Re6 Rg7 11. Re7 Rg8 12. Rf6 Rh7 13. Rf7 Rh8 14. Rxg6 Rg8.
+
+As pretas ainda resistem. Na verdade, o único caminho para ganhar é o seguinte, como se verifica facilmente testando:
+
+15. Rh6 Rh8 16. g6 Rg8 17. g7 Rf7 18. Rh7, e o peão promove. (Se 15. Rf6, então 15... Rh7, e as brancas teriam de voltar à posição do texto, pois 16. g6+ Rh8 empata.)
+
+Este final, aparentemente tão simples, mostra as enormes dificuldades que surgem mesmo com quase nenhuma peça no tabuleiro, contra um adversário que sabe usar seus recursos. Mostra também como é preciso estudar com atenção essas coisas elementares, que são a base da verdadeira mestria no xadrez.
+
+Exemplo 9.
+
+[[fen:8/6pp/3k4/8/3K1PPP/8/8/8]]
+
+As brancas ganham avançando qualquer um dos três peões no primeiro lance, mas convém seguir a regra geral — quando não houver motivo contrário — de avançar o peão que não tem peão adversário à frente. Assim:
+
+1. f5 Re7.
+
+Se 1... g6, 2. f6+, e chegamos a um final parecido com os anteriores. Se 1... h6, 2. g5.
+
+2. Re5 Rf7 3. g5 Re7.
+
+Se 3... g6, 4. f6; se 3... h6, 4. g6+; em ambos os casos temos um final já visto.
+
+4. h5,
+
+e com g6+ em seguida chegamos ao mesmo final. Se as pretas jogarem 4... g6, então 5. hxg6 hxg6 6. f6+, com o mesmo resultado.
+
+Vistos os casos com todos os peões no mesmo lado, passemos a um caso com peões nos dois lados do tabuleiro.
+
+Exemplo 10 — Aqui a regra geral é agir imediatamente no lado em que você tem mais forças.
+
+[[fen:8/p6p/4k3/8/4K3/8/P5PP/8]]
+
+1. g4.
+
+Em geral, avance o peão que não tem oposição.
+
+1... a5.
+
+As pretas avançam no outro lado, e as brancas decidem se devem frear esse avanço. Aqui as duas coisas ganham, mas em geral o avanço deve ser detido quando o rei adversário está longe.
+
+2. a4 Rf6 3. h4 Re6.
+
+Se 3... Rg6, uma simples contagem mostra que o rei branco vai ao outro lado, ganha o peão de a5 e promove seu peão restante muito antes das pretas.
+
+4. g5 Rf7 5. Rf5 Rg7 6. h5 Rf7.
+
+Se 6... h6, 7. g6: os dois peões passam a se defender sozinhos e o rei branco vai ao outro lado ganhar o peão preto.
+
+7. Re5.
+
+Agora é hora de levar o rei ao outro lado, ganhar o peão preto e promover o peão de a4. Isso é típico de todos os finais desse tipo; o estudante deve trabalhar este e outros casos parecidos que ele mesmo montar.

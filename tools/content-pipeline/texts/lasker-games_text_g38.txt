@@ -1,0 +1,115 @@
+# Rotlewi × Teichmann
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Gambito da Dama Recusado.
+
+▶ 1. d4 d5 2. Cf3 Cf6 3. c4 e6 4. Cc3 Cbd7
+
+[[fen:r1bqkb1r/pppn1ppp/4pn2/3p4/2PP4/2N2N2/PP2PPPP/R1BQKB1R@b8d7]]
+
+▶ 5. Bg5 Be7
+
+[[fen:r1bqk2r/pppnbppp/4pn2/3p2B1/2PP4/2N2N2/PP2PPPP/R2QKB1R@f8e7]]
+
+Capablanca tentou 5... Bb4 contra Ed. Lasker em Nova York, 1915. A continuação foi 5... Bb4 6. e3 c5 7. Bd3 Da5 8. Db3. O lance correto aqui é 8. O-O. Se as pretas ganham o peão com 5... Bb4 6. e3 c5 7. Bd3 Da5 8. O-O Bxc3 9. bxc3 dxc4 10. Bxc4 Dxc3, as brancas obtêm um ataque forte, por exemplo 11. Tc1 Da5 12. Bxf6 gxf6 (se 12... Cxf6, 13. dxc5) 13. d5, com a possível continuação 13... Cb6 14. dxe6 fxe6 15. Dd6, com ataque forte.
+
+▶ 6. e3 O-O 7. Dc2 c5
+
+[[fen:r1bq1rk1/pp1nbppp/4pn2/2pp2B1/2PP4/2N1PN2/PPQ2PPP/R3KB1R]]
+
+As brancas pretendem rocar grande e depois avançar os peões da ala do rei. Embora Rubinstein tenha tido sucesso muitas vezes com essa forma de ataque, ela é criticável: quando os reis rocam em alas opostas, o ataque contra o rei rocado na ala da dama tende a ser mais bem-sucedido.
+
+7... c5 é muito mais forte que ...b6 e ...Bb7, pois então a dama preta não consegue participar do ataque com rapidez suficiente. Como já dito, a rapidez é a primeira consideração do ataque quando os reis rocaram em alas opostas. Um contraponto interessante a esta partida é uma vitória de Rubinstein sobre Teichmann (match, Viena, 1908): 7... b6 8. cxd5 exd5 9. Bd3 Bb7 10. O-O-O c5 11. h4 c4 (a única esperança era abrir a coluna "c") 12. Bf5 Te8 13. Bxf6 13... Cxf6 14. g4 Bd6 15. g5 Ce4 16. h5 De7 17. Tdg1 a6 18. Bxh7+ Rxh7 19. g6+ Rg8 20. Cxe4 dxe4 21. h6 f6 22. hxg7 exf3 23. Th8+ Rxg7 24. Th7+, e as pretas abandonaram alguns lances depois.
+
+▶ 8. O-O-O Da5 9. cxd5
+
+[[fen:r1b2rk1/pp1nbppp/4pn2/q1pP2B1/3P4/2N1PN2/PPQ2PPP/2KR1B1R@c4d5]]
+
+As brancas perdem tempo no centro. Era imperativo prosseguir logo com g4, seguido de Bxf6, g5 e h4.
+
+▶ 9... exd5 10. dxc5 Cxc5 11. Cd4 Be6 12. Rb1
+
+[[fen:r4rk1/pp2bppp/4bn2/q1np2B1/3N4/2N1P3/PPQ2PPP/1K1R1B1R@c1b1]]
+
+Seria arriscado demais deixar rei e dama na coluna "c".
+
+▶ 12... Tac8 13. Bd3 h6
+
+[[fen:2r2rk1/pp2bpp1/4bn1p/q1np2B1/3N4/2NBP3/PPQ2PPP/1K1R3R@h7h6]]
+
+A ameaça era Bxf6 e Bxh7+. Se as brancas tivessem jogado g4 e h4 em vez de fazer trocas no centro, as pretas não poderiam se permitir este lance enfraquecedor. Mas agora as pretas vencem a partida na outra ala antes que as brancas consigam aproveitar a fraqueza criada.
+
+▶ 14. Bxf6 Bxf6 15. Bf5 Tfd8 16. Bxe6 fxe6 17. Dg6
+
+[[fen:2rr2k1/pp4p1/4pbQp/q1np4/3N4/2N1P3/PP3PPP/1K1R3R@c2g6]]
+
+A dama precisa deixar a coluna "c" sem demora, pois ameaça-se ...Ce4. O jogo preto já é superior: com exceção da dama, as brancas não têm peça disponível para atacar o rei adversário.
+
+▶ 17... Td6 18. Tc1 Ta6
+
+[[fen:2r3k1/pp4p1/r3pbQp/q1np4/3N4/2N1P3/PP3PPP/1KR4R@d6a6]]
+
+Agora as brancas precisam de novo se precaver contra ...Ce4, pois o cavalo de c3 é necessário para defender a2.
+
+▶ 19. f3 Td8
+
+[[fen:3r2k1/pp4p1/r3pbQp/q1np4/3N4/2N1PP2/PP4PP/1KR4R@c8d8]]
+
+As pretas pretendem mover o bispo e depois avançar o peão "e" atacando a dama. O objetivo do lance do texto é impedir que as brancas se salvem atacando a torre (Dc2... ou De4).
+
+▶ 20. Tc2 Bxd4
+
+[[fen:3r2k1/pp4p1/r3p1Qp/q1np4/3b4/2N1PP2/PPR3PP/1K5R@f6d4]]
+
+Com esta troca as pretas conseguem expulsar o cavalo com ...d4, mas as brancas têm tempo de proteger melhor o peão "a" com b3. As pretas impediriam isso jogando ...Bg5 em vez do lance do texto, por exemplo 20... Bg5 21. f4 e5 22. Df5 exd4 23. exd4 Bf6 24. dxc5 d4, etc.
+
+▶ 21. exd4 e5 22. Dg4 exd4 23. Dxd4 Ce6 24. De5
+
+[[fen:3r2k1/pp4p1/r3n2p/q2pQ3/8/2N2P2/PPR3PP/1K5R@d4e5]]
+
+24. De5 retarda por um lance o avanço fatal do peão "d".
+
+▶ 24... b5 25. b3 d4 26. Ce4 d3 27. Td2 Cd4 28. Tc1 Cc2
+
+[[fen:3r2k1/p5p1/r6p/qp2Q3/4N3/1P1p1P2/P1nR2PP/1KR5@d4c2]]
+
+▶ 29. Db2 Ca3+ 30. Ra1 Cc2+ 31. Rb1 Ca3+ 32. Ra1 Cc2+
+
+[[fen:3r2k1/p5p1/r6p/qp6/4N3/1P1p1P2/PQnR2PP/K1R5@a3c2]]
+
+▶ 33. Rb1
+
+[[fen:3r2k1/p5p1/r6p/qp6/4N3/1P1p1P2/PQnR2PP/1KR5]]
+
+As pretas não jogam para empatar; só querem ganhar tempo no relógio.
+
+▶ 33... Tc6
+
+[[fen:3r2k1/p5p1/2r4p/qp6/4N3/1P1p1P2/PQnR2PP/1KR5@a6c6]]
+
+A intenção é dobrar as torres e forçar a entrada em c2. ...b4 não seria bom: a torre branca deixaria de ser atacada, e o cavalo poderia atacar o peão "d".
+
+▶ 34. Tcd1 Tcc8
+
+[[fen:2rr2k1/p5p1/7p/qp6/4N3/1P1p1P2/PQnR2PP/1K1R4@c6c8]]
+
+Atenção: no livro, a torre que vai a c8 é a de d8 (34... Tdc8), dobrando as torres na coluna "c"; a partida segue a partir dessa posição. Agora que a torre branca deixou a coluna "c", uma torre bastaria para forçar a entrada em c2, e ...Ca3+ seguido de ...b4 podia ser jogado de imediato, por exemplo 34... Ca3+ 35. Ra1 b4 (impedindo b4), seguido de ...Tc2, com ganho decisivo.
+
+▶ 35. Txd3 Ca3+ 36. Ra1 b4 37. Td7 De5
+
+[[fen:2rr2k1/p2R2p1/7p/4q3/1p2N3/nP3P2/PQ4PP/K2R4@a5e5]]
+
+37... De5!! Se 38. Dxe5, as pretas dão mate em três.
+
+A partida continuou: 38. Td8+ Txd8 39. Txd8+ Rh7 40. Td1 Dxb2+. Curiosamente, não há nada melhor. ...Dc7 só leva à troca de damas e ao mesmo final, que é fácil de ganhar para as pretas, pois a ameaça permanente de mate prende a torre branca à primeira fileira, enquanto o rei preto ameaça capturar todos os peões brancos. Se ...Dc7, as brancas forçam a troca de damas com Dd2, ...Tc2, Dd3, ...Tc1+ e Rb2, com a ameaça de Cf6+ e Dh7#; as pretas teriam então de jogar ...Dc2+... e trocar as damas, como na partida.
+
+41. Rxb2 Tc2+ 42. Ra1 Txg2 43. Th1 g5 44. Cf6+ Rg7 45. Ce4 Rg6 46. Cd6 a5. Temos agora uma posição de zugzwang: se o cavalo branco se move, segue ...Rf5–f4, etc. Por isso as brancas entregam voluntariamente o peão "h".
+
+47. Tc1 Txh2 48. Cc4 Cb5. Agora ameaçam-se ...Cc3 e ...Txa2#.
+
+49. Ce5+ Rg7 50. Cg4 Te2 51. Tc5 Te1+ 52. Rb2 Ca3 53. Tc7+ Rf8 54. Tc1 Te2+ 55. Ra1 Cc2+ 56. Rb1 Ca3+. As pretas de novo parecem apertadas no relógio.
+
+57. Ra1 Cb5 58. Tc5 Te1+ 59. Rb2 Ca3 60. Tc1 Te2+. Agora, passado o 60º lance, as pretas têm tempo de sobra e podem preparar com calma a combinação final.
+
+61. Ra1 Te6 62. Th1 Rg7 63. Tc1 Rg6 64. Tc6 Txc6 65. Ce5+ Rf5 66. Cxc6 h5 67. Cd4+ Re5 68. Ce2 Cc2+ 69. Rb2 Cd4, e as brancas abandonam.

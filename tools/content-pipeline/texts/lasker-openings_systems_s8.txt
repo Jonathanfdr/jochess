@@ -1,0 +1,33 @@
+# Sistemas de abertura (8/10)
+
+mantém a opção de se desenvolver em g5, f4 e até e3. No segundo caso, em que o peão "e" precisa abrir caminho para o bispo do rei, as brancas têm de decidir logo entre Bf4 e Bg5, e só Bf4 merece consideração séria, por causa de
+
+6. Bg5 Be7 7. Bxe7 Cgxe7
+
+o que só ajuda o desenvolvimento preto. As brancas só teriam razão nessa linha se pudessem ganhar um peão com 8. dxc5, mas as pretas o recuperariam e ficariam com o melhor jogo depois de
+
+8... d4 9. Ce4 O-O
+
+seguido de ...Bf5 e ...Da5+. O lance correto nesta variante é, portanto, 6. Bf4, e uma continuação possível seria 6... Cf6 7. e3 Be6 8. Tc1 (ou 8. Bb5, ou 8. Bd3).
+
+Com isso encerramos as variantes de 2. c4 e6 e passamos à resposta 2... c6. A primeira pergunta é: que coluna as pretas poderão usar para as torres? Uma tentativa de liberar a coluna "e" com ...e5 é concebível, mas as brancas podem impedi-la simplesmente com Cf3.
+
+Há outras duas possibilidades: depois de ...e6, ...Cf6 e ...Cbd7, as pretas podem entrar numa linha parecida com o Gambito da Dama Aceito, com ...dxc4 e ...c5; ou podem manter o centro fechado com ...f5 e ...Cf6, com a intenção de jogar ...Ce4 e usar a coluna "f" para ativar a torre via f6. O Diagrama 40 mostra a posição depois de:
+
+3. Cf3 e6 4. e3 f5 5. Ce5 Cf6
+
+[[fen:rnbqkb1r/pp4pp/2p1pn2/3pNp2/2PP4/4P3/PP3PPP/RNBQKB1R]]
+
+As brancas não conseguiriam muito com 6. f4. A disposição mais ou menos simétrica das peças provavelmente levaria ao empate, depois que as pretas preparassem a liberação do bispo preso com ...b6 e ...Bb7. Um plano melhor seria 6. f3, impedindo ...Ce4 e preparando o avanço futuro do peão "e" a e4. Contra 6... Cbd7, as brancas prefeririam 7. Cd3 a trocar os cavalos, pois depois dessa troca não seria muito difícil às pretas pôr o bispo em jogo no lado do rei via d7–e8–h5. Os dois bispos brancos ficariam melhor em b2 e d3.
+
+Esta abertura, o "Stonewall" (muro de pedra), também pode ser jogada pelas brancas, que então ficam com um tempo a mais em relação à variante acima. Mas ela praticamente desapareceu dos torneios modernos, simplesmente porque o bispo da dama é difícil de pôr em jogo.
+
+A variante seguinte lembra o "Stonewall" na formação dos peões centrais. As brancas desenvolvem a ala da dama como as pretas fizeram na abertura do Diagrama 38:
+
+1. d4 d5 2. Cf3 c5 3. e3 Cc6 4. Bd3 Cf6 5. b3 e6 6. Bb2 Bd6 7. Cbd2 cxd4 8. exd4 O-O
+
+[[fen:r1bq1rk1/pp3ppp/2nbpn2/3p4/3P4/1P1B1N2/PBPN1PPP/R2QK2R]]
+
+As brancas podem agora instalar o cavalo em e5 e, depois de rocar, iniciar um violento ataque no lado do rei com f4 e Df3, que poderia seguir com g4, Rh1, Tg1, etc. Chegando-se à posição do Diagrama 41, os recursos pretos contra o perigoso assalto das forças brancas são escassos. Mas as pretas podem reagir antes, não com os lances de desenvolvimento mais simples e óbvios, e sim da seguinte maneira:
+
+Se as brancas jogarem 5. b3 antes de rocar, as pretas trocam os peões e dão xeque com a dama: 5... cxd4 6. exd4 Da5+. Agora as brancas têm a escolha desagradável entre Bd2 e c3. A primeira deve ser ruim, pois contraria o plano de desenvolvimento pretendido com b3. A segunda fecha justamente a diagonal em que o bispo deveria atuar. As brancas podem reabrir a diagonal jogando c4 depois de rocar, e mover o peão "c" duas vezes nem seria realmente uma perda de tempo, já que a dama preta também terá de sair de a5, onde não tem futuro. Mas resta de qualquer modo a desvantagem de as brancas terem sido forçadas a mover o peão "c", quando antes podiam adiar esse avanço para um momento mais oportuno.

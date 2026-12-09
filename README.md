@@ -29,8 +29,8 @@ Todo o conteúdo de estudo já vem no app. Importar material é opcional.
 git add -A
 git commit -m "descrição da mudança"
 git push
-git tag v1.3.0
-git push origin v1.3.0
+git tag v1.4.0
+git push origin v1.4.0
 ```
 
 Pronto. O GitHub Actions ([release.yml](.github/workflows/release.yml)) compila, assina e anexa os APKs
@@ -139,18 +139,28 @@ O texto, os diagramas e os exercícios de *Silman's Complete Endgame Course* e d
 **não estão no app nem no repositório**: são obras protegidas. As explicações e posições dos finais são
 próprias e os exercícios táticos vêm da base aberta do Lichess.
 
-Os dois livros antigos usam notação descritiva (`P-K4`), convertida automaticamente. Das 48 partidas
-numeradas encontradas no livro de Lasker, 5 não puderam ser convertidas (não entraram no app) e 5 vão só
-até o ponto em que a conversão funcionou.
+Os dois livros antigos usam notação descritiva inglesa (`P-K4`). No app, todos os textos deles são
+adaptações condensadas em português, com lances em notação algébrica portuguesa (R, D, T, B, C). Das 48 partidas
+numeradas do livro de Lasker, 43 entram no app. Quando a transcrição do lance a lance para antes do fim, o
+restante vem em texto, com os lances escritos.
 
+
+### Textos revisados em português (1.4.0)
+
+- Todos os textos de *Fundamentos do Xadrez* (Capablanca) e de *Estratégia no Xadrez* (Ed. Lasker) foram
+  traduzidos para o português como adaptação condensada: as seções teóricas, as partidas comentadas e os
+  comentários dos momentos-chave.
+- Nenhuma notação descritiva (`P x P`, `R5`, `Kt-B3`) aparece mais. Lances e variantes estão em notação
+  algébrica com as iniciais em português (R rei, D dama, T torre, B bispo, C cavalo), e cada variante citada
+  foi conferida lance a lance a partir da posição.
+- A tradução automática no aparelho (ML Kit Translate) saiu do app: não é mais necessária e deixava o
+  app maior.
 
 ### Estudo com tabuleiro e tradução (1.3.0)
 
 - Os textos comentados das partidas de Capablanca e de Lasker mostram os lances em notação algébrica, com um
   tabuleiro após cada trecho (último lance destacado) e o botão **Rever a partida no tabuleiro, lance a lance**.
-- Textos em inglês têm o botão **Traduzir para o português**. A tradução usa o ML Kit do Google, roda no aparelho
-  e baixa o modelo (~30 MB) na primeira vez, precisando de internet só então. Depois de aceitar, os próximos
-  textos em inglês são traduzidos sozinhos; “Ver o original” desfaz. É tradução automática: pode ter imprecisões.
+- Textos em inglês tinham o botão **Traduzir para o português** (ML Kit). Removido na 1.4.0.
 - Exercícios: roteiro “Como pensar neste exercício” antes de responder, botão **Rever a lição** nos finais,
   explicação depois (tema, por que cada lance funciona, o que olhar na próxima vez) nos puzzles, e as avaliações
   seguem a ordem material → rei → atividade → estrutura.

@@ -1,0 +1,79 @@
+# 14. O valor relativo do cavalo e do bispo
+
+Antes de tudo, convém dizer que dois cavalos sozinhos não dão mate; mas, em certas condições, conseguem se o adversário tiver um ou mais peões.
+
+[[fen:k7/8/1K1NN3/8/8/8/8/8]]
+
+Exemplo 29 — Aqui as brancas não ganham, embora o rei preto esteja encurralado. Mas na posição seguinte, em que as pretas têm um peão,
+
+[[fen:k7/8/1K1N4/7p/7N/8/8/8]]
+
+as brancas ganham, jogando primeiro ou não:
+
+1. Cg6 h4
+
+As brancas não podem tomar o peão, porque aí seria empate, como já explicado.
+
+2. Ce5 h3 3. Cc6 h2 4. Cb5 h1=D 5. Cc7#
+
+A razão dessa curiosidade é clara: com dois cavalos as brancas só conseguem afogar o rei, a menos que as pretas tenham um peão que possa se mover.
+
+Exemplo 30 — Mesmo com um bispo e um peão a mais, as brancas não ganham esta posição.
+
+[[fen:7k/8/8/6K1/8/3B4/7P/8]]
+
+É a maior fraqueza do bispo: quando o peão da torre promove numa casa de cor diferente da do bispo e o rei adversário está à frente do peão, o bispo não serve para nada. Basta às pretas manter o rei perto do canto.
+
+[[fen:8/8/5Np1/8/8/7p/5K2/7k]]
+
+Exemplo 31 — Aqui as brancas ganham, jogando primeiro ou não. Vejamos a variante mais difícil:
+
+1... Rh2 2. Cg4+ Rh1 3. Rf1 g5 4. Rf2 h2 5. Ce3 g4 6. Cf1 g3+ 7. Cxg3#
+
+Vistos esses casos excepcionais, podemos comparar os méritos do cavalo e do bispo.
+
+Os amadores costumam achar o cavalo mais valioso, sobretudo porque, ao contrário do bispo, ele alcança casas brancas e pretas. Esquecem que, a cada momento, o cavalo só ataca casas de uma cor. Ele também demora muito mais para ir de uma ala à outra. E, como mostra o exemplo seguinte, um bispo pode imobilizar um cavalo — algo que o cavalo não consegue retribuir.
+
+Exemplo 32.
+
+[[img:Fig36.jpg]]
+
+Quanto mais fraco o jogador, mais terrível o cavalo lhe parece; à medida que ele se fortalece, o valor do bispo fica mais evidente e o do cavalo, por comparação, diminui. Nisso, como em muitas outras coisas, os mestres de hoje estão bem à frente dos de gerações anteriores: não faz muito tempo, alguns dos melhores, como Pillsbury e Tchigorin, preferiam cavalos a bispos; hoje quase nenhum mestre discordaria do que foi dito acima.
+
+Exemplo 33 — Este é praticamente o único caso em que o cavalo vale mais que o bispo.
+
+[[fen:4k3/3n4/2p5/1pPp4/pP1P4/P7/8/2B1K3]]
+
+É uma "posição bloqueada", com todos os peões num só lado do tabuleiro. (Se houvesse peões nos dois lados, o cavalo não teria vantagem.) Aqui as pretas têm ótimas chances de ganhar. As brancas têm ainda uma fraqueza a mais: seus peões estão em casas da mesma cor do seu bispo, erro comum. No final, em geral, o correto é ter os peões em casas de cor oposta à do próprio bispo: peões na mesma cor limitam o bispo e diminuem seu valor, já que o valor de uma peça muitas vezes se mede pelo número de casas que ela controla. E, em geral, é preferível manter os peões em casas da mesma cor do bispo adversário, principalmente se forem peões passados apoiados pelo rei. Os princípios podem ser resumidos assim:
+
+Quando o adversário tem um bispo, mantenha seus peões em casas da mesma cor do bispo dele.
+
+Quando você tem um bispo, tendo o adversário um ou não, mantenha seus peões em casas de cor oposta à do seu bispo.
+
+Naturalmente, às vezes é preciso adaptar esses princípios às exigências da posição.
+
+Exemplo 34 — Aqui os peões estão num só lado e não há vantagem em ter cavalo ou bispo. A partida deve terminar empatada.
+
+[[fen:4k3/3n1ppp/8/8/8/8/5PPP/2B1K3]]
+
+Exemplo 35 — Acrescentemos três peões de cada lado, para que haja peões nos dois lados do tabuleiro.
+
+[[fen:4k3/pppn1ppp/8/8/8/8/PPP2PPP/2B1K3]]
+
+Agora é preferível ter o bispo, embora com jogo correto a partida deva empatar. A vantagem do bispo está tanto em controlar, à distância e a partir do centro, os dois lados do tabuleiro quanto em ir rapidamente de um lado ao outro.
+
+[[fen:4k3/pppn1pp1/8/8/8/8/1PP2PPP/2B1K3]]
+
+Exemplo 36 — Aqui ter o bispo é sem dúvida uma vantagem: cada lado tem o mesmo número de peões, mas eles não estão equilibrados. No lado do rei as brancas têm três contra dois; no lado da dama, as pretas têm três contra dois. Ainda assim, com jogo correto, deve ser empate, embora as brancas tenham chances um pouco melhores.
+
+[[fen:4k3/pppn1p2/8/8/8/8/2P2PPP/2B1K3]]
+
+Exemplo 37 — Aqui ter o bispo é uma vantagem clara: há peões nos dois lados e há peões passados (o peão "h" das brancas e o peão "a" das pretas). As pretas teriam enorme dificuldade para empatar, se é que conseguem.
+
+Exemplo 38 — De novo, as pretas teriam grande dificuldade para empatar.
+
+[[fen:4k3/p1pn1p2/8/8/8/8/2P2P1P/2B1K3]]
+
+O estudante deve examinar essas posições com cuidado; espero que os muitos exemplos o ajudem a entender o verdadeiro valor de cada peça. Quanto ao método geral, um professor ou a experiência prática ensinam melhor. Em linhas gerais, nesses finais, como em todos os parecidos, o caminho é: levar o rei ao centro ou em direção aos peões passados (ou aos peões que podem ser atacados) e avançar rapidamente o peão passado, até onde sua segurança permitir.
+
+Dar uma linha fixa de jogo seria tolice. Cada final é diferente e pede um tratamento próprio, conforme o que o adversário pretende. O que conta é calcular visualizando as posições futuras.

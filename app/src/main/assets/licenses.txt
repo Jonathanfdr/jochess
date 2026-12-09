@@ -25,5 +25,4 @@ Kotlin, kotlinx.coroutines, kotlinx.serialization — Apache 2.0.
 AndroidX (Compose, Material 3, Room, WorkManager, Navigation, Lifecycle) — Apache 2.0.
 PdfBox-Android (Tom Roush) e Apache PDFBox — Apache 2.0.
 Google ML Kit Text Recognition — termos do ML Kit (reconhecimento no próprio aparelho).
-Google ML Kit Translate — termos do ML Kit (tradução no próprio aparelho; o modelo de idioma é baixado sob demanda).
 Anthropic Java SDK — MIT. Jackson — Apache 2.0. OkHttp — Apache 2.0.

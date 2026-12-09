@@ -1,0 +1,29 @@
+# 17. Atacando sem a ajuda dos cavalos
+
+[[fen:2kr4/ppp1qp2/4bQ2/8/3P2r1/N1P5/PP4P1/R1B2RK1]]
+
+Exemplo 43 — É a vez das pretas. Com um cavalo e um peão a menos, elas precisam ganhar rápido, se for possível. Jogam:
+
+1... Tdg8 2. Tf2
+
+Se 2. Dxe7, 2... Txg2+ 3. Rh1 Bd5, e o mate vem em poucos lances.
+
+2... Txg2+ 3. Rf1 Bc4+ 4. Cxc4 Tg1#
+
+[[fen:kr2r3/pRp3pp/Q1P5/5R2/Pp1q4/3pp2P/6PK/8]]
+
+Exemplo 44 — O último lance das pretas foi ...e3, para deter o que julgavam ser a ameaça branca, Ta5, a que responderiam Df4+ com xeque perpétuo. Mas as brancas têm um lance mais forte e dão mate em três:
+
+1. Txa7+ Dxa7 2. Ta5, e qualquer lance das pretas é respondido com mate no lance seguinte (a dama branca toma em a7 ou b7).
+
+[[fen:3q1kn1/r5p1/1ppr1pQn/p2ppP2/P3P2R/1BPPB3/1P3PK1/7R]]
+
+Exemplo 45 — As brancas têm uma bela posição, mas é melhor ganharem material, se possível, antes que as pretas consolidem a defesa. Jogam:
+
+1. Txh6 gxh6 2. Bxh6+ Re7
+
+Se 2... Cxh6, 3. Txh6 e as pretas ficam indefesas.
+
+3. Dh7+ Re8 4. Dxg8+ Rd7 5. Dh7+ De7 6. Bf8 Dxh7 7. Txh7+ Re8 8. Txa7, e as pretas abandonam.
+
+Nesses exemplos o ataque foi feito por torres e bispos junto com a dama, sem cavalos. Vejamos agora exemplos em que os cavalos têm papel de destaque no ataque.

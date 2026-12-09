@@ -1,0 +1,79 @@
+# Eduard Lasker × Aljechin
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa dos Três Cavalos.
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Cc3 Bb4 4. Cd5
+
+[[fen:r1bqk1nr/pppp1ppp/2n5/3Np3/1b2P3/5N2/PPPP1PPP/R1BQKB1R@c3d5]]
+
+Desenvolver outra peça com Bb5 ou Bc4 estaria mais de acordo com os princípios.
+
+▶ 4... Be7
+
+[[fen:r1bqk1nr/ppppbppp/2n5/3Np3/4P3/5N2/PPPP1PPP/R1BQKB1R@b4e7]]
+
+Ameaçava-se Cxb4 e Cxe5. Se as pretas jogam ...d6, o bispo tem de recuar do mesmo jeito depois de 5. Bb5. Parece melhor recuar o bispo para e7 do que para c5 ou a5, pois resta a ameaça de uma cravada posterior com Bg5, que poderia ficar séria com o cavalo em d5.
+
+▶ 5. Bc4 Cf6 6. d3 d6 7. Cxe7 Dxe7 8. c3 h6
+
+[[fen:r1b1k2r/ppp1qpp1/2np1n1p/4p3/2B1P3/2PP1N2/PP3PPP/R1BQK2R@h7h6]]
+
+O cavalo de f6 deve apoiar depois o avanço ...d5, e por isso as pretas não querem deixá-lo ser cravado. É uma estratégia correta, já que as brancas trocaram o cavalo da dama, que de c3 impediria ...d5 da maneira habitual.
+
+▶ 9. Be3 O-O 10. Dd2 Be6 11. Bb3
+
+[[fen:r4rk1/ppp1qpp1/2npbn1p/4p3/4P3/1BPPBN2/PP1Q1PPP/R3K2R@c4b3]]
+
+11. Bb3 é o primeiro erro. Devia-se jogar Bb5, para retardar ...d5.
+
+▶ 11... Bxb3 12. axb3 d5
+
+[[fen:r4rk1/ppp1qpp1/2n2n1p/3pp3/4P3/1PPPBN2/1P1Q1PPP/R3K2R]]
+
+▶ 13. exd5
+
+[[fen:r4rk1/ppp1qpp1/2n2n1p/3Pp3/8/1PPPBN2/1P1Q1PPP/R3K2R@e4d5]]
+
+13. exd5 é o segundo erro. Por menos importante que pareça, leva à perda da partida. As brancas não defenderam o peão com Dc2 porque isso provaria que 10. Dd2 foi um lance perdido. Mas abrir mão do centro é um mal muito maior. As pretas agora dominam d4 e f4, o que lhes permite iniciar um ataque sem defesa. A partida mostra de forma conclusiva como é importante manter o centro.
+
+▶ 13... Cxd5 14. O-O f5 15. b4 b6 16. De2
+
+[[fen:r4rk1/p1p1q1p1/1pn4p/3npp2/1P6/2PPBN2/1P2QPPP/R4RK1@d2e2]]
+
+16. De2, para impedir ...e4, que agora seria respondido com dxe4 e Dc4+. Mas, como ...e4 não pode ser impedido para sempre e a dama terá de se mover de qualquer modo, 16. Dc2 seria melhor, pois ali a dama não pode ser incomodada por uma torre.
+
+▶ 16... Dd6 17. b5 Cce7 18. Bd2 Cg6 19. Ta4 Tae8
+
+[[fen:4rrk1/p1p3p1/1p1q2np/1P1npp2/R7/2PP1N2/1P1BQPPP/5RK1@a8e8]]
+
+O jogo preto está belamente desenvolvido, enquanto as brancas não conseguem um esforço combinado. As torres pretas estão especialmente bem colocadas e ameaçam participar do ataque de várias formas. Tudo isso é consequência de as brancas terem perdido o centro.
+
+▶ 20. g3
+
+[[fen:4rrk1/p1p3p1/1p1q2np/1P1npp2/R7/2PP1NP1/1P1BQP1P/5RK1@g2g3]]
+
+Embora impeça ...Cdf4, 20. g3 enfraquece f3, o que é ainda mais grave porque as pretas ameaçam abrir a coluna com ...f4.
+
+▶ 20... Dd7
+
+[[fen:4rrk1/p1pq2p1/1p4np/1P1npp2/R7/2PP1NP1/1P1BQP1P/5RK1@d6d7]]
+
+Se agora as brancas não tomarem o peão, as pretas jogam ...a5!.
+
+▶ 21. Txa7 e4 22. Cd4 exd3 23. Dxd3 Ce5 24. De2 f4
+
+[[fen:4rrk1/R1pq2p1/1p5p/1P1nn3/3N1p2/2P3P1/1P1BQP1P/5RK1@f5f4]]
+
+Todas as linhas de ataque estão agora abertas, e o jogo branco desmorona rapidamente.
+
+▶ 25. Dh5 Cf6 26. Df5 Cf3+ 27. Rh1 Dxf5 28. Cxf5 Cxd2
+
+[[fen:4rrk1/R1p3p1/1p3n1p/1P3N2/5p2/2P3P1/1P1n1P1P/5R1K@f3d2]]
+
+▶ 29. Td1 Cfe4 30. Cxg7 Cxf2+ 31. Rg2 f3+
+
+[[fen:4rrk1/R1p3N1/1p5p/1P6/8/2P2pP1/1P1n1nKP/3R4@f4f3]]
+
+As brancas abandonam.

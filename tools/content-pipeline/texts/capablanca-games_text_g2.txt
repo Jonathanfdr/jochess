@@ -1,0 +1,97 @@
+# A. K. Rubinstein × J. R. Capablanca
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+San Sebastián, 1911
+
+▶ 1. d4 d5 2. Cf3 c5 3. c4 e6 4. cxd5 exd5
+
+[[fen:rnbqkbnr/pp3ppp/8/2pp4/3P4/5N2/PP2PPPP/RNBQKB1R@e6d5]]
+
+▶ 5. Cc3 Cc6 6. g3 Be6
+
+[[fen:r2qkbnr/pp3ppp/2n1b3/2pp4/3P4/2N2NP1/PP2PP1P/R1BQKB1R@c8e6]]
+
+6... Cf6 é o lance normal nesta variante. O sistema branco foi introduzido por Schlechter e aperfeiçoado depois por Rubinstein: visa isolar o peão de d5, contra o qual as peças brancas vão se concentrando aos poucos. Com o lance do texto eu tentava sair dos caminhos conhecidos. Por ser um lance de desenvolvimento, não há objeção pelos princípios gerais, exceto que os cavalos deveriam sair antes dos bispos.
+
+▶ 7. Bg2 Be7 8. O-O Tc8
+
+[[fen:2rqk1nr/pp2bppp/2n1b3/2pp4/3P4/2N2NP1/PP2PPBP/R1BQ1RK1@a8c8]]
+
+Seguindo a ideia de mudar o rumo normal da variante, mas com pouquíssimo sucesso. Em teoria o lance deveria ser incorreto, já que o cavalo do rei preto ainda não saiu. Eu ainda não conhecia o ataque baseado em Cb5 e na troca do bispo de e6. O certo era ...Cf6 ou ...h6, para impedir Bg5 ou Cg5.
+
+▶ 9. dxc5 Bxc5 10. Cg5 Cf6 11. Cxe6 fxe6 12. Bh3 De7
+
+[[fen:2r1k2r/pp2q1pp/2n1pn2/2bp4/8/2N3PB/PP2PP1P/R1BQ1RK1@d8e7]]
+
+▶ 13. Bg5 O-O
+
+[[fen:2r2rk1/pp2q1pp/2n1pn2/2bp2B1/8/2N3PB/PP2PP1P/R2Q1RK1@e8g8]]
+
+Um erro. O lance certo era ...Tcd8, para tirar a torre da diagonal do bispo de h3 e ao mesmo tempo apoiar o peão de d5. Isso mostra, aliás, que as brancas não tinham aproveitado bem os lances fracos de abertura das pretas. Contra o lance do texto as brancas fazem uma combinação muito bonita, que eu tinha visto mas achava que podia refutar.
+
+▶ 14. Bxf6 Dxf6
+
+[[fen:2r2rk1/pp4pp/2n1pq2/2bp4/8/2N3PB/PP2PP1P/R2Q1RK1@e7f6]]
+
+Considerei ...gxf6, que parecia me dar um jogo aceitável, mas achei a combinação branca incorreta e deixei que ela fosse jogada — para meu eterno arrependimento.
+
+▶ 15. Cxd5 Dh6 16. Rg2
+
+[[fen:2r2rk1/pp4pp/2n1p2q/2bN4/8/6PB/PP2PPKP/R2Q1R2@g1g2]]
+
+Este é o lance que eu não tinha considerado. Achava que Rubinstein teria de jogar 16. Bg2, quando eu tinha em mente esta combinação vencedora: 16. Bg2 Ce5 17. Cf4 (se 17. Tc1, 17... Dxc1 18. Dxc1 Bxf2+ ganha) 17... Cg4 18. h3 (se 18. Ch3, 18... Bxf2+ ganha a qualidade) 18... Cxf2 19. Txf2 Bxf2+ 20. Rxf2 g5, e as pretas devem ganhar. É curioso que essa combinação tenha passado despercebida; todos acharam que eu simplesmente não tinha visto o 17º lance, Dc1.
+
+▶ 16... Tcd8
+
+[[fen:3r1rk1/pp4pp/2n1p2q/2bN4/8/6PB/PP2PPKP/R2Q1R2@c8d8]]
+
+Depois do último lance branco, não me restava nada senão aceitar o inevitável.
+
+▶ 17. Dc1 exd5 18. Dxc5 Dd2 19. Db5 Cd4 20. Dd3 Dxd3
+
+[[fen:3r1rk1/pp4pp/8/3p4/3n4/3q2PB/PP2PPKP/R4R2@d2d3]]
+
+▶ 21. exd3 Tfe8 22. Bg4
+
+[[fen:3rr1k1/pp4pp/8/3p4/3n2B1/3P2P1/PP3PKP/R4R2@h3g4]]
+
+Isto dá uma chance às pretas. As brancas deviam jogar 22. Tfe1. Se então 22... Cc2 23. Txe8+ Txe8 24. Tc1 Te2 25. Rf1 Cd4 (se 25... Td2, 26. Be6+ Rf8 27. Bxd5 ganharia) 26. Tc8+ Rf7 27. Tc2 Te7 28. Tc5, e as brancas ganham.
+
+▶ 22... Td6 23. Tfe1 Txe1 24. Txe1 Tb6 25. Te5 Txb2 26. Txd5 Cc6
+
+[[fen:6k1/pp4pp/2n5/3R4/6B1/3P2P1/Pr3PKP/8@d4c6]]
+
+▶ 27. Be6+ Rf8 28. Tf5+ Re8 29. Bf7+ Rd7 30. Bc4 a6
+
+[[fen:8/1p1k2pp/p1n5/5R2/2B5/3P2P1/Pr3PKP/8@a7a6]]
+
+Um lance ruim, que joga fora qualquer chance legítima de empate. Perde um tempo muito importante — na verdade, como mostra o resto da partida, vários tempos. O certo era 30... Rd6. Se então 31. Tb5 Txb5 32. Bxb5 Cd4, seguido de ...b5, as brancas teriam enorme dificuldade para empatar, por causa da posição dominante do cavalo em d4, do peão a mais na ala da dama e da posição incômoda do rei branco. (Verifique por quê.)
+
+▶ 31. Tf7+ Rd6 32. Txg7 b5 33. Bg8 a5 34. Txh7 a4
+
+[[fen:6B1/7R/2nk4/1p6/p7/3P2P1/Pr3PKP/8@a5a4]]
+
+▶ 35. h4 b4 36. Th6+ Rc5 37. Th5+ Rb6 38. Bd5
+
+[[fen:8/8/1kn5/3B3R/pp5P/3P2P1/Pr3PK1/8@g8d5]]
+
+Com estes três últimos lances as brancas dão de novo uma chance às pretas. Antes mesmo do último lance, Bc4 ganharia com relativa facilidade, mas o lance do texto é um erro grosseiro, que, para sorte das brancas, as pretas não aproveitam.
+
+▶ 38... b3
+
+[[fen:8/8/1kn5/3B3R/p6P/1p1P2P1/Pr3PK1/8@b4b3]]
+
+38... Txa2 tornaria praticamente impossível às brancas ganhar, se é que ganham. A melhor continuação branca seria então 39. Bc4 Tc2 40. Tb5+ Rc7 41. Bg8 a3 42. h5 a2 43. Bxa2 Txa2 44. h6, e, se houver vitória, é muito difícil achá-la, pois 44... Ta6! oferece ótimas chances de empate.
+
+▶ 39. axb3 a3 40. Bxc6 Txb3
+
+[[fen:8/8/1kB5/7R/7P/pr1P2P1/5PK1/8@b2b3]]
+
+Se 40... a2, 41. Tb5+ Ra6 42. Tb8.
+
+▶ 41. Bd5 a2 42. Th6+
+
+[[fen:8/8/1k5R/3B4/7P/1r1P2P1/p4PK1/8@h5h6]]
+
+Como final, é uma exibição bem triste para dois mestres. O que salva a partida é a bela combinação de Rubinstein no meio-jogo, começando com 14. Bxf6.

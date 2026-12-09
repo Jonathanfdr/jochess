@@ -1,0 +1,113 @@
+# Rubinstein × Spielmann
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Abertura irregular.
+
+▶ 1. d4 c5
+
+[[fen:rnbqkbnr/pp1ppppp/8/2p5/3P4/8/PPP1PPPP/RNBQKBNR@c7c5]]
+
+Com este lance as pretas procuram fugir dos caminhos batidos da prática de torneio. As brancas podem, à vontade, entrar num pacífico Gambito da Dama com 2. e3 ou numa Defesa Siciliana com 2. e4. É mais comum, porém, jogar 2. d5, que bloqueia um pouco o centro preto. Se 2. dxc5, as pretas recuperam o peão com ...e6 sem nenhuma desvantagem.
+
+▶ 2. d5 d6 3. c4
+
+[[fen:rnbqkbnr/pp2pppp/3p4/2pP4/2P5/8/PP2PPPP/RNBQKBNR@c2c4]]
+
+Combinado com 4. e4, este lance tem valor duvidoso, pois as pretas ganham o controle de d4. É aconselhável manter o peão "c" atrás, conservando a opção de expulsar de d4 uma peça adversária com c3. Além disso, o bispo do rei branco fica emparedado pelo peão de c4.
+
+▶ 3... g6 4. e4 Bg7 5. Bd3 e6
+
+[[fen:rnbqk1nr/pp3pbp/3pp1p1/2pP4/2P1P3/3B4/PP3PPP/RNBQK1NR@e7e6]]
+
+O desenvolvimento do cavalo do rei em f6 não é desejável, pois bloquearia a grande diagonal. De e7, porém, ele controla f5, onde pode ocupar uma posição forte depois da troca de peões no centro, ou então apoiar o avanço do peão "f".
+
+▶ 6. Cc3 Ce7 7. Cge2
+
+[[fen:rnbqk2r/pp2npbp/3pp1p1/2pP4/2P1P3/2NB4/PP2NPPP/R1BQK2R@g1e2]]
+
+7. Cf3 seria um pouco melhor, porque o cavalo da dama preto poderia ir a e5.
+
+▶ 7... exd5 8. exd5 Cd7 9. f4
+
+[[fen:r1bqk2r/pp1nnpbp/3p2p1/2pP4/2P2P2/2NB4/PP2N1PP/R1BQK2R@f2f4]]
+
+9. f4 enfraquece a posição do rei e só se justificaria se houvesse a possibilidade de abrir a coluna para a torre com f5. Mas as pretas controlam f5 com força demais. O lance do texto visa impedir a troca do bispo do rei branco por ...Ce5. Teria sido melhor recuar o bispo para c2.
+
+▶ 9... Cf6 10. Cg3 h5
+
+[[fen:r1bqk2r/pp2npb1/3p1np1/2pP3p/2P2P2/2NB2N1/PP4PP/R1BQK2R]]
+
+10... h5! Agora as brancas não conseguem forçar f5, pois as pretas atacam o cavalo com ...h4. As brancas não podem impedir isso com h4, porque o cavalo preto ocuparia uma posição dominante em g4. O jogo preto é superior: as pretas podem concentrar todas as peças menores na ala do rei, enquanto o bispo da dama branco fica inútil por causa do avanço irrefletido do peão "f".
+
+▶ 11. O-O h4 12. Cge4 Cxe4 13. Bxe4
+
+[[fen:r1bqk2r/pp2npb1/3p2p1/2pP4/2P1BP1p/2N5/PP4PP/R1BQ1RK1@d3e4]]
+
+As brancas precisam retomar com o bispo, para trocar o cavalo preto se ele for a f5. Depois de 13. Cxe4 Bd4+ 14. Rh1 Cf5, o cavalo branco não poderia sair de e4, por causa da ameaça ...Cg3+. Mais cedo ou mais tarde, as pretas obteriam vantagem decisiva forçando a troca do cavalo branco, por exemplo 13. Cxe4 Bd4+ 14. Rh1 Cf5 15. De1 De7 16. Tb1 Bd7 17. b3 O-O-O 18. Bb2 Dxe4 19. Bxe4 Cg3+ 20. Dxg3 hxg3 21. h3 Bxh3 22. gxh3 Txh3+ 23. Rg2 Th2+ 24. Rxg3 Txb2.
+
+▶ 13... Bd4+ 14. Rh1 Cf5 15. Bxf5 Bxf5
+
+[[fen:r2qk2r/pp3p2/3p2p1/2pP1b2/2Pb1P1p/2N5/PP4PP/R1BQ1R1K@c8f5]]
+
+As brancas estão indefesas contra os dois poderosos bispos.
+
+▶ 16. Te1+ Rf8
+
+[[fen:r2q1k1r/pp3p2/3p2p1/2pP1b2/2Pb1P1p/2N5/PP4PP/R1BQR2K@e8f8]]
+
+As pretas abrem mão do roque, o que não é grande perda nas circunstâncias. De todo modo, a torre do rei é necessária na coluna "h", e as pretas, se rocassem, só o fariam do lado da dama.
+
+▶ 17. Df3
+
+[[fen:r2q1k1r/pp3p2/3p2p1/2pP1b2/2Pb1P1p/2N2Q2/PP4PP/R1B1R2K@d1f3]]
+
+Aqui 17. h3 era essencial para impedir o avanço do peão "h". A fraqueza de g3 não seria tão séria na ausência de um cavalo preto. Agora as pretas forçam o avanço do peão "g" branco, e os bispos ficam imediatamente eficazes.
+
+▶ 17... h3 18. g3
+
+[[fen:r2q1k1r/pp3p2/3p2p1/2pP1b2/2Pb1P2/2N2QPp/PP5P/R1B1R2K@g2g3]]
+
+Não 18. g4, por causa de ...Dh4.
+
+▶ 18... Dd7 19. Bd2 Bg4 20. Df1
+
+[[fen:r4k1r/pp1q1p2/3p2p1/2pP4/2Pb1Pb1/2N3Pp/PP1B3P/R3RQ1K@f3f1]]
+
+Se 20. Dd3, as pretas jogam ...Df5, e as brancas não podem trocar as damas por causa de ...Bf3#.
+
+▶ 20... Df5
+
+[[fen:r4k1r/pp3p2/3p2p1/2pP1q2/2Pb1Pb1/2N3Pp/PP1B3P/R3RQ1K@d7f5]]
+
+Ameaçando ...Dc2.
+
+▶ 21. Tac1 Rg7 22. Be3 Bf6
+
+[[fen:r6r/pp3pk1/3p1bp1/2pP1q2/2P2Pb1/2N1B1Pp/PP5P/2R1RQ1K@d4f6]]
+
+As pretas não devem trocar seu valioso bispo.
+
+▶ 23. b3 The8 24. Bf2
+
+[[fen:r3r3/pp3pk1/3p1bp1/2pP1q2/2P2Pb1/1PN3Pp/P4B1P/2R1RQ1K@e3f2]]
+
+Não há resposta à ameaça preta de dobrar as torres na coluna "e". Se 24. Df2, a dama preta entra em d3, as torres se dobram, e o bispo branco não pode ser defendido. Depois do lance do texto, as pretas forçam a troca de suas duas torres pela dama. Em geral isso não é desvantagem, mas, por causa da posição exposta do rei branco, significa uma derrota rápida para as brancas.
+
+▶ 24... Bf3+ 25. Rg1 Bg2 26. Txe8 Bxf1 27. Txa8 Dd3
+
+[[fen:R7/pp3pk1/3p1bp1/2pP4/2P2P2/1PNq2Pp/P4B1P/2R2bK1@f5d3]]
+
+27... Dd3! Se agora 28. Txf1, as pretas jogam ...Df3.
+
+▶ 28. Te8
+
+[[fen:4R3/pp3pk1/3p1bp1/2pP4/2P2P2/1PNq2Pp/P4B1P/2R2bK1@a8e8]]
+
+28. Te8, para jogar Te3 se as pretas jogarem ...Bxc3.
+
+▶ 28... Df3 29. Rxf1 Dh1+ 30. Bg1 Dg2+ 31. Re1 Dxg1+ 32. Rd2 Dxh2+
+
+[[fen:4R3/pp3pk1/3p1bp1/2pP4/2P2P2/1PN3Pp/P2K3q/2R5@g1h2]]
+
+28... Df3! As brancas abandonam, pois o peão "h" promove.

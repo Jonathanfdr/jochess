@@ -1,0 +1,121 @@
+# Teichmann × Rubinstein
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Ruy López (compare com o capítulo de aberturas).
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Bb5 a6 4. Ba4
+
+[[fen:r1bqkbnr/1ppp1ppp/p1n5/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R@b5a4]]
+
+Trocando o bispo, as brancas não conseguiriam provar que ...a6 foi um lance perdido, pois as pretas, retomando com o peão "d", ganham linhas abertas para a dama e o bispo da dama e, além de um desenvolvimento fácil, conservam o par de bispos. Isso compensa uma certa fraqueza no jogo preto: depois de d4 e ...exd4, as brancas têm quatro peões contra três na ala do rei, enquanto seus três peões da ala da dama seguram os quatro pretos, um deles dobrado. Mas essa fraqueza só pesa no final, que está longe demais para fins práticos e pode nem chegar a acontecer. Um exemplo da linha habitual aparece em outra partida desta coletânea.
+
+▶ 4... Cf6 5. O-O Be7 6. Te1 b5 7. Bb3 d6 8. c3
+
+[[fen:r1bqk2r/2p1bppp/p1np1n2/1p2p3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1]]
+
+▶ 8... O-O
+
+[[fen:r1bq1rk1/2p1bppp/p1np1n2/1p2p3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1@e8g8]]
+
+Na opinião de Capablanca, as pretas não deveriam rocar antes que as brancas revelem suas intenções no centro. Faz muita diferença se as brancas levam o peão "d" a d4 ou só a d3.
+
+Se depois de 8... Ca5 9. Bc2 c5 10. d4 as brancas pretendem avançar o peão a d5 assim que as pretas rocarem e então atacar na ala do rei com Cbd2–f1–e3, g4 e Cf5, as pretas devem forçá-las a revelar se vão trocar o peão "d" ou avançá-lo. No segundo caso, as pretas podem dispensar o roque e contra-atacar na ala do rei, por exemplo: 8... Ca5 9. Bc2 c5 10. d4 Dc7 11. h3 Bd7 12. Cbd2 Tc8; se agora 13. d5, então ...h6 seguido de ...g5–g4 dá muitas chances às pretas. Se, ao contrário, 13. dxe5, as pretas já não precisam temer um ataque na ala do rei depois de rocar, pois as torres terão boa oportunidade de operar na coluna "d" aberta. Ainda assim, resta a desvantagem dos peões avançados da ala da dama, que podem ser atacados (a4).
+
+A partida segue outro rumo quando as pretas trocam os peões no centro. A continuação seria 8... Ca5 9. Bc2 c5 10. d4 Dc7 11. h3 Cc6 12. Cbd2 Bd7 13. Cf1 cxd4 14. cxd4 exd4 15. Bg5 Db6. É difícil dizer quem está melhor: as pretas têm um peão a mais, mas as brancas têm a iniciativa.
+
+Se, depois de 8... O-O, as brancas jogam 9. d4 de imediato, as pretas têm este ataque interessante: 9. d4 Bg4 10. Be3 Cxe4 11. Bd5 Dd7 12. Bxe4 d5 13. Bc2 e4 14. h3 Bh5 15. Ce5 Bxd1 16. Cxd7 Bxc2 17. Cxf8 Txf8. As brancas não conseguem aproveitar as torres, pois não há coluna aberta, enquanto as pretas ameaçam iniciar um ataque forte com ...f5.
+
+Alekhine analisou uma variante desta linha que, segundo ele, acaba favorecendo as brancas: 9. d4 Bg4 10. Be3 Cxe4 11. Bd5 Dd7 12. dxe5 Cg5 13. Bxg5 Bxg5 14. h3 Bxf3 15. Dxf3 Cxe5 16. Txe5 dxe5 17. Bxa8 Bc1 18. Ca3 Dd2. Duvido que as brancas consigam vencer essa partida.
+
+▶ 9. d3
+
+[[fen:r1bq1rk1/2p1bppp/p1np1n2/1p2p3/4P3/1BPP1N2/PP3PPP/RNBQR1K1@d2d3]]
+
+Nesta continuação menos agressiva, em que nada se tenta de imediato contra o centro preto, as brancas preparam aos poucos um ataque na ala do rei, como nesta partida, com Cd2–f1–g3. Mas as pretas devem ganhar tempo para operar no centro.
+
+▶ 9... Ca5 10. Bc2 c5 11. Cbd2 Cc6 12. a4
+
+[[fen:r1bq1rk1/4bppp/p1np1n2/1pp1p3/P3P3/2PP1N2/1PBN1PPP/R1BQR1K1@a2a4]]
+
+Em muitas variantes da Ruy López este avanço é sempre bom quando as pretas não podem evitar a troca do peão, pois a torre da dama branca, que só entra em jogo com dificuldade, pode ser trocada ou ficar com a coluna "a". De qualquer modo, o peão "b" preto fica fraco no final. Se, como nesta partida, as pretas podem jogar ...b4, então a4 é inútil e até duvidoso, pois o próprio peão "a" pode ficar fraco no final.
+
+▶ 12... Bb7
+
+[[fen:r2q1rk1/1b2bppp/p1np1n2/1pp1p3/P3P3/2PP1N2/1PBN1PPP/R1BQR1K1@c8b7]]
+
+Este lance custa a partida. Na Ruy López, o bispo quase sempre é necessário na diagonal c8–h3, para impedir um cavalo de se instalar em f5, de onde só poderia ser expulso com ...g6 — algo muito indesejável. A continuação correta seria ...b4, ...Be6, ...Dc7 e ...d5, conquistando a coluna "d".
+
+▶ 13. Cf1 Dc7 14. Cg3 g6
+
+[[fen:r4rk1/1bq1bp1p/p1np1np1/1pp1p3/P3P3/2PP1NN1/1PB2PPP/R1BQR1K1]]
+
+Aqui está a fraqueza. As brancas primeiro se precavêm contra ...d5 e depois iniciam um ataque cortante na ala do rei.
+
+▶ 15. Bg5 Tad8
+
+[[fen:3r1rk1/1bq1bp1p/p1np1np1/1pp1p1B1/P3P3/2PP1NN1/1PB2PPP/R2QR1K1@a8d8]]
+
+15... d5 de imediato não é viável, por causa de Bxf6.
+
+▶ 16. axb5 axb5 17. Dc1
+
+[[fen:3r1rk1/1bq1bp1p/2np1np1/1pp1p1B1/4P3/2PP1NN1/1PB2PPP/R1Q1R1K1@d1c1]]
+
+Isto tira a dama da coluna "d", que as pretas poderiam agora garantir com ...d5, seguido de ...dxe4.
+
+▶ 17... Tfe8
+
+[[fen:3rr1k1/1bq1bp1p/2np1np1/1pp1p1B1/4P3/2PP1NN1/1PB2PPP/R1Q1R1K1@f8e8]]
+
+A continuação correta é a indicada na nota anterior.
+
+▶ 18. h3
+
+[[fen:3rr1k1/1bq1bp1p/2np1np1/1pp1p1B1/4P3/2PP1NNP/1PB2PP1/R1Q1R1K1@h2h3]]
+
+As brancas agora têm todo o tempo para preparar o avanço do peão "f".
+
+▶ 18... Ta8 19. Txa8 Txa8 20. Ch2 Bc8 21. f4 Ce8 22. f5 Bxg5
+
+[[fen:r1b1n1k1/2q2p1p/2np2p1/1pp1pPb1/4P3/2PP2NP/1PB3PN/2Q1R1K1@e7g5]]
+
+▶ 23. Dxg5 De7
+
+[[fen:r1b1n1k1/4qp1p/2np2p1/1pp1pPQ1/4P3/2PP2NP/1PB3PN/4R1K1@c7e7]]
+
+As pretas buscam salvação nas trocas, que as brancas naturalmente evitam, com boas perspectivas de concluir o ataque. Suas peças estão concentradas na ala do rei, enquanto as forças pretas estão dispersas e não conseguem voltar a tempo para a defesa. Além disso, a fraqueza de f6 e h6 provavelmente será fatal, já que o bispo das casas escuras preto foi trocado.
+
+▶ 24. Dh6 Df8 25. Dc1 Dg7 26. Tf1 g5
+
+[[fen:r1b1n1k1/5pqp/2np4/1pp1pPp1/4P3/2PP2NP/1PB3PN/2Q2RK1@g6g5]]
+
+As brancas ameaçavam Cg4, com fxg6 e Ch6+.
+
+▶ 27. Cg4 Cf6 28. Cxf6+ Dxf6
+
+[[fen:r1b3k1/5p1p/2np1q2/1pp1pPp1/4P3/2PP2NP/1PB3P1/2Q2RK1@g7f6]]
+
+Um dos cavalos atacantes foi eliminado. Mas resta outro, que força a entrada em f6 e g6.
+
+▶ 29. h4
+
+[[fen:r1b3k1/5p1p/2np1q2/1pp1pPp1/4P2P/2PP2N1/1PB3P1/2Q2RK1@h3h4]]
+
+29. h4, para abrir à dama branca o acesso a h6. Se as pretas tomam, segue 29... gxh4 30. Ch5 Dd8 31. Dh6 Df8 32. Cf6+, um exemplo instrutivo da fraqueza criada por ...g6.
+
+▶ 29... h6 30. Ch5 Dd8 31. f6
+
+[[fen:r1bq2k1/5p2/2np1P1p/1pp1p1pN/4P2P/2PP4/1PB3P1/2Q2RK1@f5f6]]
+
+Tudo isto é fácil de entender.
+
+▶ 31... Rh7 32. hxg5 Bg4 33. Cg7 Rg6 34. Bd1 Dd7 35. Cf5 Bxf5
+
+[[fen:r7/3q1p2/2np1Pkp/1pp1pbP1/4P3/2PP4/1P4P1/2QB1RK1@g4f5]]
+
+▶ 36. exf5+
+
+[[fen:r7/3q1p2/2np1Pkp/1pp1pPP1/8/2PP4/1P4P1/2QB1RK1@e4f5]]
+
+As pretas abandonam. A conclusão poderia ser 36... Rh7 37. Bh5 hxg5 38. Dxg5 Tg8 39. Bg6+ fxg6 40. Dh4#.

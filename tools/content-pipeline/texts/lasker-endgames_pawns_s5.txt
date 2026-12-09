@@ -1,0 +1,37 @@
+# Finais de peões e mistos (5/8)
+
+1. g6 fxg6 2. h6, e depois f6, etc.; ou 1... hxg6 2. f6, com h6, etc. Na partida Ed. Lasker × Moll (campeonato de Berlim, 1904), de onde vem a posição, as pretas jogaram 1... h6 para obter a formação mencionada acima, e as brancas abandonaram depois de 2. f4? f6 3. g5 Rd4. Havia, porém, uma bela vitória depois de 1... h6: 2. f6 gxf6 3. f4 Rd4 4. g5 fxg5 5. fxg5 Re5 6. gxh6 Rf6 7. Rc2, e as pretas estão perdidas, porque o próprio peão de f7 obstrui essa casa e o rei terá de abandonar g7, depois do que o peão branco promove.
+
+Essa combinação, porém, é apenas uma exceção interessante à regra de que posições assim geralmente são ganhas por quem tem o peão passado. Neste caso, as pretas poderiam ter garantido a posição montando antes a formação ideal f6, g7 e h6, antes que os peões brancos avançassem tanto. Na posição do Diagrama 66, as pretas ainda poderiam vencer com 1... f6: depois de 2. h6 gxh6 3. f4 Rd5, o rei preto tem tempo de alcançar o peão passado que surge na coluna "f".
+
+Para concluir o estudo dos finais de peões com número igual de peões, vejamos o Diagrama 67,
+
+[[fen:8/8/8/k1p5/2P1K2p/7P/8/8]]
+
+que ilustra uma posição curiosa que aparece de vez em quando na prática. Quem tiver a vez vence tomando a oposição a distância. As brancas, portanto, devem jogar 1. Re5; 1. Rd5 perderia, porque as pretas jogariam ...Rb4, protegendo o próprio peão e atacando o branco, cuja proteção as brancas teriam de abandonar no lance seguinte. Do mesmo modo, as pretas com a vez não podem jogar ...Rb4, porque as brancas ganham o peão com Rd5. Depois de 1. Re5 as pretas não evitam a derrota, por exemplo: 1... Ra6 2. Rd5 Rb6 3. Rd6, e assim por diante. As pretas com a vez venceriam da mesma forma com 1... Ra4.
+
+Falta considerar finais em que o resultado é empate apesar da maioria de peões, ou em que só se vence sacrificando o peão extra.
+
+O Diagrama 68 mostra este último caso. Aqui as brancas só vencem assim: 1. b4+ axb4+ 2. Rb3, qualquer lance, 3. Rxb4, e vencem. Qualquer outro caminho permitiria
+
+[[fen:8/8/8/p1k3p1/P5P1/1PK5/8/8]]
+
+às pretas tomar a oposição e forçar o empate, por exemplo: 1. Rc2 Rc6! 2. Rd3 Rd5, etc.
+
+(Não 1. Rc2 Rb4? 2. Rb2 Rc5 3. Rc3, etc., como no Diagrama 57.)
+
+[[fen:8/8/4kp2/8/5PP1/4K3/8/8]]
+
+Um contraponto a essa posição está no Diagrama 69, um dos poucos casos em que um peão a mais não garante a vitória. À primeira vista parece que as brancas venceriam simplesmente tomando a oposição com 1. Re4, seguindo 1... Re7 2. Rd5 Rd7 3. f5 Re7 4. Rc6, etc. Mas as pretas responderiam 1... f5+!, e depois de 2. gxf5+ Rf6, seguido de ...Rxf5, garantem o empate.
+
+Chegamos agora aos finais em que, além dos peões, há peças no tabuleiro.
+
+Como meu objetivo é dar exemplos típicos, vou me limitar a posições com uma só peça além do rei. A maioria dos finais com várias peças pode ser reduzida a isso.
+
+Em quase todos os finais com peças, as manobras de oposição dos finais de peões não funcionam, pois a vantagem da oposição consiste em obrigar o adversário a mover o rei, e com peças no tabuleiro essas posições de "lance forçado" (zugzwang) são raras. Mas a solidez da estrutura de peões tem a mesma importância que nos finais de peões, assim como é essencial que o rei domine o maior número possível de casas. Um terceiro fator, muito importante, é de novo a mobilidade das peças.
+
+Um bom exemplo é o Diagrama 70, da partida Post × Leonhardt (Torneio Jubilar de Berlim, 1907).
+
+[[fen:8/8/p2k2bp/Pp1p1p2/1P1K1P2/3BP2P/8/8]]
+
+A estrutura de peões preta é mais fraca: os peões brancos estão em casas escuras e não podem ser atacados pelo bispo preto, enquanto as pretas têm dois peões isolados em casas claras. Além disso, o bispo preto tem menos mobilidade que o branco e, por fim, o rei preto está preso a d6 para impedir a entrada do rei branco em c5 ou e5. Essas desvantagens decidem. 1... Bh7 2. h4 Bg6 3. Bc2 h5 (depois de ...Bh7, as brancas dominariam a casa g6 com h5) 4. Bd3 Bh7 5. Bf1, e as pretas abandonam: as brancas ameaçam instalar o bispo em f3, atacando ao mesmo tempo os peões de d5 e h5, e o bispo preto é forçado a ocupar a única casa de onde cobre os dois, f7. Como terá de abandoná-la no lance seguinte, as pretas perdem um peão e a partida.

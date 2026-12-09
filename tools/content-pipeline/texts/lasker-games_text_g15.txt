@@ -1,0 +1,93 @@
+# Aljechin × Niemzowitsch
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Ruy López (compare com o capítulo de aberturas).
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Bb5 a6 4. Ba4 Cf6
+
+[[fen:r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R@g8f6]]
+
+▶ 5. O-O Cxe4 6. d4 b5 7. Bb3 d5 8. dxe5 Be6
+
+[[fen:r2qkb1r/2p2ppp/p1n1b3/1p1pP3/4n3/1B3N2/PPP2PPP/RNBQ1RK1@c8e6]]
+
+▶ 9. c3 Be7 10. Te1
+
+[[fen:r2qk2r/2p1bppp/p1n1b3/1p1pP3/4n3/1BP2N2/PP3PPP/RNBQR1K1]]
+
+Esta é uma das posições mais importantes da Ruy López. As pretas têm melhor desenvolvimento, mas o centro delas é menos seguro. As brancas têm um peão firme no centro (e5), enquanto as pretas têm ali um cavalo que logo será expulso. A casa d4, base do centro branco, está inteiramente nas mãos das brancas, enquanto o peão preto de d5 sofre pressão constante das peças brancas. Por fim, o cavalo de c6 está mal colocado: obstrui o peão "c" e o impede de se alinhar aos demais. Em Petrogrado, 1909, Lasker tentou esta defesa nova: ...Cc5 seguido de ...Bg4, devolvendo os tempos ganhos para aliviar a pressão sobre d5 e, por fim, trocar esse peão. Acrescento que, depois de 10... O-O, 11. Cbd2 é certamente melhor que o habitual Cd4, pois a ala da dama deve ser desenvolvida antes de se empreender um ataque (se 10... O-O 11. Cbd2 Dd7 12. Cxe4 dxe4 13. Txe4). Por muito tempo pensou-se que, depois de Cd4, as pretas tinham de trocar os cavalos, o que permite às brancas deixar o peão de c7 "atrasado" com Be3, pois as pretas antes precisam jogar ...h6 para proteger o cavalo contra a ameaça f3 e h4. Mas uma novidade sensacional, que refuta o lance de cavalo, surgiu em Breslau, 1912. É este sacrifício: 10... O-O 11. Cd4 Cxe5 12. f3 Bd6 13. fxe4 Bg4 14. Dd2 Dh4, com ataque esmagador.
+
+▶ 10... Cc5 11. Bc2 Bg4 12. Cbd2 O-O 13. Cb3 Ce4
+
+[[fen:r2q1rk1/2p1bppp/p1n5/1p1pP3/4n1b1/1NP2N2/PPB2PPP/R1BQR1K1@c5e4]]
+
+Aqui Lasker jogou ...Ce6 contra Janowski (Paris, 1912), mas o lance se mostrou inferior, pois 14. Dd3 desorganiza à força a ala do rei preta.
+
+O lance do texto não é realmente um sacrifício de peão. Depois de 14. Bxe4 dxe4 15. Dxd8 Taxd8 16. Cfd4 Cxd4 17. Cxd4 Td5, as brancas não podem jogar 18. Txe4, por causa de 18. Txe4 c5 19. Cc2 Bf5, ou 18. Txe4 c5 19. Cf3 Td1+ 20. Ce1 Bf5 21. Te2 Bd3 22. Te3 Bg5.
+
+▶ 14. Bf4 f5 15. exf6 Cxf6 16. Dd3 Ce4
+
+[[fen:r2q1rk1/2p1b1pp/p1n5/1p1p4/4nBb1/1NPQ1N2/PPB2PPP/R3R1K1@f6e4]]
+
+16... Ce4? Isto perde o peão de c7 e enfraquece d5. As pretas poderiam tentar 16... Bxf3 17. Dxf3 Bd6; depois seria possível apoiar d5 com ...c6, afastando o cavalo. Se as pretas quisessem conservar o par de bispos, poderiam até arriscar ...g6; depois de 17. Bh6 Tf7, o bispo poderia ser expulso de novo pelo cavalo (...Cg5... ou de g4). A coluna aberta oferecia alguma compensação e chances de contra-ataque.
+
+▶ 17. Bxc7 Dd7
+
+[[fen:r4rk1/2Bqb1pp/p1n5/1p1p4/4n1b1/1NPQ1N2/PPB2PPP/R3R1K1@d8d7]]
+
+Não ...Dxc7, por causa de Dxh7+.
+
+▶ 18. Ce5 Cxe5 19. Bxe5 Bh4
+
+[[fen:r4rk1/3q2pp/p7/1p1pB3/4n1bb/1NPQ4/PPB2PPP/R3R1K1@e7h4]]
+
+Tomar em f2 seria ruim: 19... Txf2 20. Txe4 Bf5 21. Dg3.
+
+▶ 20. Bg3 Bxg3 21. hxg3 Bf5
+
+[[fen:r4rk1/3q2pp/p7/1p1p1b2/4n3/1NPQ2P1/PPB2PP1/R3R1K1@g4f5]]
+
+Agora ...Txf2! era viável, com jogo igual: 21... Txf2 22. Txe4 Bf5 23. Rxf2 Bxe4 — qualquer lance da dama é respondido com ...Dc5+ (ou ...Df5+), seguido de ...Bxc2. Depois de perder esta chance, as pretas logo perdem a partida.
+
+▶ 22. Dd4 Tfd8 23. Tad1 Dc7 24. Cd2 Cxf2
+
+[[fen:r2r2k1/2q3pp/p7/1p1p1b2/3Q4/2P3P1/PPBN1nP1/3RR1K1@e4f2]]
+
+Uma última tentativa desesperada. As pretas obtêm torre e peão contra duas peças menores, mas não têm tempo de iniciar um ataque com as torres. O mais sensato era entregar o peão buscando trocar as peças menores, pois um final de dama e torres costuma terminar empatado. No lugar do lance do texto, as pretas não podiam tomar o peão de g3... com o cavalo, por causa de 25. Bb3!.
+
+▶ 25. Bxf5 Cxd1 26. Txd1 Dxg3 27. Be6+ Rh8 28. Bxd5 Tac8
+
+[[fen:2rr3k/6pp/p7/1p1B4/3Q4/2P3q1/PP1N2P1/3R2K1@a8c8]]
+
+▶ 29. Ce4 Dh4 30. b3 Tc6
+
+[[fen:3r3k/6pp/p1r5/1p1B4/3QN2q/1PP5/P5P1/3R2K1@c8c6]]
+
+As brancas obtêm agora um peão passado e uma vitória rápida.
+
+▶ 31. Df2 Dh5 32. Df3 Dxf3 33. gxf3 g6 34. Td2 Tb6
+
+[[fen:3r3k/7p/pr4p1/1p1B4/4N3/1PP2P2/P2R4/6K1@c6b6]]
+
+▶ 35. c4 bxc4 36. bxc4 Tb1+ 37. Rf2 a5 38. c5 Tc1
+
+[[fen:3r3k/7p/6p1/p1PB4/4N3/5P2/P2R1K2/2r5@b1c1]]
+
+▶ 39. c6 Rg7 40. Bc4 Txc4 41. Txd8 Txc6 42. Td7+ Rh6
+
+[[fen:8/3R3p/2r3pk/p7/4N3/5P2/P4K2/8@g7h6]]
+
+40. Bc4! decide.
+
+▶ 43. Rg3 Tc4 44. Cf2 Rg5
+
+[[fen:8/3R3p/6p1/p5k1/2r5/5PK1/P4N2/8@h6g5]]
+
+Ameaçava-se mate: Cg4+, ...Rh5, Td5+, ...g5, Td6 e Th6# (e, se ...Txg4, fxg4#).
+
+▶ 45. Td5+ Rf6 46. Txa5
+
+[[fen:8/7p/5kp1/R7/2r5/5PK1/P4N2/8@d5a5]]
+
+As pretas abandonam.

@@ -1,0 +1,105 @@
+# Teichmann × Amateurs in consultation
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa dos Dois Cavalos.
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. Bc4 Cf6 4. O-O
+
+[[fen:r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQ1RK1]]
+
+A ideia deste sacrifício de peão é abrir a coluna "e" para a torre. Veremos que, com jogo correto, as pretas conseguem rocar bem a tempo, e as brancas, embora recuperem o peão, não ficam com vantagem posicional. A abertura é raramente jogada pelos mestres modernos.
+
+Em vez do lance do texto, as brancas dificilmente podem defender o peão de e4 com Cc3, pois as pretas simplesmente tomam o peão e recuperam a peça com ...d5, com posição satisfatória: 4. Cc3 Cxe4 5. Cxe4 d5. É ainda melhor para as pretas se as brancas responderem a 4... Cxe4 com o xeque em f7: 4. Cc3 Cxe4 5. Bxf7+ Rxf7 6. Cxe4 d5 7. Ceg5+ Rg8. A captura do peão "e" branco é muito mais importante que a do peão "f" preto, sobretudo porque o bispo branco, que poderia ser perigoso na diagonal a2–g8, foi trocado. As pretas continuam com ...h6, ...Rh7 e ...Tf8, e têm linhas abertas para torres e bispos.
+
+▶ 4... Cxe4
+
+[[fen:r1bqkb1r/pppp1ppp/2n5/4p3/2B1n3/5N2/PPPP1PPP/RNBQ1RK1@f6e4]]
+
+As pretas podem, claro, desenvolver o bispo em c5. Então terão de aceitar o ataque Max Lange (5. d4 exd4) ou jogar ...Bxd4, entregando o útil bispo, e nesse caso perdem o peão ganho: 4... Bc5 5. d4 Bxd4 6. Cxd4 Cxd4 7. f4 d6 8. fxe5 dxe5 9. Bg5, e por fim Df3.
+
+▶ 5. d4
+
+[[fen:r1bqkb1r/pppp1ppp/2n5/4p3/2BPn3/5N2/PPP2PPP/RNBQ1RK1@d2d4]]
+
+5. Te1 de imediato não levaria a nada.
+
+▶ 5... exd4 6. Te1 d5 7. Bxd5 Dxd5 8. Cc3
+
+[[fen:r1b1kb1r/ppp2ppp/2n5/3q4/3pn3/2N2N2/PPP2PPP/R1BQR1K1]]
+
+7. Bxd5! Este ataque foi analisado extensamente por Steinitz. A única casa em que a dama não pode ser atacada de imediato pelas peças menores é d8. Depois de 8... Dd8, as pretas obtêm jogo bastante satisfatório: 8... Dd8 9. Txe4+ Be7 10. Cxd4 f5. Este é o lance de Pillsbury, que pretende deslocar a torre; as pretas ficam com linhas abertas para os dois bispos, em compensação pela estrutura de peões quebrada. 11. Tf4 O-O 12. Cxc6 Dxd1+ 13. Cxd1 bxc6. Agora não é fácil encontrar um plano razoável para as brancas, pois as pretas ameaçam apertar o jogo branco com ...Bd6 e ...f4. Por isso as brancas precisam se precaver com Tc4 e Bf4. Se as pretas ainda jogarem ...Bd6, segue Bf4, com a intenção de trocar os bispos e provocar ...c5, criando novas fraquezas.
+
+▶ 8... Dh5 9. Cxe4 Be7 10. Bg5 Be6 11. Bxe7 Cxe7 12. Cg3 Dh6
+
+[[fen:r3k2r/ppp1nppp/4b2q/8/3p4/5NN1/PPP2PPP/R2QR1K1@h5h6]]
+
+▶ 13. Dxd4 O-O 14. Tad1
+
+[[fen:r4rk1/ppp1nppp/4b2q/8/3Q4/5NN1/PPP2PPP/3RR1K1@a1d1]]
+
+Agora as brancas estão à frente no desenvolvimento, com as duas torres em jogo e a dama mais bem colocada. Nem esta pode ser atacada com ...Td8, pois as brancas simplesmente jogariam Dxd8. Quando a dama for expulsa pelo cavalo preto, as brancas trocam o cavalo e devolvem a dama à mesma posição dominante, acabando por desarticular os peões pretos da ala da dama.
+
+▶ 14... Cc6 15. Da4 Tad8 16. Cd4 Cxd4 17. Txd4 Txd4 18. Dxd4 b6
+
+[[fen:5rk1/p1p2ppp/1p2b2q/8/3Q4/6N1/PPP2PPP/4R1K1@b7b6]]
+
+▶ 19. De5 c5
+
+[[fen:5rk1/p4ppp/1p2b2q/2p1Q3/8/6N1/PPP2PPP/4R1K1@c7c5]]
+
+É instrutivo ver como esta fraqueza mínima, criada pelo avanço dos peões pretos, coloca as pretas em apuros. Um cavalo branco vai se instalar em d6, que já não é guardada pelo peão "c" preto, e paralisa todo o jogo preto. Outro fator da superioridade branca é a posse da coluna "e". A torre preta não pode se mover enquanto o rei não ganhar uma "janela" com um lance de peão — e, como vimos, esse lance muitas vezes abre caminho para as peças adversárias.
+
+▶ 20. f4 Bc8
+
+[[fen:2b2rk1/p4ppp/1p5q/2p1Q3/5P2/6N1/PPP3PP/4R1K1@e6c8]]
+
+Não ...Bxa2, claro, por causa de b3 e Db2. O bispo, que não pode ficar em e6, vai para b7, para que a ameaça de mate depois de ...Dc6 também prenda uma peça branca.
+
+▶ 21. f5 Bb7 22. De7 Dc6 23. Te2 f6
+
+[[fen:5rk1/pb2Q1pp/1pq2p2/2p2P2/8/6N1/PPP1R1PP/6K1@f7f6]]
+
+Obrigatório, pois do contrário f6 forçaria o avanço do peão "g", o que seria fatal de qualquer modo. Depois de ...g6, as brancas cobririam o peão "f" e levariam a dama a h6. Por outro lado, depois de ...gxf6 vem Ch5–f6, e as pretas caem numa rede de mate.
+
+▶ 24. Ce4 Dd5 25. Cd6 Bc6
+
+[[fen:5rk1/p3Q1pp/1pbN1p2/2pq1P2/8/8/PPP1R1PP/6K1@b7c6]]
+
+A ameaça era Dxf8+ e Te8#.
+
+▶ 26. h3
+
+[[fen:5rk1/p3Q1pp/1pbN1p2/2pq1P2/8/7P/PPP1R1P1/6K1@h2h3]]
+
+Para retirar o rei para h2 em caso de ...Dd1+. De certo modo, h3 cria uma fraqueza, pois a casa g3 fica sem defesa, mas as pretas não têm peças para explorá-la: a torre não pode se mover, e o bispo anda nas casas brancas. Se as pretas tivessem um bispo de casas escuras, o lance seria muito duvidoso, pois por g3 as pretas poderiam invadir.
+
+▶ 26... c4
+
+[[fen:5rk1/p3Q1pp/1pbN1p2/3q1P2/2p5/7P/PPP1R1P1/6K1@c5c4]]
+
+A ameaça branca era expulsar a dama preta com c4 e dar mate em cinco lances, começando com De6+.
+
+▶ 27. c3 h6
+
+[[fen:5rk1/p3Q1p1/1pbN1p1p/3q1P2/2p5/2P4P/PP2R1P1/6K1]]
+
+Isto elimina a perda da dama pelo mate ameaçado, mas cria uma fraqueza em g6, que as brancas exploram de forma grandiosa: decidem levar o próprio rei a g6, ameaçando mate em g7. Apesar de várias incursões da dama preta, esse curioso recurso é coroado de sucesso. A fraqueza criada por ...h6 não poderia ser demonstrada de modo mais drástico.
+
+▶ 28. Rh2 b5 29. Rg3 a5 30. Rh4 g6
+
+[[fen:5rk1/4Q3/2bN1ppp/pp1q1P2/2p4K/2P4P/PP2R1P1/8@g7g6]]
+
+Se as brancas jogassem 31. fxg6 agora, as pretas dariam mate um lance antes (31. fxg6 Dg5#). Naturalmente, as brancas primeiro aparam a ameaça, e as pretas ficam indefesas.
+
+▶ 31. Te3 Dxg2 32. Tg3 Df2
+
+[[fen:5rk1/4Q3/2bN1ppp/pp3P2/2p4K/2P3RP/PP3q2/8@g2f2]]
+
+Depois de ...g5+, as brancas não poderiam jogar Rg4, por causa de um bonito mate do bispo; iriam com o rei para h5 e g6.
+
+▶ 33. fxg6 Df4+ 34. Tg4 Df2+ 35. Rh5
+
+[[fen:5rk1/4Q3/2bN1pPp/pp5K/2p3R1/2P4P/PP3q2/8@h4h5]]
+
+As pretas abandonam. Uma partida instrutiva, que mostra como a posição superior das peças pode levar indiretamente à vitória: reduzindo pouco a pouco as peças adversárias à impotência e obrigando o adversário a mover peões, o que abre oportunidades para uma invasão decisiva.

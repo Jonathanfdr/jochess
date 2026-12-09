@@ -1,0 +1,15 @@
+# 9. Um princípio fundamental
+
+[[fen:8/p5p1/7p/6k1/8/7K/PP5P/8]]
+
+Nesta posição as brancas empatam jogando 1. b4, seguindo a regra geral para esses casos: avançar o peão que não tem oposição. Mas suponha que as brancas, por não conhecerem esse princípio ou por não perceberem o valor de aplicá-lo aqui, joguem 1. a4. Então as pretas ganham com 1... a5, aplicando um dos princípios fundamentais da alta estratégia do xadrez:
+
+uma unidade que segura duas.
+
+Aqui um único peão preto segura dois peões brancos. O estudante deve dar muita atenção a esse princípio: ele se aplica de muitas formas e é uma das principais armas de um mestre.
+
+Exemplo 22 — A prova está na variante principal:
+
+1. a4 a5 2. Rg2 Rf4 (o melhor; descubra por quê) 3. b4 axb4 (o melhor) 4. a5 b3 5. a6 b2 6. a7 b1=D 7. a8=D De4+ 8. Dxe4+ Rxe4
+
+Chegamos a uma posição ganha pelas pretas, que é um dos finais clássicos de rei e peões. Vou explicar a ideia que o guia, para quem ainda não o conhece.

@@ -1,0 +1,39 @@
+# Finais de peões e mistos (8/8)
+
+Com a vez, as pretas empatariam com 1... Td2+ 2. Rh3 Ta2. Colocando a torre atrás do peão passado, condenam a torre adversária à inatividade, enquanto a sua fica livre na coluna "a". Se o rei branco se aproximar, acabará forçando o sacrifício da torre preta pelo peão, mas nesse meio-tempo o rei preto captura os peões brancos e, com peões passados no lado do rei, pode até ter chances de vencer.
+
+Quando resta um único peão nos finais de torre contra torre, o lado mais fraco empata se o rei dominar a casa de promoção. O Diagrama 79 mostra uma posição favorável ao lado mais forte, que geralmente pode ser alcançada neste final. Mas também aqui as pretas forçam o empate com uma bela manobra: 1... Tc7 2. Tg2 Td7+ 3. cxd7, e as pretas estão afogadas.
+
+[[fen:2rk4/8/2PK4/8/8/8/2R5/8]]
+
+As chances de empate são ainda maiores nos finais de dama contra dama, pois o rei do lado mais forte raramente escapa do xeque perpétuo. Por completude, mostro alguns casos em que dama ou torre não vencem contra um peão avançado.
+
+No Diagrama 80 as brancas ainda empatam: em cinco lances o peão chega a b7, apoiado pelo rei em a7, e nesse tempo o rei preto não consegue se aproximar, de modo que as pretas precisam entregar a torre pelo peão. Já dois peões passados vencem, mesmo com o rei longe, se tiverem chegado à sexta fileira. No Diagrama 81, por exemplo, as brancas estão perdidas,
+
+[[fen:8/8/8/K7/1P2r3/8/8/7k]]
+
+Diagrama 80.
+
+pois as pretas entregam a torre em d7 e jogam ...g3, depois do que um dos peões promove.
+
+A dama vence contra um peão avançado, mesmo apoiado pelo rei; só o peão de torre ou de bispo
+
+[[fen:2K5/3P3R/2k5/3r4/6p1/7p/8/8]]
+
+Diagrama 81.
+
+às vezes empata, quando está na sétima fileira apoiado pelo rei e a dama adversária não pode ocupar a casa de promoção.
+
+Os três casos principais:
+
+A. Brancas: Rb8, peão a7. Pretas: Ra1, Dc6.
+
+As pretas precisam deter o peão e jogam ...Db6+. As brancas respondem Ra8 e estão afogadas, a menos que liberem de novo a coluna "b". Este final só pode ser ganho se o rei mais forte conseguir chegar em dois lances para tomar a oposição. Assim, se no exemplo acima o rei preto estivesse em d4, as pretas venceriam: 1... De8+ 2. Rb7 De7+ 3. Rb8 Rc5 4. a8=D Rb6, e as brancas não conseguem evitar o mate.
+
+B. Brancas: Rb8, peão c7. Pretas: Rd4, Dc6.
+
+As brancas empatam: 1... Db6+ 2. Ra8 Dxc7, afogado.
+
+C. Brancas: Rb8, peão b7. Pretas: Rd4, Dc6. As brancas perdem:
+
+1. Ra7 Da4+ 2. Rb6 Db4+ 3. Rc7 Dc5+ 4. Rd8 Dd6+ 5. Rc8 Dc6+ 6. Rb8 Rc5 7. Ra7 Da4+ 8. Rb8 Rb6 9. Rc8 Da6, etc.

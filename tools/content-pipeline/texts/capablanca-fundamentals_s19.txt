@@ -1,0 +1,51 @@
+# 19. Ganhando com ataque indireto
+
+Até aqui vimos ataques violentos contra o rei. Mas no meio-jogo muitas vezes o ataque é contra uma posição, contra peças ou até contra peões.
+
+Entre bons jogadores de força parecida, ganhar um peão muitas vezes significa ganhar a partida.
+
+Por isso o estudo dessas posições é muito importante. Seguem duas posições em que o ataque visa ganhar apenas um peão, como meio para vencer depois.
+
+[[fen:2r1r1k1/2p2pbp/2ppq1p1/8/2n1P3/2N2P2/PPPBQ1PP/1R3RK1]]
+
+Exemplo 48 — As pretas têm um peão a menos e não há ataque direto contra o rei branco. Mas as peças pretas estão muito bem colocadas e livres; coordenando todas elas, as pretas logo recuperam o peão e ficam com o melhor jogo. É um ótimo exemplo de coordenação de forças. A partida seguiu:
+
+1... Ta8 2. a4
+
+O melhor lance das brancas era 2. b3; seguiria 2... Cxd2 3. Dxd2 Ta3, e as pretas acabariam ganhando o peão de a2, sempre com ligeira vantagem posicional. O lance do texto facilita as coisas.
+
+2... Cxd2 3. Dxd2 Dc4 4. Tfd1 Teb8
+
+As pretas poderiam recuperar o peão com 4... Bxc3, mas veem que há mais a ganhar e aumentam a pressão no lado da dama. Agora ameaçam, entre outras coisas, 5... Txb2.
+
+5. De3 Tb4
+
+Ameaçando ganhar a qualidade com 6... Bd4.
+
+6. Dg5 Bd4+ 7. Rh1 Tab8
+
+Ameaça ganhar o cavalo de c3 (com ...Txb2 e a pressão na coluna "b"), e assim obriga as brancas a entregar a qualidade.
+
+8. Txd4 Dxd4 9. Td1 Dc5
+
+Agora as pretas vão recuperar o peão.
+
+[[fen:r4rk1/p3q1pp/1pb5/2pn1p2/8/3BPN2/PP2QPPP/2RR2K1]]
+
+Exemplo 49 — A principal fraqueza das pretas é o rei exposto e a torre de a8 ainda fora de jogo. Se fosse a vez das pretas, poderíamos concluir que estariam melhor, com três peões contra dois no lado da dama e o bispo dominando a grande diagonal.
+
+Mas é a vez das brancas, e elas têm duas opções. O lance óbvio, 1. Bc4, pode ser bom, pois depois de 1... Tad8 2. b4 as pretas ficariam em dificuldade. Mas há outro lance que desmonta a posição preta e ganha um peão, além de dar a melhor posição: 1. Cd4! A partida seguiu:
+
+1. Cd4! cxd4 2. Txc6 Cb4
+
+Não há nada melhor, pois as brancas ameaçavam Bc4 (cravando o cavalo contra o rei).
+
+3. Bc4+ Rh8 4. Te6 d3 5. Txd3
+
+E as brancas, com a melhor posição, têm um peão a mais.
+
+Essas posições apresentam ao estudante diferentes tipos de combinação; espero que também desenvolvam sua imaginação, qualidade indispensável num bom jogador. Em todas essas posições de meio-jogo, repare que
+
+quando surge a oportunidade, todas as peças entram em ação em massa, se necessário, e coordenam sua ação com precisão de máquina.
+
+É assim, pelo menos, que deveria ser o meio-jogo ideal, ainda que nem sempre seja o caso nesses exemplos.

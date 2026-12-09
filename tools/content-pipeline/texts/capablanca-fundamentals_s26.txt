@@ -1,0 +1,121 @@
+# 26. O ataque súbito pelo outro lado
+
+Já disse, ao falar da teoria geral, que às vezes o caminho para ganhar é atacar primeiro num lado e então, graças à maior mobilidade das peças, transferir rapidamente o ataque para o outro, rompendo antes que o adversário consiga trazer forças suficientes. Esse princípio do meio-jogo às vezes se aplica de forma parecida nos finais.
+
+Exemplo 56.
+
+[[fen:6k1/p4p1p/1p4p1/3r4/2r5/P1P4P/2R2PP1/2R1K3]]
+
+Nesta posição, com as pretas, joguei:
+
+1... Te4+ 2. Te2 Ta4 3. Ta2 h5
+
+A ideia, como se verá logo, é jogar ...h4 para fixar os peões brancos do lado do rei, pensando no futuro. As pretas percebem que as brancas querem levar o rei a b3 para apoiar os dois peões isolados e fracos e, assim, liberar as torres. Por isso planejam transferir o ataque para o lado do rei no momento certo, aproveitando a maior mobilidade das suas torres.
+
+4. Td1 Tda5
+
+para obrigar a torre branca a ir para a1, mantendo as duas torres brancas amarradas.
+
+5. Tda1 h4 6. Rd2 Rg7 7. Rc2 Tg5
+
+As pretas começam a transferir o ataque para o lado do rei.
+
+8. Tg1
+
+Erro grave, que perde rápido. As brancas deviam jogar 8. Rb3; as pretas responderiam 8... Taa5 9. f3, e teriam uma entrada para o rei em g3, o que no fim poderia lhes dar a vitória.
+
+8... Tf4
+
+Agora o rei branco não pode ir a b3, por causa de ...Tb5+.
+
+9. Rd3 Tf3+ 10. Re2
+
+Se 10. gxf3, 10... Txg1, seguido de ...Th1, ganhando.
+
+10... Txh3
+
+e as pretas ganharam poucos lances depois.
+
+Exemplo 57 — Outro bom exemplo da vantagem da maior mobilidade das peças num final, da partida Capablanca–Kupchik, Torneio de Mestres de Havana, 1913.
+
+[[fen:2r2rk1/p1pp1p1p/2p2p2/8/8/2PP1P2/PP3P1P/R3R1K1]]
+
+A única vantagem branca é ter a coluna aberta e a vez de jogar, o que garante a iniciativa. Há também a pequena vantagem de ter os peões da ala da dama unidos, enquanto o peão "a" preto está isolado. O caminho certo, como no final anterior, é avançar as torres para que pelo menos uma possa ir de um lado ao outro do tabuleiro e impedir as torres pretas de se moverem livremente. Na prática isso significa: continue incomodando o inimigo; obrigue-o a usar as peças pesadas para defender peões. Se ele tem um ponto fraco, enfraqueça-o mais, ou crie outra fraqueza em outro lugar, e cedo ou tarde a posição desaba. Se ele tem uma fraqueza e consegue se livrar dela, trate de criar outra.
+
+A partida seguiu:
+
+1. Te4 Tfe8
+
+Para repetir a manobra branca e também não deixar as brancas dominarem a coluna aberta.
+
+2. Tae1 Te6 3. T1e3 Tce8 4. Rf1 Rf8
+
+As pretas querem levar o rei ao centro, para ficar mais perto do ponto que as brancas decidirem atacar. O lance se justifica pela regra geral de que, nesses finais, o rei deve estar no centro. Elas só seguem os passos das brancas, mas é difícil indicar algo melhor. Se 4... d5, 5. Tg4+ seguido de Re2 deixaria as pretas numa posição muito desagradável. Se 4... f5, 5. Td4! Txe3? 6. fxe3 Txe3 7. Rf2 Te7 8. Ta4, ganhando o peão de a7 — o que, na prática, deixaria as brancas com um peão passado a mais na ala da dama, pois os três peões pretos do lado do rei seriam contidos pelos dois brancos.
+
+5. Re2 Re7 6. Ta4 Ta8
+
+Repare que, pela mesma manobra, as pretas são forçadas a uma posição parecida com a do final anterior.
+
+7. Ta5!
+
+Este lance tem vários objetivos. Fixa praticamente todos os peões pretos, menos o de "d", o único que pode avançar duas casas. Impede especialmente o avanço dos peões "f" pretos e, ao mesmo tempo, ameaça avançar o peão "f" branco para f4 e f5. Com essa ameaça, obriga as pretas a jogar ...d5, que é tudo o que as brancas desejam, por razões que logo ficarão claras.
+
+7... d5 8. c4! Rd6
+
+Claramente forçado: o único outro lance para salvar um peão seria ...dxc4, que deixaria todos os peões pretos isolados e fracos. Se 8... d4 9. Te4 Rd6 10. b4! Te5 11. Ta6, e o jogo preto não tem salvação.
+
+9. c5+ Rd7 10. d4 f5
+
+Aparentemente muito forte, pois força a troca de torres pela ameaça ...Th6 (atacando o peão de h2), mas na verdade não leva a nada. A melhor chance era ...Tg8.
+
+11. Txe6 fxe6 12. f4
+
+Até aqui as brancas jogaram com finura, mas este lance é fraco. 12. Ta6 era o caminho, para obrigar as pretas a entregar o peão de a7 ou o de c6.
+
+12... Rc8 13. Rd2
+
+De novo um lance ruim. 13. Ta3 era a continuação correta; se então 13... Tb8 14. b3 Rb7 15. b4 Ra8 16. Tb3, com ótimas chances de ganhar — na verdade, acredito, partida ganha.
+
+[[fen:r1k5/p1p4p/2p1p3/R1Pp1p2/3P1P2/8/PP1K1P1P/8]]
+
+13... Rb7
+
+As pretas perdem sua única chance: 13... Tb8 empataria.
+
+14. Ta3 Tg8 15. Th3 Tg7 16. Re2 Ra6 17. Th6 Te7 18. Rd3 Rb7
+
+O rei volta para apoiar o peão de e6 e assim poder usar a torre. É inútil, porém, e só o jogo fraco das brancas mais adiante lhe dá novas chances de empate.
+
+19. h4 Rc8 20. Th5
+
+Para impedir que a torre preta domine a coluna aberta.
+
+20... Rd7 21. Tg5 Tf7 22. Rc3 Rc8
+
+O rei preto precisa ficar desse lado, porque as brancas ameaçam marchar com o rei até a6 via b4.
+
+23. Rb4 Tf6 24. Ra5 Rb7 25. a4 a6 26. h5 Th6
+
+As pretas só podem esperar. O lance do texto impede a torre branca de se mover, mas só por um lance.
+
+27. b4 Tf6
+
+O único outro lance era ...Ra7, quando as brancas poderiam jogar Tg7 ou mesmo b5.
+
+[[fen:8/1kp4p/p1p1pr2/K1Pp1pRP/PP1P1P2/8/5P2/8]]
+
+28. b5
+
+Lance fraco, que dá às pretas uma chance de luta. Neste final, como acontece com a maioria dos jogadores, as brancas acham os melhores lances quando a situação é difícil e exige cuidado, mas, quando a posição parece esmagadora, relaxam e o resultado não é motivo de orgulho. O lance correto era 28. Tg7.
+
+28... axb5 29. axb5 Tf8! 30. Tg7 Ta8+ 31. Rb4 cxb5 32. Rxb5 Ta2 33. c6+ Rb8 34. Txh7 Tb2+ 35. Ra5 Ta2+ 36. Rb4 Txf2
+
+As pretas perdem a última chance: 36... Tb2+, obrigando o rei a ir para c3 para evitar o xeque perpétuo, provavelmente empataria. O leitor deve lembrar que meu adversário era então um jogador muito jovem e inexperiente, e merece muito crédito pela luta que ofereceu.
+
+37. Te7 Txf4
+
+37... Tb2+ seguido de ...Th2 dava mais chances.
+
+38. h6 Txd4+ 39. Rb5 Td1 40. h7 Tb1+ 41. Rc5 Tc1+ 42. Rd4 Td1+ 43. Re5 Te1+ 44. Rf6 Th1 45. Te8+ Ra7 46. h8=D Txh8 47. Txh8 Rb6 48. Rxe6 Rxc6 49. Rxf5 Rc5 50. Re5, e as pretas abandonam.
+
+Este final mostra como é fácil fazer lances fracos e com que frequência, mesmo entre mestres, se cometem erros e se perdem oportunidades. Mostra também que, enquanto não houver grande vantagem material, mesmo com boa posição, nenhum jogador, por mais forte que seja, pode relaxar a atenção nem por um lance.

@@ -1,0 +1,69 @@
+# F. J. Marshall × J. R. Capablanca
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Match, 1909
+
+▶ 1. d4 d5 2. c4 e6 3. Cc3 Cf6 4. Bg5 Be7
+
+[[fen:rnbqk2r/ppp1bppp/4pn2/3p2B1/2PP4/2N5/PP2PPPP/R2QKBNR@f8e7]]
+
+▶ 5. e3 Ce4
+
+[[fen:rnbqk2r/ppp1bppp/4p3/3p2B1/2PPn3/2N1P3/PP3PPP/R2QKBNR@f6e4]]
+
+Eu já tinha usado esta defesa duas vezes no match, com bons resultados, e mesmo perdendo esta partida continuei com ela até a última, quando mudei de tática. O motivo era meu total desconhecimento das variantes desta abertura, somado ao fato de saber que o Dr. Lasker tinha tido sucesso com ela contra o próprio Marshall em 1907; achei que, se Lasker a jogava tanto, devia ser boa. A ideia é trocar algumas peças e, ao mesmo tempo, chegar a uma posição cheia de possibilidades, com boas chances no final. Pelos princípios gerais deveria ser errada, porque o mesmo cavalo se move três vezes na abertura, embora isso traga a troca de duas peças. Na verdade, a dificuldade desta variante, como de quase todas as do Gambito da Dama, está no desenvolvimento lento do bispo da dama preto. Se ela pode ou não ser jogada com segurança ainda está por decidir, e foge ao objetivo deste livro. Hoje prefiro outro sistema de desenvolvimento, mas não é impossível que eu volte a ela algum dia.
+
+▶ 6. Bxe7 Dxe7 7. Bd3
+
+[[fen:rnb1k2r/ppp1qppp/4p3/3p4/2PPn3/2NBP3/PP3PPP/R2QK1NR@f1d3]]
+
+7. cxd5 era preferível, por razões que logo veremos.
+
+▶ 7... Cxc3 8. bxc3 Cd7
+
+[[fen:r1b1k2r/pppnqppp/4p3/3p4/2PP4/2PBP3/P4PPP/R2QK1NR@b8d7]]
+
+Agora 8... dxc4 seria uma forma melhor de desenvolver o jogo: depois de 9. Bxc4 b6, seguido de ...Bb7, o bispo preto ganharia uma diagonal poderosa. Para essa variante, veja a 11ª partida do match.
+
+▶ 9. Cf3 O-O
+
+[[fen:r1b2rk1/pppnqppp/4p3/3p4/2PP4/2PBPN2/P4PPP/R2QK2R@e8g8]]
+
+Agora 9... dxc4 10. Bxc4 b6 já não seria bom, porque 11. Bb5 impediria ...Bb7, por causa de Ce5.
+
+▶ 10. cxd5 exd5 11. Db3 Cf6 12. a4 c5
+
+[[fen:r1b2rk1/pp2qppp/5n2/2pp4/P2P4/1QPBPN2/5PPP/R3K2R@c7c5]]
+
+Jogado com a intenção de obter a maioria de peões na ala da dama. Ainda assim é duvidoso, porque de certa forma deixa os peões pretos da ala da dama desmontados. O caminho mais seguro era ...c6.
+
+▶ 13. Da3 b6
+
+[[fen:r1b2rk1/p3qppp/1p3n2/2pp4/P2P4/Q1PBPN2/5PPP/R3K2R@b7b6]]
+
+Isto expõe as pretas a mais um ataque com a5, sem compensação. Se eu jogasse esta posição hoje, simplesmente faria 13... Te8. Depois de 14. Dxc5 Dxc5 15. dxc5, creio que as pretas recuperariam o peão. Se, em vez disso, 14. dxc5, então 14... Bg4 daria às pretas um ótimo jogo.
+
+▶ 14. a5 Bb7 15. O-O Dc7 16. Tfb1 Cd7
+
+[[fen:r4rk1/pbqn1ppp/1p6/P1pp4/3P4/Q1PBPN2/5PPP/RR4K1@f6d7]]
+
+A posição preta era ruim, talvez perdida de qualquer forma, mas o lance do texto piora as coisas. Na verdade, nunca vi a resposta branca, Bf5; nem me passou pela cabeça que fosse uma ameaça. O melhor lance seria 16... Tfb8; se isso perde, qualquer outro lance também perderia.
+
+▶ 17. Bf5 Tfc8
+
+[[fen:r1r3k1/pbqn1ppp/1p6/P1pp1B2/3P4/Q1P1PN2/5PPP/RR4K1@f8c8]]
+
+De mal a pior. ...Cf6 era a única esperança.
+
+▶ 18. Bxd7 Dxd7 19. a6 Bc6 20. dxc5 bxc5 21. Dxc5 Tab8
+
+[[fen:1rr3k1/p2q1ppp/P1b5/2Qp4/8/2P1PN2/5PPP/RR4K1@a8b8]]
+
+A partida estava perdida; um lance valia tanto quanto outro.
+
+▶ 22. Txb8 Txb8 23. Ce5 Df5 24. f4 Tb6 25. Dxb6
+
+[[fen:6k1/p4ppp/PQb5/3pNq2/5P2/2P1P3/6PP/R5K1@c5b6]]
+
+Claro que, se 25. Cxc6, então 25... Tb1+ empataria. O lance do texto é bonito e termina rápido. Uma partida bem jogada por Marshall.

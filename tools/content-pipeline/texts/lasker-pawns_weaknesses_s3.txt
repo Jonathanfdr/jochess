@@ -1,0 +1,9 @@
+# Fraquezas na posição de peões (3/3)
+
+Por outro lado, a falta do peão "b" não tem importância no meio-jogo: não há nada atrás dele que convide a um ataque. Mas os peões de a7 e c6 são muito fracos no final, pois estão totalmente fora do alcance do rei. Não quero dizer que as pretas deviam evitar a todo custo a troca em c6: ela sempre tem a vantagem compensadora de abrir uma coluna para as torres, o que muitas vezes significa um meio-jogo favorável. Além disso, muitas vezes é possível livrar-se do peão fraco de a7 avançando-o e forçando por fim a troca do peão "b" adversário — troca que em geral se consegue quando as torres ocupam a coluna "b" aberta. O próprio peão de c6 também costuma ser útil, pois pode apoiar o avanço ...d5 no centro, se desejado, ou, avançando, pressionar ainda mais o peão "b" adversário.
+
+A quebra da estrutura de peões na ala da dama pode incomodar no final, e às vezes no meio-jogo, quando os peões podem ser atacados e é possível levar peças à ala da dama sem desguarnecer o lado do rei.
+
+É o que mostra a posição do Diagrama 99.
+
+[[fen:r1b2rk1/p1p2ppp/2p5/8/8/5B2/P1P2PPP/R4RK1]]

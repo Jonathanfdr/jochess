@@ -1,0 +1,17 @@
+# 31. Alguns pontos importantes sobre peões
+
+Antes de voltar às aberturas e ao meio-jogo, convém guardar alguns fatos sobre estruturas de peões, que ajudam a entender certos lances, às vezes até o objetivo de certas variantes de abertura e de algumas manobras do meio-jogo.
+
+[[img:Fig89.jpg]]
+
+Exemplo 63 — Aqui as pretas têm uma estrutura de peões péssima. O peão "c" preto está completamente atrasado, e as brancas poderiam, pela coluna aberta, concentrar forças contra esse ponto fraco. Há também a casa c5, controlada pelas brancas, onde uma peça branca, uma vez instalada, não poderia ser expulsa: para se livrar dela, as pretas teriam de trocá-la, o que nem sempre é fácil e, quando possível, muitas vezes não convém. O mesmo vale para os peões pretos de "e", "f" e "g", que criam o que se chama de "buraco" em f6. Estruturas assim invariavelmente levam ao desastre e devem ser evitadas.
+
+[[img:Fig90.jpg]]
+
+Exemplo 64 — Aqui podemos dizer que os peões centrais brancos têm a posição de ataque e os pretos, a de defesa. Essa estrutura aparece na Defesa Francesa. Nessas posições as brancas muitas vezes tentam, com f4 e f5, obter um ataque esmagador contra o rei preto, geralmente rocado no lado do rei. Para impedir isso, e também para tomar a iniciativa ou ganhar material, as pretas fazem uma contra-demonstração com ...c5, seguida de ...cxd4 (quando as brancas defendem o peão com c3) e da concentração das peças pretas contra o peão branco de d4. Em essência, é um ataque decidido contra o centro branco, para paralisar o ataque direto das brancas contra o rei preto. Lembre-se de que, no início do livro, dissemos que o controle do centro é condição essencial para um ataque bem-sucedido contra o rei.
+
+Em abstrato, dois ou mais peões são mais fortes quando estão na mesma fileira, lado a lado. Assim, os peões centrais são mais fortes, por assim dizer, em e4 e d4; por isso, a decisão de avançar um deles para a quinta fileira precisa ser pensada com muito cuidado. O avanço de qualquer um deles muitas vezes determina o rumo da partida.
+
+Outro ponto é o dos peões passados, isolados ou em pares. Um peão passado é muito fraco ou muito forte, e essa fraqueza ou força aumenta à medida que ele avança; ela também depende diretamente do número de peças no tabuleiro. De modo geral, um peão passado fica mais forte à medida que o número de peças diminui.
+
+Com tudo isso em mente, voltemos às aberturas e ao meio-jogo. Vamos analisar partidas com cuidado, do começo ao fim, segundo os princípios gerais. Sempre que possível usarei minhas próprias partidas — não porque ilustrem melhor o ponto, mas porque, conhecendo-as a fundo, posso explicá-las com mais autoridade do que as partidas de outros.

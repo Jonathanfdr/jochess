@@ -1,0 +1,63 @@
+# Forgacz × E. Cohn
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Gambito da Dama.
+
+▶ 1. d4 d5 2. Cf3 e6 3. c4 dxc4 4. Cc3 Cf6
+
+[[fen:rnbqkb1r/ppp2ppp/4pn2/8/2pP4/2N2N2/PP2PPPP/R1BQKB1R@g8f6]]
+
+▶ 5. Bg5 Be7 6. e4 h6
+
+[[fen:rnbqk2r/ppp1bpp1/4pn1p/6B1/2pPP3/2N2N2/PP3PPP/R2QKB1R@h7h6]]
+
+Com 3... dxc4, o desenvolvimento preto ficou um tempo atrasado, e lances de peão que não contribuem para mobilizar as peças devem ser evitados a todo custo. O caminho correto era ...O-O, ...b6, ...Bb7 e ...Cbd7.
+
+▶ 7. Bxf6
+
+[[fen:rnbqk2r/ppp1bpp1/4pB1p/8/2pPP3/2N2N2/PP3PPP/R2QKB1R@g5f6]]
+
+Isto é melhor que recuar o bispo; o último lance preto foi claramente perda de tempo.
+
+▶ 7... Bxf6 8. Bxc4 Cd7 9. O-O O-O
+
+[[fen:r1bq1rk1/pppn1pp1/4pb1p/8/2BPP3/2N2N2/PP3PPP/R2Q1RK1]]
+
+Parece não haver nada alarmante na posição, mas, examinando melhor, percebem-se várias falhas vitais no campo preto. A ausência de um peão no centro e o desenvolvimento insatisfatório têm grande influência. As brancas poderão levar suas forças à ala do rei passando por e4, casa que ficou acessível com o desaparecimento do peão "d" preto, antes que as pretas tenham tempo de pressionar e4 com ...b6 e ...Bb7. A ameaça branca imediata (depois de e5) é De2–e4 e Bd3. Se as pretas não querem arriscar ...g6, precisam defender-se com ...Te8 e ...Cf8. Enquanto isso, as brancas podem jogar Td1 e ameaçar d5, abrindo a coluna "d". Isso obriga a ...c6, o que adia a eficácia do bispo em b7 até que o cavalo da dama e a torre da dama brancos tenham entrado no ataque. A partida segue essas linhas e é um excelente exemplo da vantagem de dominar o centro.
+
+▶ 10. e5 Be7 11. De2 Te8 12. Tad1 c6 13. De4 Dc7
+
+[[fen:r1b1r1k1/ppqnbpp1/2p1p2p/4P3/2BPQ3/2N2N2/PP3PPP/3R1RK1@d8c7]]
+
+13... Dc7, preparando ...b6.
+
+▶ 14. Tfe1 Cf8 15. Dg4 b6 16. Dh5 Bb7 17. Te4 Bb4
+
+[[fen:r3rnk1/pbq2pp1/1pp1p2p/4P2Q/1bBPR3/2N2N2/PP3PPP/3R2K1@e7b4]]
+
+As pretas ainda não podem jogar ...c5, pois ameaça-se Tf4, atacando f7. O bispo, que obstrui a dama, não teria lance, exceto a triste retirada para d8, e as brancas venceriam rapidamente: 17... c5 18. Tf4 Bd8 19. d5 exd5 20. Cxd5 Bxd5 21. Bxd5, atacando torre e peão.
+
+▶ 18. Tg4 Bxc3 19. bxc3 Rh8
+
+[[fen:r3rn1k/pbq2pp1/1pp1p2p/4P2Q/2BP2R1/2P2N2/P4PPP/3R2K1@g8h8]]
+
+Ameaçava-se Dxh6.
+
+▶ 20. Cg5 Te7 21. Ce4
+
+[[fen:r4n1k/pbq1rpp1/1pp1p2p/4P2Q/2BPN1R1/2P5/P4PPP/3R2K1@g5e4]]
+
+Até o cavalo entra no ataque por e4.
+
+▶ 21... Td8 22. Td3 c5 23. Cf6
+
+[[fen:3r1n1k/pbq1rpp1/1p2pN1p/2p1P2Q/2BP2R1/2PR4/P4PPP/6K1@e4f6]]
+
+23. Cf6, ameaçando Dxh6+ e Tg8#. As pretas não podem tomar o cavalo, por causa de Dxh6+ e mate em g7. Mas o mate não pode tardar muito, diante da concentração de forças superiores para o ataque.
+
+▶ 23... Cg6 24. Th3
+
+[[fen:3r3k/pbq1rpp1/1p2pNnp/2p1P2Q/2BP2R1/2P4R/P4PPP/6K1@d3h3]]
+
+As pretas abandonam. Não há resposta para Dg5 e Txh6+.

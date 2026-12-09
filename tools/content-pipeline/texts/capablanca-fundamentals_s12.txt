@@ -1,0 +1,19 @@
+# 12. Qual peão promove primeiro
+
+Quando dois peões estão (ou vão ficar) livres para promover, a contagem diz qual chega antes.
+
+Exemplo 25 — Nesta posição, quem joga primeiro ganha.
+
+[[fen:8/p5kp/8/1P6/8/1K6/P7/8]]
+
+Primeiro, conte se o rei adversário consegue alcançar o peão passado a tempo. Quando não consegue, como aqui, conte qual peão chega primeiro. Neste caso o tempo é o mesmo, mas o peão que vira dama primeiro fica em posição de capturar a dama adversária quando ela nascer. Assim:
+
+1. a4 h5 2. a5 h4 3. b6 axb6
+
+Agora um pequeno cálculo. As brancas podem capturar o peão, mas se o fizerem, a nova dama não controlará a casa onde as pretas vão promover. Por isso, em vez de capturar, jogam:
+
+4. a6 h3 5. a7 h2 6. a8=D
+
+e ganham: a dama em a8 controla h1, e o peão preto não pode promover.
+
+Vale a pena conhecer vários finais simples desse tipo, para adquirir o hábito de contar e saber com facilidade quando se chega primeiro. Repito: um livro sozinho não ensina a jogar; ele serve de guia, e o resto se aprende com a experiência — e, com um professor, bem mais depressa.

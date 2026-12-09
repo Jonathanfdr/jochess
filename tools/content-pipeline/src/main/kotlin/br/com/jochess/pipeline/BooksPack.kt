@@ -119,12 +119,12 @@ fun capablancaPack(dir: File): ContentPack {
         books = listOf(
             Book(
                 BOOK, "Chess Fundamentals", listOf("capablanca"), Category.STRATEGY, Provenance.PUBLIC_DOMAIN,
-                "Texto original em inglês, com os diagramas: finais elementares, meio-jogo, iniciativa, planos e princípios gerais. Notação descritiva, como no original.",
+                "Tradução adaptada para o português, com tabuleiros: finais elementares, meio-jogo, iniciativa, planos e princípios gerais. Lances em notação algébrica.",
                 "J. R. Capablanca, Chess Fundamentals, 1921. Transcrição a partir do Project Gutenberg, eBook 33870.",
                 "Domínio público.", order = 3,
             ),
         ),
-        chapters = chapters, sections = sections,
+        chapters = chapters, sections = sections.map { localized(it.copy(text = rewriteBookText(it.text, capablancaFigures()))) },
     )
 }
 

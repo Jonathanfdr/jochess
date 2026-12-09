@@ -1,0 +1,109 @@
+# J. R. Capablanca × F. J. Marshall
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+São Petersburgo, 1914
+
+▶ 1. e4 e5 2. Cf3 Cf6 3. Cxe5 d6 4. Cf3 Cxe4
+
+[[fen:rnbqkb1r/ppp2ppp/3p4/8/4n3/5N2/PPPP1PPP/RNBQKB1R@f6e4]]
+
+▶ 5. De2 De7 6. d3 Cf6 7. Bg5
+
+[[fen:rnb1kb1r/ppp1qppp/3p1n2/6B1/8/3P1N2/PPP1QPPP/RN2KB1R@c1g5]]
+
+Lance de Morphy, e muito bom. O ponto é que, se as pretas trocarem as damas, ficarão um tempo atrás no desenvolvimento e, com jogo preciso das brancas, terão uma posição apertada.
+
+▶ 7... Be6
+
+[[fen:rn2kb1r/ppp1qppp/3pbn2/6B1/8/3P1N2/PPP1QPPP/RN2KB1R@c8e6]]
+
+Marshall achou na época que este era o melhor lance e por isso o preferiu a 7... Dxe2+.
+
+▶ 8. Cc3 h6 9. Bxf6 Dxf6 10. d4 Be7 11. Db5+ Cd7
+
+[[fen:r3k2r/pppnbpp1/3pbq1p/1Q6/3P4/2N2N2/PPP2PPP/R3KB1R@b8d7]]
+
+▶ 12. Bd3
+
+[[fen:r3k2r/pppnbpp1/3pbq1p/1Q6/3P4/2NB1N2/PPP2PPP/R3K2R@f1d3]]
+
+É hora de examinar o resultado da abertura. Do lado branco, as peças menores estão bem colocadas e a dama, é verdade, numa casa um tanto estranha, mas a salvo e atacando um peão. As brancas também estão prontas para rocar. A posição branca está claramente livre de perigo e as peças manobram com facilidade.
+
+Do lado preto, a primeira coisa que se nota é o par de bispos, sem dúvida uma vantagem; mas as peças estão amontoadas e a dama corre o risco de ser atacada sem ter boa casa para ir. O bispo de e7 não tem liberdade e bloqueia a dama, que por sua vez bloqueia o bispo. Além disso, as pretas não podem rocar pequeno, porque Dxb7, ...Tab8, De4 ameaçando mate em h7 ganha um peão. Nem podem rocar grande, porque Da5 poria o jogo preto em perigo iminente: não poderiam jogar ...a6 por causa de Bxa6, nem ...Rb8 por causa de Cb5. Conclui-se que a abertura é toda favorável às brancas.
+
+▶ 12... g5
+
+[[fen:r3k2r/pppnbp2/3pbq1p/1Q4p1/3P4/2NB1N2/PPP2PPP/R3K2R@g7g5]]
+
+Para dar lugar à dama, ameaçando também ...g4.
+
+▶ 13. h3 O-O
+
+[[fen:r4rk1/pppnbp2/3pbq1p/1Q4p1/3P4/2NB1N1P/PPP2PP1/R3K2R@e8g8]]
+
+entregando um peão para tentar libertar o jogo e tomar a iniciativa. Era difícil achar um lance: as brancas ameaçavam Ce4 e, se a dama preta fosse a g7, viria d5, ...Bf5, Cxg5, seguido de Bxf5.
+
+▶ 14. Dxb7 Tab8 15. De4 Dg7 16. b3 c5
+
+[[fen:1r3rk1/p2nbpq1/3pb2p/2p3p1/3PQ3/1PNB1N1P/P1P2PP1/R3K2R@c7c5]]
+
+Para desfazer o centro branco, levar o cavalo a c5 e preparar assim um ataque violento contra o rei branco. Mas o plano falha, como sempre deve falhar nesses casos, porque o desenvolvimento preto está atrasado e as peças não estão bem colocadas.
+
+▶ 17. O-O cxd4 18. Cd5
+
+[[fen:1r3rk1/p2nbpq1/3pb2p/3N2p1/3pQ3/1P1B1N1P/P1P2PP1/R4RK1@c3d5]]
+
+Um lance simples, que destrói completamente o plano preto. As pretas não terão mais ação conjunta das peças e, como todos os seus peões são fracos, cedo ou tarde vão perdê-los.
+
+▶ 18... Bd8 19. Bc4 Cc5 20. Dxd4 Dxd4
+
+[[fen:1r1b1rk1/p4p2/3pb2p/2nN2p1/2Bq4/1P3N1P/P1P2PP1/R4RK1@g7d4]]
+
+Ter de trocar as damas com um peão a menos mostra que o jogo preto está perdido.
+
+▶ 21. Cxd4 Bxd5 22. Bxd5 Bf6 23. Tad1 Bxd4
+
+[[fen:1r3rk1/p4p2/3p3p/2nB2p1/3b4/1P5P/P1P2PP1/3R1RK1@f6d4]]
+
+O cavalo era ameaçador demais. Mas agora chegamos a um final em que o bispo é mais forte que o cavalo, o que torna a situação preta desesperadora. A partida não tem mais interesse; só a incluí pelo valor como estudo desta variante da Defesa Petrov. As pretas conseguiram lutar até o 60º lance por causa de algum jogo fraco das brancas. Os lances restantes são dados apenas para registro.
+
+▶ 24. Txd4 Rg7 25. Bc4 Tb6 26. Te1 Rf6 27. f4 Ce6
+
+[[fen:5r2/p4p2/1r1pnk1p/6p1/2BR1P2/1P5P/P1P3P1/4R1K1@c5e6]]
+
+▶ 28. fxg5+ hxg5 29. Tf1+ Re7 30. Tg4 Tg8 31. Tf5 Tc6
+
+[[fen:6r1/p3kp2/2rpn3/5Rp1/2B3R1/1P5P/P1P3P1/6K1@b6c6]]
+
+▶ 32. h4 Tgc8 33. hxg5 Tc5 34. Bxe6 fxe6 35. Txc5 Txc5
+
+[[fen:8/p3k3/3pp3/2r3P1/6R1/1P6/P1P3P1/6K1@c8c5]]
+
+▶ 36. g6 Rf8 37. Tc4 Ta5 38. a4 Rg7 39. Tc6 Td5
+
+[[fen:8/p5k1/2Rpp1P1/3r4/P7/1P6/2P3P1/6K1@a5d5]]
+
+▶ 40. Tc7+ Rxg6 41. Txa7 Td1+ 42. Rh2 d5 43. a5 Tc1
+
+[[fen:8/R7/4p1k1/P2p4/8/1P6/2P3PK/2r5@d1c1]]
+
+▶ 44. Tc7 Ta1 45. b4 Ta4 46. c3 d4 47. Tc6 dxc3
+
+[[fen:8/8/2R1p1k1/P7/rP6/2p5/6PK/8@d4c3]]
+
+▶ 48. Txc3 Txb4 49. Ta3 Tb7 50. a6 Ta7 51. Ta5 Rf6
+
+[[fen:8/r7/P3pk2/R7/8/8/6PK/8@g6f6]]
+
+▶ 52. g4 Re7 53. Rg3 Rd6 54. Rf4 Rc7 55. Re5 Rd7
+
+[[fen:8/r2k4/P3p3/R3K3/6P1/8/8/8@c7d7]]
+
+▶ 56. g5 Re7 57. g6 Rf8 58. Rxe6 Re8 59. g7 Txg7
+
+[[fen:4k3/6r1/P3K3/R7/8/8/8/8@a7g7]]
+
+▶ 60. a7 Tg6+ 61. Rf5
+
+[[fen:4k3/P7/6r1/R4K2/8/8/8/8@e6f5]]

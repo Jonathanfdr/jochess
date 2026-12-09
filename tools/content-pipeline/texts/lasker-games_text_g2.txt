@@ -1,0 +1,55 @@
+# Leonhardt × Marshall
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Contragambito Falkbeer (compare com o capítulo de aberturas).
+
+▶ 1. e4 e5 2. f4 d5 3. exd5 e4 4. d3 exd3
+
+[[fen:rnbqkbnr/ppp2ppp/8/3P4/5P2/3p4/PPP3PP/RNBQKBNR@e4d3]]
+
+▶ 5. Dxd3 Cf6 6. Cc3
+
+[[fen:rnbqkb1r/ppp2ppp/5n2/3P4/5P2/2NQ4/PPP3PP/R1B1KBNR@b1c3]]
+
+Seria muito ruim jogar c4 e tentar segurar o peão a mais à custa do desenvolvimento. As pretas logo ocupariam a coluna "e" com a torre, e as brancas não teriam tempo de pôr o rei em segurança. Por exemplo: 6. c4 Bc5 7. Cf3 O-O 8. Be2 Te8, e já há ameaças de ...Ce4 ou ...Cg4, seguidos de ...Bf2+ ou ...Cf2.
+
+▶ 6... Bc5 7. Bd2
+
+[[fen:rnbqk2r/ppp2ppp/5n2/2bP4/5P2/2NQ4/PPPB2PP/R3KBNR@c1d2]]
+
+As brancas gostariam, claro, de jogar Be3 para disputar a diagonal, mas perderiam o direito de rocar depois de ...De7. Isso é prejudicial sempre que as linhas do centro estão abertas ou podem ser abertas a qualquer momento.
+
+▶ 7... O-O 8. O-O-O Cbd7 9. Be2 Cb6 10. Bf3 Bg4 11. Be3
+
+[[fen:r2q1rk1/ppp2ppp/1n3n2/2bP4/5Pb1/2NQBB2/PPP3PP/2KR2NR@d2e3]]
+
+11. Be3? As brancas ainda não completaram o desenvolvimento, e a primeira preocupação deveria ser tirar o cavalo de g1. Isso era fácil: 11. Bxg4 Cxg4 12. Ch3. Depois do lance do texto, as pretas não só ocupam a coluna "e" como ganham um tempo ao fazê-lo.
+
+▶ 11... Bxe3+ 12. Dxe3 Te8 13. Dd4 Dd6
+
+[[fen:r3r1k1/ppp2ppp/1n1q1n2/3P4/3Q1Pb1/2N2B2/PPP3PP/2KR2NR]]
+
+O plano preto é óbvio: ganhar o peão de d5. O material ficará igual, mas restará um defeito na posição branca, o peão exposto de f4, e isso pesará no final.
+
+▶ 14. h3
+
+[[fen:r3r1k1/ppp2ppp/1n1q1n2/3P4/3Q1Pb1/2N2B1P/PPP3P1/2KR2NR@h2h3]]
+
+Agora a casa g3 fica desprotegida, o que é grave com vistas a um provável final de cavalos, em que mais cedo ou mais tarde será preciso jogar g3 para apoiar o peão de f4. Os peões de g3 e f4 ficariam fracos, com o rei branco na outra ala, e sob ameaça constante de captura. A partida segue exatamente assim, e a maneira simples e lógica com que Marshall faz valer a vantagem, em pouquíssimo tempo, mostra de forma convincente como uma estrutura de peões quebrada pode ser fatal no final. Em vez do lance do texto, as brancas deviam jogar 14. Bxg4 seguido de Cf3, completando o desenvolvimento sem mais um lance de peão.
+
+▶ 14... Bxf3 15. Cxf3 Tad8
+
+[[fen:3rr1k1/ppp2ppp/1n1q1n2/3P4/3Q1P2/2N2N1P/PPP3P1/2KR3R@a8d8]]
+
+A partida continuou: 16. The1 Txe1 17. Txe1 Cbxd5 18. Cxd5 Cxd5 19. g3 h6. As pretas abrem uma "janela" para o rei. Aqui o lance é correto, pois a ameaça de mate prende a torre preta à oitava fileira. É errado abrir a janela o mais cedo possível, "por via das dúvidas", como os jogadores fracos gostam de fazer, antes que fique demonstrado que será necessária ou que haverá um final de torres.
+
+No 20º lance, as brancas têm medo de jogar 20. Dxa7, por causa de ...Cb4, que ameaça ...Cxc2 seguido de ...Dc6; a defesa ficaria difícil, pois ...Dc5 ameaçaria mate, e 21. Da4 provocaria um ataque perigoso, começando com ...b5. Quando os jogadores rocam em alas opostas, há sempre o perigo de o adversário sacrificar peões para abrir colunas para torres e dama contra o rei rocado. A partida ganha então um caráter violento, e como tudo costuma se decidir no meio-jogo, as considerações de final — número e posição dos peões — podem ser deixadas de lado. A experiência mostra que quem desenvolve primeiro o ataque tende a vencer, e que pouco adianta sofrer passivamente um assalto desses sem tentar um contra-ataque.
+
+Partidas assim são muito difíceis de entender para o iniciante. Há nelas algo de violento e difícil de avaliar, e são necessários anos de prática para adquirir o julgamento que permite pesar ataque e contra-ataque quando os reis rocaram em alas opostas.
+
+20. a3 a6 21. Td1 Cf6 22. Dxd6 Txd6 23. Txd6 cxd6 24. Cd4 Ce4 25. Ce2 Rf8. O rei preto agora avança de forma irresistível e ataca os peões enfraquecidos da ala do rei. O rei branco não consegue se aproximar, pois um xeque do cavalo preto ganharia um peão na hora. O final é fácil.
+
+26. c3 Re7 27. Rc2 Re6 28. b3 Cf2 29. Cd4+ Rf6 30. h4 h5. Agora o peão de g3 está "atrasado" e, portanto, perdido.
+
+31. c4 Ce4 32. Ce2 Rf5 33. Rd3 Cf2+ 34. Rc3 Rg4 35. b4 Ce4+ 36. Rd4 Cxg3, e as brancas abandonam.

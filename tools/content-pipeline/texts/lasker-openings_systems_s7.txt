@@ -1,0 +1,47 @@
+# Sistemas de abertura (7/10)
+
+Para não ceder a casa b4 às pretas, as brancas também podem tentar a seguinte manobra (partindo de 5... Cc6):
+
+6. dxc5 Bxc5 7. a3 O-O 8. b4 Bd6 9. Bb2
+
+Se as pretas imitarem os lances brancos — 9... dxc4 10. Bxc4 a6 11. O-O b5 12. Bd3 Bb7 —, o resultado é a posição simétrica do Diagrama 36.
+
+[[fen:r2q1rk1/1b3ppp/p1nbpn2/1p6/1P6/P1NBPN2/1B3PPP/R2Q1RK1]]
+
+Ao tratar do meio-jogo, veremos que mesmo nesta posição aparentemente igualada a influência do primeiro lance continua atuando.
+
+Para entender melhor o jogo de peão da dama, precisamos examinar de perto os primeiros lances. Já no segundo lance as brancas podem jogar 2. c4 e transformar a partida num Gambito da Dama, que as pretas podem aceitar ou recusar. As pretas teriam razão em jogar 2... dxc4 — favorecendo o objetivo branco de afastar o peão "d" preto — se pudessem manter o peão do gambito para sempre, ou se ceder a casa d5 fizesse parte de um sistema de desenvolvimento bem pensado. Este último era o caso, por exemplo, na sequência que levou à posição do Diagrama 36. Mas as pretas fazem bem em esperar que as brancas movam o bispo do rei antes de tomar o peão em c4: isso obriga o bispo a se mover duas vezes, e as pretas recuperam o tempo que perderam ao jogar ...dxc4.
+
+Seria totalmente incorreto tentar manter o peão com ...b5, assim:
+
+2. c4 dxc4 3. Cf3 Cf6 4. e3 b5 5. a4
+
+[[fen:rnbqkb1r/p1p1pppp/5n2/1p6/P1pP4/4PN2/1P3PPP/RNBQKB1R]]
+
+Diagrama 37.
+
+Se agora as pretas responderem 5... bxa4, as brancas simplesmente jogam Bxc4, e o peão de a4 logo se perde. Se jogarem 5... c6, as brancas recuperam o peão com 6. b3 cxb3 7. axb5 cxb5 8. Bxb5+, seguido de Dxb3, e ainda ficam muito à frente no desenvolvimento.
+
+Essas considerações levam à conclusão de que, depois de 2. c4, nada estimula as pretas a tomar o peão. Ao contrário: elas protegerão o peão central, que as brancas querem atrair, com ...e6 ou ...c6. Tentar desenvolver o bispo da dama antes de jogar ...e6 não é recomendável, porque o peão de b7 fica desprotegido e sujeito ao ataque imediato 3. Db3. Das duas respostas restantes, 2... e6 e 2... c6, trato primeiro da primeira, por ser a mais natural, já que ...c6 não combina com o plano de abrir a coluna "c" para as torres. As brancas, por sua vez, podem desenvolver o bispo da dama antes de jogar e3, assim:
+
+2. c4 e6 3. Cc3 Cf6 4. Bg5, e a partida poderia seguir com 4... Cbd7 (Diagrama 38).
+
+Não há o que criticar neste lance, embora ele feche o bispo, já que este só pode ser desenvolvido com eficácia em b7. Além disso, o cavalo em d7 apoia o planejado ...c5. As brancas não podem ganhar um peão agora com 5. cxd5 exd5 6. Cxd5, por causa de 6... Cxd5! 7. Bxd8 Bb4+, e as pretas recuperam a dama, ficando com uma peça a mais. Por isso as brancas jogam primeiro 5. e3, e depois de 5... Be7 6. Cf3 O-O 7. Tc1 b6 8. cxd5 exd5 9. Bd3 Bb7 todas as peças estão desenvolvidas racionalmente.
+
+[[fen:r1bqkb1r/pppn1ppp/4pn2/3p2B1/2PP4/2N5/PP2PPPP/R2QKBNR]]
+
+Um sistema bem diferente surge quando as pretas não esperam desenvolver as peças para avançar o peão a c5, mas o fazem já no terceiro lance.
+
+Aqui as pretas têm a vantagem de poder evitar a cravada do cavalo pelo bispo da dama branco:
+
+2. c4 e6 3. Cc3 c5 4. Cf3 Cc6!
+
+Agora as pretas ameaçam ...dxc4, atacando o peão de d4. Se as brancas jogarem e3, chegamos à posição do Diagrama 35. Se quiserem desenvolver antes o bispo da dama, precisam se antecipar à ameaça com cxd5.
+
+Depois de
+
+5. cxd5 exd5
+
+surge a terceira das posições típicas do Gambito da Dama, a do Diagrama 39. Há duas continuações a considerar. As brancas podem desenvolver o bispo do rei em g2 (com g3) e concentrar-se no peão de d5, um tanto fraco, ou colocar o bispo numa das casas da diagonal f1–a6. No primeiro caso, o peão "e" nem precisa avançar, e o bispo da dama
+
+[[fen:r1bqkbnr/pp3ppp/2n5/2pp4/3P4/2N2N2/PP2PPPP/R1BQKB1R]]

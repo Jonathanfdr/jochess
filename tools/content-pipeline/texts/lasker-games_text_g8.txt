@@ -1,0 +1,137 @@
+# Blackburne × Em. Lasker
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Partida Escocesa.
+
+▶ 1. e4 e5 2. Cf3 Cc6 3. d4 exd4 4. Cxd4 Bc5
+
+[[fen:r1bqk1nr/pppp1ppp/2n5/2b5/3NP3/8/PPP2PPP/RNBQKB1R@f8c5]]
+
+▶ 5. Be3 Df6
+
+[[fen:r1b1k1nr/pppp1ppp/2n2q2/2b5/3NP3/4B3/PPP2PPP/RN1QKB1R@d8f6]]
+
+A ameaça Cxc6 seguida de Bxc5 precisa ser enfrentada de algum modo. 5... d6 não satisfaz, pois as pretas ficariam com peões triplicados depois da dupla troca. Uma alternativa ao lance do texto é 5... Bb6. Mas ...Df6 tem a vantagem de desenvolver uma peça e, embora seja a dama, as brancas não têm logo oportunidade de expulsá-la, como costuma acontecer quando a dama sai cedo.
+
+▶ 6. c3 Cge7 7. Cc2
+
+[[fen:r1b1k2r/ppppnppp/2n2q2/2b5/4P3/2P1B3/PPN2PPP/RN1QKB1R@d4c2]]
+
+Para desenvolver o cavalo da dama.
+
+▶ 7... b6
+
+[[fen:r1b1k2r/p1ppnppp/1pn2q2/2b5/4P3/2P1B3/PPN2PPP/RN1QKB1R@b7b6]]
+
+7... b6! Entre três lances possíveis, Lasker escolhe o que mais contribui para o desenvolvimento. ...Bb6 não ajuda nesse sentido, e ...Bxe3 traria o cavalo branco mais para o jogo. O lance do texto prepara o bispo em b7, com a opção de rocar grande. Se as brancas trocam os bispos, abrem mão do controle de d4. ...d6 poderia ter o mesmo resultado, mas aí a troca daria às brancas maioria de peões na ala do rei, enquanto os três peões brancos da ala da dama segurariam os pretos, um deles dobrado.
+
+▶ 8. Cd2 Dg6
+
+[[fen:r1b1k2r/p1ppnppp/1pn3q1/2b5/4P3/2P1B3/PPNN1PPP/R2QKB1R@f6g6]]
+
+A troca de bispos permite às brancas jogar Ce3, evitando o lance enfraquecedor g3. 9. Bf4 seria respondido com ...d5!.
+
+▶ 9. Bxc5 bxc5 10. Ce3 Tb8 11. b3 O-O 12. Bc4
+
+[[fen:1rb2rk1/p1ppnppp/2n3q1/2p5/2B1P3/1PP1N3/P2N1PPP/R2QK2R@f1c4]]
+
+12. Bc4 impede ...f5. À primeira vista parece que o peão "c" deveria ir a c4, já que o avanço do peão "b" o enfraqueceu. Mas as brancas não podem deixar um cavalo preto se instalar em d4.
+
+▶ 12... d6 13. f4
+
+[[fen:1rb2rk1/p1p1nppp/2np2q1/2p5/2B1PP2/1PP1N3/P2N2PP/R2QK2R]]
+
+13. f4! As pretas ameaçavam ...Rh8 para jogar ...f5. A posição branca ficaria então muito ruim, e por isso elas decidem, com razão, antecipar-se, mesmo ao custo de um peão. Para ganhar o peão de c3, as pretas precisam perder vários lances com a dama, e as brancas ganham tempo para um ataque na ala do rei. O sacrifício de peão é de fato muito promissor.
+
+▶ 13... Df6 14. O-O Dxc3 15. Tf3
+
+[[fen:1rb2rk1/p1p1nppp/2np4/2p5/2B1PP2/1Pq1NR2/P2N2PP/R2Q2K1@f1f3]]
+
+Parece haver muitas ameaças aqui, e a posição é difícil de avaliar. Depois de livrar a dama, as pretas se esforçam para forçar ...f5. Assim que conseguirem, terão partida ganha, pois a coluna aberta servirá tanto para a defesa quanto para o contra-ataque.
+
+▶ 15... Dd4 16. Rh1 Be6 17. Tc1 Bxc4 18. Txc4 Db2
+
+[[fen:1r3rk1/p1p1nppp/2np4/2p5/2R1PP2/1P2NR2/Pq1N2PP/3Q3K@d4b2]]
+
+18... Df6 é impossível, sem falar que bloquearia o peão de f7: 18... Df6 19. e5 dxe5 20. Ce4, etc.
+
+▶ 19. Tc2 Df6
+
+[[fen:1r3rk1/p1p1nppp/2np1q2/2p5/4PP2/1P2NR2/P1RN2PP/3Q3K@b2f6]]
+
+Agora o ataque mostrado na nota anterior pode ser respondido com ...Dh4.
+
+▶ 20. Cg4
+
+[[fen:1r3rk1/p1p1nppp/2np1q2/2p5/4PPN1/1P3R2/P1RN2PP/3Q3K@e3g4]]
+
+Aqui 20. g4 seria respondido com ...Cd4, por exemplo 20. g4 Cd4 21. g5 Dg6 22. Tg3 f5.
+
+▶ 20... Dg6 21. Tg3 f5 22. Ce5 De6 23. Cxc6 Cxc6 24. e5 Cb4
+
+[[fen:1r3rk1/p1p3pp/3pq3/2p1Pp2/1n3P2/1P4R1/P1RN2PP/3Q3K@c6b4]]
+
+24... Cb4! impede a torre de ocupar a coluna "d", que está para ser aberta.
+
+▶ 25. Tc4 dxe5 26. Da1 Dd7
+
+[[fen:1r3rk1/p1pq2pp/8/2p1pp2/1nR2P2/1P4R1/P2N2PP/Q6K@e6d7]]
+
+26... Dd7! Se agora Dxe5, as pretas jogam ...Tf7, com ameaças irrespondíveis de ...Te8 ou ...Td8.
+
+▶ 27. Cf3 exf4 28. Ce5 De7 29. Txf4 Tbe8 30. Cc4 De1+
+
+[[fen:4rrk1/p1p3pp/8/2p2p2/1nN2R2/1P4R1/P5PP/Q3q2K@e7e1]]
+
+▶ 31. Tf1 Dxa1 32. Txa1 Cxa2 33. h3 f4 34. Td3 Cb4
+
+[[fen:4rrk1/p1p3pp/8/2p5/1nN2p2/1P1R3P/6P1/R6K@a2b4]]
+
+▶ 35. Td7 f3 36. gxf3 Txf3 37. Txa7 Cd3
+
+[[fen:4r1k1/R1pR2pp/8/2p5/2N5/1P1n1r1P/8/7K@b4d3]]
+
+37... Cd3 ameaça mate em seis lances.
+
+▶ 38. Ta1 Ce1
+
+[[fen:4r1k1/2pR2pp/8/2p5/2N5/1P3r1P/8/R3n2K@d3e1]]
+
+O mate volta a ser ameaçado.
+
+▶ 39. Cd2 Txh3+ 40. Rg1 Tg3+ 41. Rh2 Td3 42. Txe1 Txd2+
+
+[[fen:4r1k1/2pR2pp/8/2p5/8/1P6/3r3K/4R3@d3d2]]
+
+▶ 43. Txd2 Txe1 44. Td7 Te3 45. Txc7 Txb3 46. Txc5 h6
+
+[[fen:6k1/6p1/7p/2R5/8/1r6/7K/8@h7h6]]
+
+Mais alguns lances "por diversão".
+
+▶ 47. Tc6
+
+[[fen:6k1/6p1/2R4p/8/8/1r6/7K/8@c5c6]]
+
+▶ 47... Rh7 48. Rg2 h5 49. Ta6 g6 50. Ta4 Rh6 51. Tc4 Tb2+
+
+[[fen:8/8/6pk/7p/2R5/8/1r4K1/8@b3b2]]
+
+▶ 52. Rg3 Rg5 53. Tc3 h4+ 54. Rh3 Rh5 55. Tc4 Tb3+
+
+[[fen:8/8/6p1/7k/2R4p/1r5K/8/8@b2b3]]
+
+▶ 56. Rh2 g5 57. Ta4 Tb2+ 58. Rh1 h3 59. Tc4 g4
+
+[[fen:8/8/8/7k/2R3p1/7p/1r6/7K@g5g4]]
+
+▶ 60. Rg1 g3 61. Tc5+ Rg6 62. Tc1 Rf5 63. Ta1 Td2
+
+[[fen:8/8/8/5k2/8/6pp/3r4/R5K1@b2d2]]
+
+▶ 64. Te1 Rf4 65. Ta1 Re3 66. Ta3+ Td3 67. Ta1 Re2
+
+[[fen:8/8/8/8/8/3r2pp/4k3/R5K1@e3e2]]
+
+As brancas abandonam.

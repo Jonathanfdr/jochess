@@ -1,0 +1,35 @@
+# Jogo de peões e centro na abertura (3/4)
+
+Concluímos, então, que as pretas não podem manter o peão em e5 e precisam ceder o centro com 2... exd4. Depois tentarão afastar o peão de e4 avançando o próprio peão para d5, ou aproveitar a coluna "e", aberta pelo segundo lance, para operar contra o peão de e4. As torres são as peças indicadas para essa tarefa. Veremos depois como executar esses planos.
+
+No Gambito do Rei, a tentativa das brancas de afastar o peão de e5 pode ser ignorada com segurança.
+
+O lance 2. f4 não ameaça tomar o peão de e5, pois as pretas ganhariam o peão de e4 com ...Dh4+. Por isso as pretas podem desenvolver-se com tranquilidade com 2... Bc5; e, se as brancas impedirem o xeque da dama com 3. Cf3, nada impede as pretas de proteger o peão de e5 com ...d6, já que o bispo do rei está desenvolvido. Depois de 4. Bc4, as pretas ainda não precisam proteger o peão com ...Cc6 e podem jogar primeiro ...Cf6, porque 5. fxe5 dxe5 6. Cxe5 seria respondido por 6... Dd4, ganhando uma peça (ataca o cavalo de e5 e ameaça mate em f2). As pretas levam vantagem nesses primeiros choques porque fizeram um lance de desenvolvimento com peça, enquanto as brancas fizeram um lance de peão inútil para o desenvolvimento.
+
+[[fen:r2qk2r/ppp2ppp/2np1n2/2b1p3/2B1PPb1/2NP1N2/PPP3PP/R1BQK2R]]
+
+Diagrama 18.
+
+O Diagrama 18 mostra a posição que resulta destes lances plausíveis:
+
+2. f4 Bc5 3. Cf3 d6 4. Bc4 Cf6 5. d3 Cc6 6. Cc3 Bg4
+
+Se as brancas quiserem rocar do lado do rei — o que devia ser sua intenção ao jogar 2. f4 —, terão de jogar Ca4 e Cxc5 (o bispo de c5 impede o roque, pois controla g1).
+
+Embora isso não traga desvantagem às pretas, elas poderiam evitar a troca do bispo do rei jogando 6... a6 em vez de 6... Bg4. Se então as brancas jogarem f5 para impedir o desenvolvimento do bispo da dama preto e liberar o próprio, a pressão sobre o peão de e5 desaparece de vez, e cedo ou tarde as pretas romperão pela coluna "d" (com ...d5), pois o peão já não é necessário em d6 para apoiar o centro.
+
+Outra estrutura de peões surge se as brancas forçarem já a troca do peão central preto com d4. Por exemplo:
+
+2. f4 Bc5 3. Cf3 d6 4. d4 exd4 5. Cxd4, ou 4. c3 Cf6 5. d4 exd4 6. cxd4 Bb6.
+
+Aqui as pretas podem obter vantagem cedo atacando o peão de e4 e ocupando a coluna "e" depois de rocar do lado do rei.
+
+Pensando bem, o estudante deve, na minha opinião, recusar o gambito, pois assim obtém um desenvolvimento fácil e satisfatório. O "Gambito do Rei Aceito", em que as pretas tentam manter o peão do gambito, é muito difícil e leva cedo a complicações que só um especialista pode dominar.
+
+(Como exemplo do jogo difícil que surge quando as pretas defendem o peão no Gambito do Rei, eis a variante mais recente de um ataque introduzido pelo Professor I. L. Rice, o "Gambito Rice":
+
+1. e4 e5 2. f4 exf4 3. Cf3 g5 4. h4 g4 5. Ce5 Cf6 6. Bc4 d5 7. exd5 Bd6 8. O-O Bxe5 9. Te1 De7 10. c3 Ch5 11. d4 Cd7 12. dxe5 Cxe5 13. b3 O-O 14. Ba3 Cf3+ 15. gxf3 Dxh4 16. Te5 Bf5 17. Cd2 Dg3+ 18. Rf1 Dh2 19. Bxf8 g3 20. Bc5 g2+ 21. Re1 Dh4+ 22. Re2 Cg3+ 23. Rf2 Ce4+ 24. Rxg2 Bh3+ 25. Rh1 Rh8 26. Cxe4 Tg8 27. Tg5, com possibilidades interessantes.
+
+Inúmeras variantes interessantes são possíveis, mas discuti-las foge ao objetivo deste livro; elas se encontram nos livros de análise de aberturas.)
+
+Portanto, não é sensato que o iniciante aceite o gambito, a menos que tenha a chance de se compensar pela perda do peão central forçando também a troca do peão central branco. A linha seguinte cumpre essa condição:

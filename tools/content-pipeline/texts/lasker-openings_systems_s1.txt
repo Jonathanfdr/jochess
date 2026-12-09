@@ -1,0 +1,51 @@
+# Sistemas de abertura (1/10)
+
+(Em todos os exemplos a seguir, os primeiros lances são 1. e4 e5.)
+
+I. GAMBITO CENTRAL
+
+2. d4 exd4 3. Dxd4 Cc6 4. De3 Cf6 5. Cc3 Be7 6. Bd2 d5!
+
+II. ABERTURA DO BISPO DO REI
+
+2. d4 exd4 3. Bc4 Cf6 4. e5 d5!
+
+III. GAMBITO ESCOCÊS
+
+2. Cf3 Cc6 3. d4 exd4 4. Bc4 Cf6 5. e5 d5! (ou 4. c3 d5!)
+
+IV. PARTIDA ESCOCESA
+
+2. Cf3 Cc6 3. d4 exd4 4. Cxd4 Cf6 5. Cc3 Bb4 6. Cxc6 bxc6 7. Bd3 d5!
+
+Em nenhum caso as pretas devem abrir mão da chance de jogar ...d5. Depois de 2. d4 exd4 3. Cf3, é tentador proteger o peão de d4 com ...c5, mas então as brancas sacrificariam um peão com c3, abrindo para si a coluna "d" e impedindo para sempre o ...d5 preto. Assim, ao custo de um peão, as brancas obtêm uma vantagem posicional decisiva.
+
+De fato, depois de 4. c3 dxc3 5. Cxc3 (Diagrama 20), as brancas têm os dois cavalos desenvolvidos e os bispos livres, enquanto as pretas não têm nenhuma peça fora. As pretas ainda terão de jogar ...d6 para mobilizar o bispo da dama, deixando e7 como única casa para o bispo do rei; e, por fim, o peão "atrasado" de d6 (um peão é "atrasado" quando não pode avançar para ficar protegido por outro peão) fica exposto a ataques constantes e é difícil de defender.
+
+[[fen:rnbqkbnr/pp1p1ppp/8/2p5/4P3/2N2N2/PP3PPP/R1BQKB1R]]
+
+O melhor plano para as pretas é recusar o presente duvidoso do peão e buscar uma das posições mostradas acima, nas quais, jogando ...d5 cedo, garantem o desenvolvimento livre de todas as forças.
+
+As pretas podem jogar ...d5 cedo em todas as aberturas em que as brancas não forçam o lance defensivo ...d6 atacando o peão de e5. Por exemplo, no Gambito do Rei, como 2. f4 não ameaça fxe5, as pretas podem responder logo 2... d5 (Contragambito Falkbeer). Depois de 3. exd5 e4 (para permitir ...Cf6, que agora não é possível por causa de fxe5) 4. d3 exd3 5. Dxd3, as brancas têm um peão a mais, mas a dama atrapalha o bispo do rei; por isso as pretas têm melhores chances de desenvolvimento e devem, no mínimo, recuperar o peão.
+
+Um segundo exemplo é a Partida Vienense:
+
+2. Cc3 Cf6 3. f4 d5 (Diagrama 21)
+
+Se as brancas jogarem 4. exd5, as pretas podem jogar ...e4, como no Falkbeer. Já contra 4. fxe5, as pretas jogam ...Cxe4 sem a menor dificuldade de desenvolvimento. Por exemplo:
+
+4. fxe5 Cxe4 5. Cf3 Be7 6. d4 f6 7. Bd3 Cxc3 8. bxc3 O-O 9. O-O Cc6 (ou 9... Bg4)
+
+e as pretas logo terão também uma coluna aberta para a torre, sem desvantagem posicional.
+
+[[fen:rnbqkb1r/ppp2ppp/5n2/3pp3/4PP2/2N5/PPPP2PP/R1BQKBNR]]
+
+Diagrama 21.
+
+Há, porém, uma abertura em que as pretas têm enorme dificuldade para impedir que as brancas obtenham vantagem posicional no centro. É a Ruy Lopez (ou Abertura Espanhola), considerada por muitos a mais forte para as brancas. Os lances iniciais são: 1. e4 e5 2. Cf3 Cc6 3. Bb5. Com este lance as brancas atacam logo, embora indiretamente, o peão de e5, ameaçando trocar o bispo pelo cavalo. Mas, para que a captura funcione, as brancas precisam antes proteger o próprio peão de e4, que se perderia depois de 4. Bxc6 dxc6 5. Cxe5 Dd4!. Por isso, de início, as pretas não precisam se preocupar com a troca ameaçada.
+
+Vou tratar com certa extensão das várias defesas à disposição das pretas; estudando esta importantíssima abertura, teremos ocasião de notar muitos pontos de interesse geral para as operações no centro.
+
+Em linhas gerais, há dois sistemas de defesa totalmente diferentes: ou as pretas tentam manter o peão central, ou, cedendo o centro, buscam outra vantagem como compensação.
+
+As pretas só conseguem manter o peão central se puderem evitar a troca do cavalo da dama. Como se vê facilmente, as brancas podem atacar o peão de e5 uma segunda vez com d4, e depois de ...d6 qualquer outro lance defensivo atrapalharia o desenvolvimento. Essas considerações levam à primeira linha principal de defesa, em que as pretas jogam 3... a6. Depois de 4. Ba4, as pretas podem desfazer a cravada jogando ...b5 no momento oportuno. Se as brancas trocarem o bispo pelo cavalo de imediato, podem eliminar o peão central preto depois de 4... dxc6 com 5. d4; mas a troca dá às pretas um desenvolvimento livre e, portanto, um bom jogo.

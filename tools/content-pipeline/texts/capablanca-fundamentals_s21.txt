@@ -1,0 +1,45 @@
+# 21. Ataques diretos em massa
+
+No primeiro caso, o ataque deve ser feito com força suficiente para garantir o sucesso. Em hipótese alguma se deve levar um ataque direto ao rei até as últimas consequências sem ter certeza absoluta de que dará certo, porque o fracasso, nesses casos, é um desastre.
+
+Exemplo 50 — Um bom exemplo de ataque direto bem-sucedido contra o rei.
+
+Aqui as brancas poderiam simplesmente jogar Bc2 e ainda ter a melhor posição, mas preferem atacar já o lado do rei, certas de que o ataque levará à vitória. A partida seguiu:
+
+[[fen:r1bq1rk1/pp2nppp/4p3/2n5/8/2NBPN2/PP3PPP/R2Q1RK1]]
+
+12. Bxh7+ Rxh7 13. Cg5+ Rg6 14. Dg4 f5
+
+O melhor. 14... e5 seria imediatamente fatal: 15. Ce6+ Rf6 16. f4 e4 17. Dg5+ Rxe6 18. De5+ Rd7 19. Tfd1+ Cd3 20. Cxe4 Rc6 (se 20... Re8, 21. Cd6+ ganha a dama) 21. Txd3 Dxd3 22. Tc1+ Rb6 23. Dc7+, com mate em poucos lances.
+
+15. Dg3 Rh6 16. Dh4+ Rg6 17. Dh7+ Rf6
+
+Se 17... Rxg5, 18. Dxg7+ e mate em poucos lances.
+
+18. e4 Cg6 19. exf5 exf5 20. Tad1 Cd3 21. Dh3 Cdf4 22. Dg3 Dc7 23. Tfe1 Ce2+
+
+Este erro perde imediatamente, mas a partida não tinha salvação; por exemplo, 23... Be6 24. Txe6+ Cxe6 25. Cd5#.
+
+24. Txe2 Dxg3 25. Ch7+ Rf7 26. hxg3 Th8 27. Cg5+ Rf6 28. f4, e as pretas abandonam.
+
+Exemplo 51 — Outro exemplo do mesmo tipo:
+
+[[fen:r1bq1k1r/b5pp/1nRN4/4p3/1P2P1n1/5NB1/P4PPP/3Q1RK1]]
+
+Aqui o simples 21. Cxe5 ganharia, mas as brancas buscam complicações e suas belezas. Esse caminho é muito arriscado enquanto não se tem ampla experiência de partidas de mestres que permita enxergar todas as possibilidades da posição. Esta partida, que ganhou o prêmio de brilhantismo em São Petersburgo, 1914, seguiu assim:
+
+21. Bh4 Dd7 22. Cxc8 Dxc6 23. Dd8+ De8
+
+Se 23... Rf7, 24. Cd6+, o rei se move e 25. mate.
+
+24. Be7+ Rf7 25. Cd6+ Rg6 26. Ch4+ Rh5
+
+Se 26... Rh6, 27. Cdf5+ Rh5 28. Cxg7+ Rh6 29. Chf5+ Rg6 30. Dd6+ e mate no lance seguinte.
+
+27. Cxe8 Txd8 28. Cxg7+ Rh6 29. Cgf5+ Rh5 30. h3!
+
+O clímax da combinação iniciada com 21. Bh4. As brancas ainda ameaçam mate, e a melhor forma de evitá-lo é as pretas devolverem todo o material ganho, ficando com três peões a menos.
+
+Repare que nesses exemplos o ataque é feito com todas as peças disponíveis, e que muitas vezes, como em algumas variantes, é a entrada da última peça que derruba o inimigo. Isso confirma o princípio:
+
+Ataques diretos e violentos contra o rei devem ser feitos em massa, com força total, para garantir o sucesso. A resistência deve ser vencida a qualquer custo; o ataque não pode ser interrompido, porque nesses casos isso significa a derrota.

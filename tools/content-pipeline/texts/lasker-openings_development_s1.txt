@@ -1,0 +1,45 @@
+# Desenvolvimento (1/3)
+
+A ABERTURA
+
+No primeiro lance, as únicas peças que podem sair são os cavalos. Para desenvolver as outras é preciso mover peões antes, e os melhores lances de peão são os que abrem caminho para o maior número possível de peças. O desenvolvimento rápido é da maior importância: quem primeiro consegue levar todas as peças, das posições iniciais desajeitadas, para casas onde dominam o maior número possível de casas tem mais chance de concentrar forças superiores num ponto importante.
+
+Daí se segue que as brancas, por terem o primeiro lance, estão, por assim dizer, sempre moralmente autorizadas a atacar, enquanto as pretas devem assumir a defesa. Compreender essa verdade já é um passo na direção certa. Infelizmente a maioria dos iniciantes não a percebe e prepara, desde o início, a perda da partida.
+
+Não há muitos lances de peão que desenvolvem. Do ponto de vista do desenvolvimento rápido, só e4 e d4 merecem atenção, pois liberam o bispo e a dama, enquanto os outros lances de peão liberam uma única peça. Em geral basta mover dois ou três peões para permitir o desenvolvimento de todas as peças, e é bom, por princípio, fazer na abertura só os lances de peão necessários para isso. Mover outros peões significa, na prática, perder um tempo. "Perder um tempo" é fazer um lance que não é essencial para chegar à posição desejada — e também levar uma peça a uma casa em mais lances do que o necessário.
+
+Vou mostrar algumas partidas com as consequências de longo alcance de perder tempos. A primeira é um exemplo típico, ainda que grosseiro, muito instrutivo:
+
+1. e4 e5 2. d4 exd4 3. Dxd4 Cc6 4. De3 Cf6 5. h3
+
+Não vou discutir o sistema de desenvolvimento das brancas nos quatro primeiros lances, mas o último lance é claramente falho. É a perda de tempo que aparece na grande maioria das partidas de iniciantes. Não era preciso impedir ...Cg4, pois o cavalo não poderia ficar ali para sempre. De qualquer modo, 5. Be2 teria o mesmo efeito e ainda desenvolveria uma peça.
+
+5... Be7 6. a3
+
+Isto, claro, é muito ruim. As consequências dessa segunda perda de tempo são rápidas e fatais.
+
+6... O-O 7. Bc4
+
+Finalmente um lance de desenvolvimento.
+
+7... Te8 8. Db3
+
+Mais um lance de dama. O ataque ao peão de f7 pode ser tentador, mas é necessariamente incorreto — e por quê? Porque as brancas estão muito atrasadas no desenvolvimento. Diante disso, é inútil analisar qualquer ataque. O iniciante tem dificuldade em se acostumar a esse modo de pensar: prefere desenrolar longas cadeias de variantes, nas quais quase sempre se perde. Mesmo jogadores mais fortes atrapalham a si mesmos ao se recusar a ver o valor de julgar uma posição pelas suas características gerais. Perdem um tempo precioso calculando variantes sem fim para sustentar posições que um raciocínio geral e lógico mostraria não valerem nada.
+
+[[fen:r1bqr1k1/ppppbppp/2n2n2/8/2B1P3/PQ5P/1PP2PP1/RNB1K1NR]]
+
+E então, como nesta posição, o castigo vem rápido.
+
+8... d5
+
+As brancas deviam ter previsto este lance. Era óbvio, pois a abertura da coluna "e" para a torre preta é perigosíssima para o rei branco, que ainda não rocou.
+
+9. Bxd5 Cxd5
+
+As pretas poderiam ter jogado 9... Dxd5 de imediato.
+
+10. Dxd5 Dxd5 11. exd5 Bb4++ (xeque duplo: do bispo e da torre de e8) 12. Rd1 Te1#
+
+Outro exemplo de perda de tempos, ainda que menos grosseiro, é a famosa partida que Morphy jogou contra o Duque Karl de Brunswick e o Conde Isouard, no camarote real da Ópera de Paris.
+
+1. e4 e5 2. Cf3 d6

@@ -1,0 +1,57 @@
+# Teichmann × Spielmann
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa Siciliana.
+
+▶ 1. e4 c5 2. Cc3 e6 3. Cge2
+
+[[fen:rnbqkbnr/pp1p1ppp/4p3/2p5/4P3/2N5/PPPPNPPP/R1BQKB1R@g1e2]]
+
+Isto equivale a Cf3, pois depois de d4 e ...cxd4 o cavalo retoma. Se, porém, as pretas jogam ...d5, há certa vantagem em ter o cavalo em e2, por exemplo 3... d5 4. exd5 exd5 5. d4. Se agora as pretas não trocam os peões, as brancas podem pôr o bispo do rei a atuar sobre o centro depois de g3 e Bg2.
+
+▶ 3... Cc6
+
+[[fen:r1bqkbnr/pp1p1ppp/2n1p3/2p5/4P3/2N5/PPPPNPPP/R1BQKB1R@b8c6]]
+
+As brancas podem trocar este cavalo mais tarde e assim tornar possível e5 quando acharem conveniente expulsar o cavalo preto de f6, onde ele terá de se desenvolver mais cedo ou mais tarde. Talvez seja prudente impedir e5 com ...Dc7 em vez do lance do texto. É uma defesa antiga, introduzida por Paulsen. Embora atrase o desenvolvimento das peças menores pretas, produz uma posição defensiva sólida, e a abertura da coluna "c" dá chances de ataque na ala da dama. A defesa poderia seguir assim: 3... a6 4. d4 cxd4 5. Cxd4 Dc7 6. Be3 Cf6 7. Be2 Be7 8. O-O b5, seguido de ...Bb7, ...d6, ...Cbd7, etc.
+
+▶ 4. d4 cxd4 5. Cxd4 a6 6. Cxc6 bxc6 7. Bd3 d5
+
+[[fen:r1bqkbnr/5ppp/p1p1p3/3p4/4P3/2NB4/PPP2PPP/R1BQK2R@d7d5]]
+
+▶ 8. O-O Cf6 9. Bf4 Bb4
+
+[[fen:r1bqk2r/5ppp/p1p1pn2/3p4/1b2PB2/2NB4/PPP2PPP/R2Q1RK1]]
+
+Como as brancas podem forçar as pretas a jogar ...g6, um lance enfraquecedor, com e5 e Dg4, as pretas deviam jogar ...g6 de imediato, para ter ...Ch5 em resposta a e5, mantendo assim uma peça na defesa da ala do rei. Depois do lance do texto, a ala do rei fica em perigo, e o ataque branco tem sucesso.
+
+▶ 10. e5 Cd7 11. Dg4 g6 12. Tfe1 c5
+
+[[fen:r1bqk2r/3n1p1p/p3p1p1/2ppP3/1b3BQ1/2NB4/PPP2PPP/R3R1K1@c6c5]]
+
+As pretas não devem, claro, aceitar o sacrifício da qualidade com ...d4: depois de 12... d4 13. Ce4 Bxe1 14. Cd6+ Rf8 15. Txe1, as pretas estão numa rede de mate sem saída, pois não têm tempo de reunir forças suficientes para a defesa. O lance do texto também não detém a maré, e as brancas logo forçam a vitória com uma bela combinação.
+
+▶ 13. a3 Ba5 14. Bg5 Db6
+
+[[fen:r1b1k2r/3n1p1p/pq2p1p1/b1ppP1B1/6Q1/P1NB4/1PP2PPP/R3R1K1@d8b6]]
+
+...Dc7 leva à mesma conclusão.
+
+▶ 15. b4 cxb4 16. Cxd5 exd5 17. e6
+
+[[fen:r1b1k2r/3n1p1p/pq2P1p1/b2p2B1/1p4Q1/P2B4/2P2PPP/R3R1K1@e5e6]]
+
+Revela-se o objetivo do 15º lance branco: sem ele, a torre de e1 estaria agora atacada (pelo bispo de b4).
+
+▶ 17... f5
+
+[[fen:r1b1k2r/3n3p/pq2P1p1/b2p1pB1/1p4Q1/P2B4/2P2PPP/R3R1K1@f7f5]]
+
+17... Cc5 falha por causa de 17... Cc5 18. exf7+ Rxf7 19. Te7+, seguido de Df4+.
+
+▶ 18. exd7+ Rxd7 19. Bxf5+
+
+[[fen:r1b4r/3k3p/pq4p1/b2p1BB1/1p4Q1/P7/2P2PPP/R3R1K1@d3f5]]
+
+18. exd7+, xeque duplo. As pretas abandonam.

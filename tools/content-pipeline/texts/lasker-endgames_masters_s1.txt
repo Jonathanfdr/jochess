@@ -1,0 +1,51 @@
+# Finais de partidas de mestres (1/4)
+
+Nas páginas seguintes dou alguns exemplos instrutivos tirados de torneios. Passo a passo veremos como é importante conhecer os finais simples do capítulo anterior. Muitas vezes é preciso calcular muitos lances à frente para achar o caminho certo, mas quase sempre é possível prever cada consequência com total certeza; além disso, com a redução das forças, não é preciso considerar tantas variantes. Isso explica a tendência do jogo moderno dos mestres a forçar a troca de peças assim que há a menor vantagem suficiente para chegar a um dos finais elementares em que a vitória pode ser forçada.
+
+I. DA PARTIDA TEICHMANN × BLACKBURNE (BERLIM, 1897)
+
+[[fen:8/6p1/2p1kp1p/8/p1p4P/P1P3P1/5PK1/8]]
+
+Diagrama 82.
+
+As pretas têm um peão a mais na ala da dama, mas, como está dobrado, a superioridade material não conta. Há, porém, uma vantagem perceptível: as brancas não conseguem criar uma posição de zugzwang, pois as pretas têm o lance ...c5 de reserva. As brancas também têm uma pequena fraqueza no lado do rei: o peão "h" avançou duas casas e é um alvo fácil. Essa desvantagem logo aparece.
+
+1. f3 Rf5 2. Rf2 h5 3. Rg2 g5 4. Rh3 Re5
+
+Com este lance as pretas exploram uma das fraquezas brancas. As brancas precisam trocar os peões: se o rei se mover, as pretas tomam em h4, liberando f5 para o rei, de onde mais tarde ele chega a e3 ou g3. Mas, depois da troca em g5, as pretas têm a chance de obter um "peão passado distante" na coluna "h".
+
+5. hxg5 fxg5 6. Rg2 Rf5 7. Rh2 Rf6
+
+Se as pretas jogassem logo 7... h4, as brancas responderiam 8. Rh3, e depois de 8... hxg3 9. Rxg3, as pretas teriam de gastar o lance de reserva ...c5 para ganhar a casa f4 para o rei. A partida então seria empate depois de 9... c5 10. Rg2! Rf4 11. Rf2, porque as brancas mantêm a oposição e as pretas não conseguem passar por e3 ou g3. Por isso as pretas manobram o rei de modo a chegar a f4 só quando o rei branco estiver em g3.
+
+8. Rg2 Rg6 9. Rh2 h4
+
+Agora nem 10. gxh4 nem 10. f4 adiantam. No primeiro caso, as pretas obtêm o peão passado distante. No segundo, as brancas obtêm o peão passado distante depois de 10. f4 gxf4 11. gxh4, mas o perdem de novo depois de 11... Rh5 12. Rh3 c5.
+
+10. Rh3 hxg3 11. Rxg3 Rf5
+
+Finalmente as pretas conquistaram a casa cobiçada (f4), mantendo o lance de reserva.
+
+12. Rf2 Rf4
+
+O rei branco não pode ir agora para g2, porque nesse caso o rei preto iria até o peão de c3 e promoveria em sete lances, enquanto as brancas, em sete lances, só levariam o peão de f3 até f7.
+
+13. Re2 Rg3 14. Re3 c5
+
+e vencem, pois as brancas já não conseguem segurar o peão de f3 e precisam trocá-lo pelo peão de g5; depois disso o rei preto chega à ala da dama com dois tempos de vantagem, por exemplo:
+
+15. Re2 Rg2 16. Re3 Rf1 17. Re4 Rf2 18. Rf5 Rxf3 19. Rxg5 Re3, etc.
+
+As pretas também teriam forçado a vitória se as brancas jogassem 12. Rg2: 12... Rf4 13. Rf2.
+
+Agora as brancas têm a oposição; depois que as pretas a tomam gastando o lance de reserva ...c5, elas a retomam com 14. Re2 Rg3 15. Re3. Mas não conseguem mantê-la depois de 15... Rh3, porque a casa d3, necessária para a oposição a distância, não está acessível. Depois de 16. Rd2 Rh2 17. Re3 Rg3 18. Re2 Rg2 19. Re3 Rf1, chegamos ao mesmo resultado.
+
+II. DA PARTIDA ED. LASKER × ROTLEVI (HAMBURGO, 1910)
+
+[[fen:5n2/ppp1k3/8/5K2/5P2/3N4/PP6/8]]
+
+Diagrama 83.
+
+As brancas têm vantagem porque as pretas precisam manter o rei ou o cavalo sempre perto do peão passado, vigiando seu avanço, enquanto o rei e o cavalo brancos podem atacar os peões pretos. Mas por enquanto os peões pretos estão tão atrás que o rei branco não consegue se aproximar deles. Por isso as brancas precisam antes forçá-los a avançar.
+
+1. Cc5 b6 2. Cd3 a5

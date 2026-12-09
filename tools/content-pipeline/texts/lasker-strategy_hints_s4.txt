@@ -1,0 +1,21 @@
+# Combinações elementares e cálculo (4/4)
+
+Também aqui há uma falha no cálculo simples, porque as unidades defensoras não estão seguras. Os iniciantes devem dar atenção especial a esta posição, muito frequente na prática.
+
+É fácil ver que o bispo não pode tomar o peão de c7, por causa de ...a6, que expulsa o cavalo de b5 e deixa o bispo de c7 sem defesa. Mas tomar com o cavalo também seria um erro, porque as pretas passariam a perseguir o bispo que o protege:
+
+1. Cxc7 g5 2. Bd6 Rc6 3. Ce8 Bf7, e as pretas ganham uma das peças.
+
+Por fim, mais um exemplo, em que uma peça defensora cravada torna impraticável o cálculo simples.
+
+No Diagrama 12 parece, à primeira vista, que as pretas podem jogar ...Cxe4: embora as brancas possam cravar o cavalo com Te1
+
+[[fen:r1b1k2r/pp3npp/2pn4/8/4PN2/6B1/PP4PP/RN3RK1]]
+
+e depois atacá-lo mais uma vez com o cavalo, as pretas pareceriam ter proteção suficiente com o outro cavalo e o bispo. As brancas não têm tempo de dobrar torres: se o fizerem, depois de Te2 as pretas tiram o rei da coluna e o cavalo escapa.
+
+Mas, com um simples sacrifício, as brancas põem em ação de repente a torre adormecida de a1:
+
+1... Cxe4 2. Te1 Bf5 3. Cc3 Cd6 4. Txe4+ Cxe4 5. Te1, e as brancas ganham duas peças pela torre.
+
+Esses exemplos bastam para dar ao iniciante a noção de economia de cálculo em todo tipo de combinação. Sobre essa base, sua capacidade de combinar crescerá depressa e se fortalecerá no fogo da prática. Na falta de adversário, a lacuna deve ser preenchida com livros sobre a arte da combinação, com exemplos tirados de partidas reais.

@@ -1,0 +1,75 @@
+# Capablanca × Blanco
+
+Cada trecho traz os lances em notação algébrica (C = cavalo, B = bispo, T = torre, D = dama, R = rei) e o tabuleiro logo abaixo, com o último lance marcado. Os comentários do autor foram traduzidos e adaptados para o português.
+
+Defesa Francesa.
+
+▶ 1. e4 e6 2. d4 d5 3. Cc3 dxe4 4. Cxe4 Cd7
+
+[[fen:r1bqkbnr/pppn1ppp/4p3/8/3PN3/8/PPP2PPP/R1BQKBNR@b8d7]]
+
+▶ 5. Cf3 Cgf6 6. Cxf6+ Cxf6 7. Ce5
+
+[[fen:r1bqkb1r/ppp2ppp/4pn2/4N3/3P4/8/PPP2PPP/R1BQKB1R@f3e5]]
+
+7. Ce5 frustra o plano preto de desenvolver o bispo da dama em b7.
+
+▶ 7... Bd6 8. Df3 c6
+
+[[fen:r1bqk2r/pp3ppp/2pbpn2/4N3/3P4/5Q2/PPP2PPP/R1B1KB1R@c7c6]]
+
+Ameaçava-se Bb5+ e, depois de ...c6, Cxc6.
+
+▶ 9. c3 O-O 10. Bg5 Be7 11. Bd3
+
+[[fen:r1bq1rk1/pp2bppp/2p1pn2/4N1B1/3P4/2PB1Q2/PP3PPP/R3K2R]]
+
+Jogue o que jogar agora, as pretas terão de criar alguma fraqueza para se defender de Dh3, Bxf6 e Dxh7#, e o ataque branco tem de dar certo. Todo o plano preto fica frustrado, pois o único motivo para abandonar o centro com ...dxe4 era ocupar a grande diagonal com o bispo da dama. Agora as peças da ala da dama só entram em jogo com muita dificuldade, e quando conseguirem já será tarde.
+
+▶ 11... Ce8
+
+[[fen:r1bqnrk1/pp2bppp/2p1p3/4N1B1/3P4/2PB1Q2/PP3PPP/R3K2R@f6e8]]
+
+Com a intenção de cortar a diagonal do bispo de d3 com ...f5. Se as pretas jogam ...g6 com a mesma intenção, as brancas jogam h4–h5 e hxg6, pondo a torre em jogo.
+
+▶ 12. Dh3 f5
+
+[[fen:r1bqnrk1/pp2b1pp/2p1p3/4NpB1/3P4/2PB3Q/PP3PPP/R3K2R@f7f5]]
+
+...h6 levaria a um desastre imediato: 12... h6 13. Bxh6 gxh6 14. Dxh6 f5 15. g4. O lance do texto evita o ataque imediato ao rei, mas o peão de e6 fica "atrasado", e as brancas se agarram imediatamente a essa fraqueza.
+
+▶ 13. Bxe7 Dxe7 14. O-O Tf6 15. Tfe1 Cd6 16. Te2 Bd7
+
+[[fen:r5k1/pp1bq1pp/2pnpr2/4Np2/3P4/2PB3Q/PP2RPPP/R5K1@c8d7]]
+
+▶ 17. Tae1 Te8 18. c4 Cf7 19. d5 Cxe5 20. Txe5 g6
+
+[[fen:4r1k1/pp1bq2p/2p1prp1/3PRp2/2P5/3B3Q/PP3PPP/4R1K1@g7g6]]
+
+Ameaçava-se 21. Bxf5.
+
+▶ 21. Dh4 Rg7 22. Dd4 c5 23. Dc3 b6 24. dxe6 Bc8
+
+[[fen:2b1r3/p3q1kp/1p2Prp1/2p1Rp2/2P5/2QB4/PP3PPP/4R1K1@d7c8]]
+
+▶ 25. Be2
+
+[[fen:2b1r3/p3q1kp/1p2Prp1/2p1Rp2/2P5/2Q5/PP2BPPP/4R1K1@d3e2]]
+
+O bispo vai se instalar em d5 e, tomem as pretas o peão ou não, ficam paralisadas, seja pelo próprio peão, seja pela cravada do bispo se o peão for tomado.
+
+▶ 25... Bxe6 26. Bf3 Rf7 27. Bd5 Dd6 28. De3 Te7 29. Dh6 Rg8
+
+[[fen:6k1/p3r2p/1p1qbrpQ/2pBRp2/2P5/8/PP3PPP/4R1K1@f7g8]]
+
+▶ 30. h4
+
+[[fen:6k1/p3r2p/1p1qbrpQ/2pBRp2/2P4P/8/PP3PP1/4R1K1@h2h4]]
+
+30. h4. A manobra decisiva, que rasga a corrente de peões à frente do rei.
+
+▶ 30... a6 31. h5 f4 32. hxg6 hxg6 33. Txe6
+
+[[fen:6k1/4r3/pp1qRrpQ/2pB4/2P2p2/8/PP3PP1/4R1K1@e5e6]]
+
+As pretas abandonam. Depois de 33... Texe6 34. Txe6 Txe6 35. Dxg6+, as brancas ganham uma peça. Uma partida belamente concisa.
