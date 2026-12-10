@@ -12,7 +12,7 @@ val signingFile = rootProject.file("keystore.properties")
 val signing = Properties().apply { if (signingFile.exists()) signingFile.inputStream().use { load(it) } }
 
 // Releases pass -PversionName=X.Y.Z (the Git tag). versionCode is derived from it so it only grows.
-val appVersion = (findProperty("versionName") as String?) ?: "1.4.0"
+val appVersion = (findProperty("versionName") as String?) ?: "1.4.1"
 val versionParts = appVersion.split('.').map { it.toIntOrNull() ?: error("Versão inválida: $appVersion (use X.Y.Z)") }
 require(versionParts.size in 2..3 && versionParts.drop(1).all { it in 0..99 }) { "Versão inválida: $appVersion (use X.Y.Z)" }
 val appVersionCode = versionParts[0] * 10000 + versionParts[1] * 100 + versionParts.getOrElse(2) { 0 }

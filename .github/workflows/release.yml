@@ -27,7 +27,7 @@ jobs:
       - name: Versão
         id: ver
         run: |
-          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF_NAME#v}"; else V="1.4.0"; fi
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF_NAME#v}"; else V="1.4.1"; fi
           echo "name=$V" >> "$GITHUB_OUTPUT"
 
       - name: Chave de assinatura

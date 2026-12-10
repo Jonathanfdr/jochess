@@ -1,0 +1,42 @@
+# Momentos-chave revistos um a um e retirados do estudo ativo das partidas.
+# Motivo comum: o comentário do livro diz que o lance jogado não era o melhor
+# (o aluno seria cobrado por "acertar" um lance que o próprio autor critica).
+# Formato: id da partida, meio-lance (0 = primeiro lance das brancas), motivo.
+
+capablanca-games/g1 9    # 5... Ce4: "pelos princípios gerais deveria ser errada"
+capablanca-games/g1 15   # 8... Cd7: 8... dxc4 seria melhor
+capablanca-games/g1 25   # 13... b6: expõe as pretas; o certo era 13... Te8
+capablanca-games/g1 31   # 16... Cd7: piora a posição; o melhor era 16... Tfb8
+capablanca-games/g1 23   # 12... c5: duvidoso; o caminho mais seguro era ...c6
+capablanca-games/g2 42   # 22. Bg4: dá uma chance; as brancas deviam jogar 22. Tfe1
+capablanca-games/g2 82   # 42. Th6+: o comentário só lamenta o final, não explica o lance
+capablanca-games/g3 36   # 19. Td3: 19. h4 era o caminho certo
+capablanca-games/g4 9    # 5... Dxd5: as brancas têm compensação mais que suficiente
+capablanca-games/g4 27   # 14... Da5: "sem dúvida um erro"
+capablanca-games/g5 18   # 10. f4: lance fraco segundo o autor
+capablanca-games/g6 8    # 5. e5: o autor considera 5. exd5 o melhor
+capablanca-games/g6 28   # 15. Td1: estrategicamente errado
+capablanca-games/g6 32   # 17. Be3: melhor seria 17. a4
+lasker-games/g1 35       # 18... a5: o comentário não explica o lance
+lasker-games/g3 8        # 5. Df3: tirar a dama cedo contraria os princípios
+lasker-games/g4 12       # 7. Bd2: 7. Cc3 é muito mais no espírito da abertura
+lasker-games/g5 8        # 5. d3: 5. d4 é preferível
+lasker-games/g12 22      # 12. a4: inútil e até duvidoso aqui
+lasker-games/g19 11      # 6... d6: o certo era rocar antes
+lasker-games/g20 8       # 5. Cxe5: aconselhável recuar o bispo ou 5. Cxd4
+lasker-games/g23 12      # 7. Cc3: 7. Cg3 é mais natural
+lasker-games/g23 16      # 9. Bc4: a casa certa do bispo era d3
+lasker-games/g23 62      # 32. f4: 32. Td1 seria muito mais promissor
+lasker-games/g24 12      # 7. Cb5: o desenvolvimento simples é preferível
+lasker-games/g28 30      # 16. c4: as brancas ganhavam um peão com 16. Td5
+lasker-games/g31 26      # 14. O-O: o roque grande seria mais forte
+lasker-games/g37 9       # 5... Ce4: as brancas obtêm o melhor jogo
+lasker-games/g38 39      # 20... Bxd4: 20... Bg5 impediria b3
+lasker-games/g40 24      # 13. Bg5: 13. e4 é mais forte
+lasker-games/g41 55      # 28... f4+: 28... Dg3+ dava mate dois lances antes
+lasker-games/g46 8       # 5. Bd2: lance desnecessário
+capablanca-games/g1 41   # 21... Tab8: "um lance valia tanto quanto outro"
+lasker-games/g23 29      # 15... Df6: o autor sugere ...Rh8 ou ...Tg8
+lasker-games/g23 71      # 36... Tc2: ...b4 de imediato era melhor
+lasker-games/g23 37      # 19... Cc6?: o autor recomenda 19... f6
+lasker-games/g47 20      # 11. De2: as brancas deviam ter jogado 11. a4

@@ -29,8 +29,8 @@ Todo o conteúdo de estudo já vem no app. Importar material é opcional.
 git add -A
 git commit -m "descrição da mudança"
 git push
-git tag v1.4.0
-git push origin v1.4.0
+git tag v1.4.1
+git push origin v1.4.1
 ```
 
 Pronto. O GitHub Actions ([release.yml](.github/workflows/release.yml)) compila, assina e anexa os APKs
@@ -144,6 +144,17 @@ adaptações condensadas em português, com lances em notação algébrica portu
 numeradas do livro de Lasker, 43 entram no app. Quando a transcrição do lance a lance para antes do fim, o
 restante vem em texto, com os lances escritos.
 
+
+### Momentos-chave revisados (1.4.1)
+
+- No estudo ativo das partidas, você joga com o **vencedor**. Antes, nas derrotas de Capablanca, o app pedia o
+  lance dele, e o próprio comentário dizia que era um erro. Os resultados que o livro de Lasker só dá em texto
+  foram corrigidos.
+- Cada momento de Capablanca e de Lasker foi revisto. Saem os momentos em que o autor critica o lance jogado
+  (lista com o motivo em `tools/content-pipeline/moments-excluded.txt`). Quando o comentário começa pelo lance
+  de que fala (“22... Txc3!!”), a pergunta é feita nesse lance.
+- Morphy: não há mais momentos em que o Stockfish considera o lance da partida inferior. Os sacrifícios só
+  entram quando o motor também os aprova.
 
 ### Textos revisados em português (1.4.0)
 

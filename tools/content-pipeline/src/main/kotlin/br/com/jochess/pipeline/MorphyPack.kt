@@ -55,11 +55,11 @@ private suspend fun moments(engine: Engine, game: PgnGame, hero: Color): List<Ke
         val insights = MoveInsight.describe(before, played)
         val sacrifice = insights.any { it.concept == "sacrifice" }
         val critical = bestP - playedP < 0.04 && bestP - second >= 0.12
-        val mistake = bestP - playedP >= 0.15
+        // The student is asked to find Morphy's move, so only moves the engine also rates as (near) best are asked.
+        val mistake = false
         val weight = when {
-            sacrifice && bestP - playedP < 0.12 -> 3.0 + playedP
+            sacrifice && bestP - playedP < 0.05 -> 3.0 + playedP
             critical -> 2.0 + (bestP - second)
-            mistake -> 1.0 + (bestP - playedP)
             insights.any { it.concept in setOf("development", "king-attack", "initiative", "center", "open-files") } && bestP - playedP < 0.05 -> 0.5
             else -> continue
         }

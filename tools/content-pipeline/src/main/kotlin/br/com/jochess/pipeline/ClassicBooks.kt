@@ -100,6 +100,36 @@ private class BookGame(
     val chunks: Map<Int, String> = emptyMap(),
 ) {
     fun withOpening(name: String) = BookGame(id, title, white, black, event, year, name, moves, notes, text, result, chunks)
+    fun withResult(r: String) = BookGame(id, title, white, black, event, year, opening, moves, notes, text, r, chunks)
+}
+
+/** Results the books give only in prose, or that the transcription got wrong (checked against each game's text). */
+private val RESULTS = mapOf(
+    "capablanca-games/g3" to "1-0", "capablanca-games/g6" to "1-0", "capablanca-games/g14" to "0-1",
+    "lasker-games/g2" to "0-1", "lasker-games/g9" to "0-1", "lasker-games/g16" to "1-0", "lasker-games/g19" to "0-1",
+    "lasker-games/g23" to "0-1", "lasker-games/g34" to "1/2-1/2", "lasker-games/g38" to "0-1", "lasker-games/g48" to "1-0",
+)
+
+private fun BookGame.checked() = RESULTS[id]?.let { withResult(it) } ?: this
+
+/**
+ * Moments reviewed one by one and left out because the author's note criticizes the move that was played
+ * (the student would be asked to "find" a move the book calls a mistake) or does not explain it.
+ * Format: game id, ply, reason.
+ */
+private val EXCLUDED: Set<Pair<String, Int>> by lazy {
+    val f = File("tools/content-pipeline/moments-excluded.txt")
+    if (!f.exists()) emptySet() else f.readLines().map { it.substringBefore('#').trim() }.filter { it.isNotEmpty() }
+        .map { it.split(Regex("\\s+")).let { (id, ply) -> id to ply.toInt() } }.toSet()
+}
+
+/** When a note opens with the move it is about ("22... Txc3!!"), the question is asked at that move. */
+private fun labelledPly(note: String, from: Int, to: Int, sans: List<String>): Int? {
+    val m = Regex("^(\\d+)(\\.\\.\\.|\\.)\\s*([^\\s,;:()]+)").find(note) ?: return null
+    val ply = (m.groupValues[1].toInt() - 1) * 2 + if (m.groupValues[2] == "...") 1 else 0
+    if (ply !in from..to || ply >= sans.size) return null
+    fun bare(x: String) = x.trimEnd('!', '?', '+', '#', '.')
+    return ply.takeIf { bare(m.groupValues[3]) == bare(San.toPortuguese(sans[ply])) }
 }
 
 private fun scoreLines(lines: List<String>): List<ScoreLine> {
@@ -226,12 +256,21 @@ private fun sansOf(moves: List<Move>): List<String> {
 
 private suspend fun toClassic(engine: Engine, g: BookGame, book: String, chapter: String, author: String, hero: Color, order: Int, concept: String, sectionId: String): ClassicGame {
     val translated = ptText(sectionId)?.let { notesByLine(it) }
+    val sans = sansOf(g.moves)
+    val notesAt: Map<Int, String> = if (translated == null) g.notes else HashMap<Int, String>().apply {
+        val ends = g.chunks.keys.sorted()
+        for ((k, end) in ends.withIndex()) {
+            val note = translated[g.chunks.getValue(end)] ?: continue
+            put(labelledPly(note, if (k == 0) 0 else ends[k - 1] + 1, end, sans) ?: end, note)
+        }
+    }
     var p = Position.start()
     val candidates = ArrayList<Pair<Int, KeyMoment>>()
     for ((ply, move) in g.moves.withIndex()) {
         val before = p
         p = p.play(move)
-        val note = (if (translated != null) g.chunks[ply]?.let { translated[it] } else g.notes[ply]) ?: continue
+        val note = notesAt[ply] ?: continue
+        if ((g.id to ply) in EXCLUDED) continue
         if (before.sideToMove != hero || ply < 8 || before.legalMoves().size < 3) continue
         val analysis = engine.analyse(before, SearchLimit(depth = 13), multiPv = 3)
         val best = analysis.best ?: continue
@@ -257,7 +296,6 @@ private suspend fun toClassic(engine: Engine, g: BookGame, book: String, chapter
         if (chosen.none { kotlin.math.abs(it.ply - m.ply) < 4 }) chosen.add(m)
     }
     chosen.sortBy { it.ply }
-    val sans = sansOf(g.moves)
     return ClassicGame(
         id = g.id, bookId = book, chapterId = chapter, white = g.white, black = g.black, event = g.event, year = g.year, result = g.result,
         pgn = Pgn.write(mapOf("Event" to g.event, "White" to g.white, "Black" to g.black, "Result" to g.result), sans, g.result),
@@ -269,7 +307,10 @@ private suspend fun toClassic(engine: Engine, g: BookGame, book: String, chapter
     )
 }
 
+/** The side the student plays: the winner (the side whose moves the book holds up), else the author's side. */
 private fun heroOf(g: BookGame, preferred: String): Color = when {
+    g.result == "1-0" -> Color.WHITE
+    g.result == "0-1" -> Color.BLACK
     g.white.contains(preferred) && !g.black.contains(preferred) -> Color.WHITE
     g.black.contains(preferred) && !g.white.contains(preferred) -> Color.BLACK
     g.result == "0-1" -> Color.BLACK
@@ -328,7 +369,7 @@ suspend fun laskerPack(file: File, stockfish: String): ContentPack {
 
     val raw = split(body, Regex("^\\s*(?:GAME No\\.|GAME NO\\.)\\s*(\\d+a?)\\.?\\s*$"), partTwo)
     println("partidas no livro: ${raw.size}")
-    val games = raw.mapNotNull { (n, lines) -> bookGame("lasker-games/g$n", n, lines) }
+    val games = raw.mapNotNull { (n, lines) -> bookGame("lasker-games/g$n", n, lines)?.checked() }
     println("partidas transcritas: ${games.size}")
     val chapters = parts.groupBy { it.book }.flatMap { (book, list) -> list.mapIndexed { i, p -> Chapter(p.chapter, book, p.title, i + 1, level = 1100 + i * 100) } } +
         Chapter("lasker-games/moments", "lasker-games", "Estudo ativo das partidas", 1, level = 1200) +
@@ -366,7 +407,7 @@ suspend fun capablancaGamesPack(file: File, stockfish: String): ContentPack {
     val games = raw.mapNotNull { (head, lines) ->
         val n = head.substringBefore('.')
         val name = head.substringAfter('.').trim().lowercase().split(' ').joinToString(" ") { it.replaceFirstChar(Char::uppercase) }
-        bookGame("capablanca-games/g$n", n, lines)?.let { it.withOpening(OpeningNames.pt(name)) }
+        bookGame("capablanca-games/g$n", n, lines)?.let { it.withOpening(OpeningNames.pt(name)).checked() }
     }
     println("partidas transcritas: ${games.size}")
     val book = "capablanca-games"
