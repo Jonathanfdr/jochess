@@ -57,7 +57,11 @@ jobs:
           ANDROID_NDK_HOME="$ANDROID_HOME/ndk/$NDK_VERSION" tools/build-stockfish.sh
 
       - name: Compilar o APK
-        run: ./gradlew :app:assembleRelease -PversionName=${{ steps.ver.outputs.name }}
+        run: ./gradlew :app:assembleRelease -PversionName=${{ steps.ver.outputs.name }} --stacktrace
+
+      - name: Espaço em disco
+        if: always()
+        run: df -h / "$RUNNER_TEMP"
 
       - name: Preparar arquivos
         env:
